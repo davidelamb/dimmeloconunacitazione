@@ -1,303 +1,5 @@
 [
   {
-    "quote": "Diventa ciò che sei.",
-    "author": "Friedrich Nietzsche",
-    "category": "crescita personale",
-    "caption": "La crescita non è aggiungere, è togliere ciò che ti nasconde.",
-    "hashtags": [
-      "#citazioni",
-      "#crescita",
-      "#nietzsche",
-      "#diventare",
-      "#autenticità",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396606+00:00"
-  },
-  {
-    "quote": "La gratitudine è la più bella delle virtù.",
-    "author": "Marco Tullio Cicerone",
-    "category": "gratitudine",
-    "caption": "Ringraziare cambia il colore della giornata.",
-    "hashtags": [
-      "#citazioni",
-      "#gratitudine",
-      "#cicero",
-      "#ringraziare",
-      "#quotidiano",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396613+00:00"
-  },
-  {
-    "quote": "Un amico fedele è un tesoro.",
-    "author": "Proverbio italiano",
-    "category": "amicizia",
-    "caption": "Pochi, veri, per sempre.",
-    "hashtags": [
-      "#citazioni",
-      "#amicizia",
-      "#proverbi",
-      "#lealtà",
-      "#tesoro",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396615+00:00"
-  },
-  {
-    "quote": "I figli sono la nostra vita rinnovata.",
-    "author": "Proverbio africano",
-    "category": "famiglia",
-    "caption": "Ci sono radici che continuano a crescere anche dopo di noi.",
-    "hashtags": [
-      "#citazioni",
-      "#famiglia",
-      "#figli",
-      "#radici",
-      "#proverbi",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396618+00:00"
-  },
-  {
-    "quote": "La solitudine è il prezzo della libertà.",
-    "author": "Arthur Schopenhauer",
-    "category": "solitudine",
-    "caption": "A volte stare soli non è una mancanza, è uno spazio.",
-    "hashtags": [
-      "#citazioni",
-      "#solitudine",
-      "#schopenhauer",
-      "#libertà",
-      "#silenzio",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396620+00:00"
-  },
-  {
-    "quote": "Il tempo guarisce tutte le ferite.",
-    "author": "Proverbio italiano",
-    "category": "tempo",
-    "caption": "Non cancella, ma insegna a portare meglio il peso.",
-    "hashtags": [
-      "#citazioni",
-      "#tempo",
-      "#guarigione",
-      "#proverbi",
-      "#ferite",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396623+00:00"
-  },
-  {
-    "quote": "L'ambizione è il rifugio di chi non ha talento.",
-    "author": "Oscar Wilde",
-    "category": "ambizione",
-    "caption": "Un pizzico di ironia per chi corre sempre.",
-    "hashtags": [
-      "#citazioni",
-      "#ambizione",
-      "#wilde",
-      "#ironia",
-      "#talento",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396627+00:00"
-  },
-  {
-    "quote": "Un leader è chi conosce la strada, la percorre e la mostra.",
-    "author": "John C. Maxwell",
-    "category": "leadership",
-    "caption": "Guidare è camminare davanti, non spingere da dietro.",
-    "hashtags": [
-      "#citazioni",
-      "#leadership",
-      "#maxwell",
-      "#esempio",
-      "#guida",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396630+00:00"
-  },
-  {
-    "quote": "La libertà è la possibilità di scegliere.",
-    "author": "Jean-Paul Sartre",
-    "category": "libertà",
-    "caption": "Siamo condannati a scegliere, tanto vale farlo bene.",
-    "hashtags": [
-      "#citazioni",
-      "#libertà",
-      "#sartre",
-      "#scelta",
-      "#esistenzialismo",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396633+00:00"
-  },
-  {
-    "quote": "Il viaggio è la meta.",
-    "author": "Proverbio zen",
-    "category": "viaggio",
-    "caption": "Arrivare è solo una parte della storia.",
-    "hashtags": [
-      "#citazioni",
-      "#viaggio",
-      "#zen",
-      "#cammino",
-      "#meta",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396635+00:00"
-  },
-  {
-    "quote": "La speranza è l'ultima dea.",
-    "author": "Esiodo",
-    "category": "speranza",
-    "caption": "Resta nel vaso, ma non smette di parlare.",
-    "hashtags": [
-      "#citazioni",
-      "#speranza",
-      "#esiodo",
-      "#mito",
-      "#fiducia",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396638+00:00"
-  },
-  {
-    "quote": "Le aspettative sono il ladro della gioia.",
-    "author": "Proverbio",
-    "category": "delusione",
-    "caption": "A volte la delusione è solo la differenza tra sogno e realtà.",
-    "hashtags": [
-      "#citazioni",
-      "#delusione",
-      "#aspettative",
-      "#gioia",
-      "#realtà",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396641+00:00"
-  },
-  {
-    "quote": "La semplicità è la chiave della felicità.",
-    "author": "Proverbio cinese",
-    "category": "minimalismo",
-    "caption": "Meno cose, più spazio per ciò che conta.",
-    "hashtags": [
-      "#citazioni",
-      "#minimalismo",
-      "#semplicità",
-      "#proverbi",
-      "#essenziale",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396644+00:00"
-  },
-  {
-    "quote": "La pace interiore è la vera ricchezza.",
-    "author": "Proverbio buddhista",
-    "category": "pace",
-    "caption": "Nessun conto in banca batte un animo tranquillo.",
-    "hashtags": [
-      "#citazioni",
-      "#pace",
-      "#buddhismo",
-      "#interiore",
-      "#serenità",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-03T18:49:05.396646+00:00"
-  },
-  {
-    "quote": "Un viaggio di mille miglia comincia con un solo passo.",
-    "author": "Lao Tzu",
-    "category": "viaggio",
-    "caption": "Anche la strada più lunga inizia con un piede che si muove.",
-    "hashtags": [
-      "#viaggio",
-      "#citazioni",
-      "#laotzu",
-      "#primopasso",
-      "#cammino",
-      "#iniziare"
-    ],
-    "generated_at": "2026-11-04T19:04:50.982091+00:00"
-  },
-  {
-    "quote": "Non possiamo risolvere i nostri problemi con lo stesso modo di pensare che li ha creati.",
-    "author": "Albert Einstein",
-    "category": "cambiamento",
-    "caption": "Se il problema non si muove, forse devi muoverti tu.",
-    "hashtags": [
-      "#cambiamento",
-      "#crescita",
-      "#citazioni",
-      "#einstein",
-      "#prospettiva",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-05T04:16:26.680952+00:00"
-  },
-  {
-    "quote": "La vita è ciò che facciamo di essa.",
-    "author": "Kōrō Honda",
-    "category": "vita",
-    "caption": "Non al destino: al tuo modo di rispondere.",
-    "hashtags": [
-      "#vita",
-      "#scelte",
-      "#citazioni",
-      "#filosofia",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-05T04:16:26.680978+00:00"
-  },
-  {
-    "quote": "Non c'è niente di più forte di un cuore che sa amare senza chiedere nulla in cambio.",
-    "author": "Fëdor Dostoevskij",
-    "category": "amore",
-    "caption": "Amare senza contare è il coraggio più silenzioso.",
-    "hashtags": [
-      "#amore",
-      "#dostoevskij",
-      "#citazioni",
-      "#cuore",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-05T04:16:26.681026+00:00"
-  },
-  {
-    "quote": "La disciplina è il ponte tra gli obiettivi e i risultati.",
-    "author": "Jim Rohn",
-    "category": "disciplina",
-    "caption": "Il ponte lo costruisci un mattino alla volta.",
-    "hashtags": [
-      "#disciplina",
-      "#obiettivi",
-      "#citazioni",
-      "#jimrohn",
-      "#costanza",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-05T04:16:26.681032+00:00"
-  },
-  {
-    "quote": "Il coraggio è fatto di paura, ma è più forte di essa.",
-    "author": "Nelson Mandela",
-    "category": "coraggio",
-    "caption": "La paura c'è. Il punto è cosa ci fai sopra.",
-    "hashtags": [
-      "#coraggio",
-      "#mandela",
-      "#paura",
-      "#citazioni",
-      "#forza",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-05T04:16:26.681038+00:00"
-  },
-  {
     "quote": "Non ho mai incontrato una persona che sapesse così poco di sé da non poter insegnarmi qualcosa.",
     "author": "Michel de Montaigne",
     "category": "crescita personale",
@@ -7359,5 +7061,305 @@
       "#emozioni"
     ],
     "generated_at": "2026-11-28T05:31:48.970769+00:00"
+  },
+  {
+    "quote": "Non ho mai fatto un errore nella mia vita. Ho solo scoperto diecimila modi che non funzionano.",
+    "author": "Thomas Edison",
+    "category": "fallimento",
+    "caption": "Fallire non è il contrario di riuscire: è una tappa obbligata.",
+    "hashtags": [
+      "#fallimento",
+      "#ThomasEdison",
+      "#riprovare",
+      "#perseveranza",
+      "#citazioni",
+      "#crescita"
+    ],
+    "generated_at": "2026-11-28T19:19:13.661968+00:00"
+  },
+  {
+    "quote": "La mente è tutto. Diventi ciò che pensi.",
+    "author": "Buddha",
+    "category": "consapevolezza",
+    "caption": "I pensieri di oggi sono la persona di domani.",
+    "hashtags": [
+      "#consapevolezza",
+      "#Buddha",
+      "#pensieri",
+      "#mente",
+      "#citazioni",
+      "#mindfulness"
+    ],
+    "generated_at": "2026-11-28T19:19:13.661998+00:00"
+  },
+  {
+    "quote": "Non aspettare il momento giusto. Il momento giusto non arriva mai: crealo.",
+    "author": "George Bernard Shaw",
+    "category": "motivazione",
+    "caption": "Il momento perfetto è una scusa elegante per non partire.",
+    "hashtags": [
+      "#motivazione",
+      "#Shaw",
+      "#iniziare",
+      "#coraggio",
+      "#citazioni",
+      "#azione"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662003+00:00"
+  },
+  {
+    "quote": "Un viaggio di mille miglia inizia con un singolo passo.",
+    "author": "Lao Tzu",
+    "category": "viaggio",
+    "caption": "Non serve vedere tutta la strada: basta il primo passo.",
+    "hashtags": [
+      "#viaggio",
+      "#LaoTzu",
+      "#primoPasso",
+      "#cammino",
+      "#citazioni",
+      "#crescita"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662008+00:00"
+  },
+  {
+    "quote": "La più grande scoperta di tutti i tempi è che una persona può cambiare la propria vita cambiando il proprio atteggiamento.",
+    "author": "William James",
+    "category": "cambiamento",
+    "caption": "Non cambia il mondo intorno a te: cambia come lo guardi.",
+    "hashtags": [
+      "#cambiamento",
+      "#WilliamJames",
+      "#atteggiamento",
+      "#trasformazione",
+      "#citazioni",
+      "#vita"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662012+00:00"
+  },
+  {
+    "quote": "L'amore non è qualcosa che trovi. L'amore è qualcosa che costruisci.",
+    "author": "Ursula K. Le Guin",
+    "category": "amore",
+    "caption": "L'amore non è un colpo di fortuna: è un cantiere aperto.",
+    "hashtags": [
+      "#amore",
+      "#UrsulaKLeGuin",
+      "#costruire",
+      "#relazioni",
+      "#citazioni",
+      "#coppia"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662017+00:00"
+  },
+  {
+    "quote": "La pazienza è la forza più potente: rende possibile l'impossibile.",
+    "author": "Ildegarda di Bingen",
+    "category": "pazienza",
+    "caption": "Aspettare bene è già un talento.",
+    "hashtags": [
+      "#pazienza",
+      "#Ildegarda",
+      "#attesa",
+      "#forza",
+      "#citazioni",
+      "#saggezza"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662028+00:00"
+  },
+  {
+    "quote": "Chi non ha il coraggio di rischiare non otterrà mai nulla dalla vita.",
+    "author": "Robert F. Kennedy",
+    "category": "coraggio",
+    "caption": "Il rischio è il prezzo d'ingresso di ogni cosa bella.",
+    "hashtags": [
+      "#coraggio",
+      "#RobertFKennedy",
+      "#rischio",
+      "#osare",
+      "#citazioni",
+      "#vita"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662031+00:00"
+  },
+  {
+    "quote": "La solitudine è il luogo in cui si impara a conoscersi.",
+    "author": "Hermann Hesse",
+    "category": "solitudine",
+    "caption": "Stare soli non è un vuoto: è una stanza da arredare.",
+    "hashtags": [
+      "#solitudine",
+      "#HermannHesse",
+      "#introspezione",
+      "#silenzio",
+      "#citazioni",
+      "#conoscersi"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662036+00:00"
+  },
+  {
+    "quote": "La famiglia è il luogo in cui si impara ad amare e a essere amati.",
+    "author": "Papa Giovanni Paolo II",
+    "category": "famiglia",
+    "caption": "La casa è dove impariamo l'amore prima ancora di saperlo chiamare.",
+    "hashtags": [
+      "#famiglia",
+      "#GiovanniPaoloII",
+      "#casa",
+      "#amore",
+      "#citazioni",
+      "#radici"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662040+00:00"
+  },
+  {
+    "quote": "Il tempo è il bene più prezioso che possiamo spendere.",
+    "author": "Teofrasto",
+    "category": "tempo",
+    "caption": "Non si risparmia tempo: si sceglie come spenderlo.",
+    "hashtags": [
+      "#tempo",
+      "#Teofrasto",
+      "#presente",
+      "#scelte",
+      "#citazioni",
+      "#vita"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662045+00:00"
+  },
+  {
+    "quote": "Il futuro appartiene a chi crede nella bellezza dei propri sogni.",
+    "author": "Eleanor Roosevelt",
+    "category": "sogni",
+    "caption": "Crederci non basta, ma senza crederci non parte niente.",
+    "hashtags": [
+      "#sogni",
+      "#EleanorRoosevelt",
+      "#futuro",
+      "#credere",
+      "#citazioni",
+      "#ispirazione"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662049+00:00"
+  },
+  {
+    "quote": "Un leader è colui che sa trasformare una visione in realtà.",
+    "author": "Warren Bennis",
+    "category": "leadership",
+    "caption": "Guidare non è avere ragione: è portare tutti da qualche parte.",
+    "hashtags": [
+      "#leadership",
+      "#WarrenBennis",
+      "#visione",
+      "#squadra",
+      "#citazioni",
+      "#guidare"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662054+00:00"
+  },
+  {
+    "quote": "La libertà non è fare ciò che ci piace, ma avere il diritto di farlo.",
+    "author": "John Stuart Mill",
+    "category": "libertà",
+    "caption": "Essere liberi è anche assumersi la responsabilità di esserlo.",
+    "hashtags": [
+      "#libertà",
+      "#JohnStuartMill",
+      "#diritti",
+      "#responsabilità",
+      "#citazioni",
+      "#filosofia"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662058+00:00"
+  },
+  {
+    "quote": "La nostalgia è il dolore per un ritorno impossibile.",
+    "author": "Milan Kundera",
+    "category": "nostalgia",
+    "caption": "Alcuni luoghi esistono solo nella forma del ricordo.",
+    "hashtags": [
+      "#nostalgia",
+      "#MilanKundera",
+      "#ricordi",
+      "#passato",
+      "#citazioni",
+      "#emozioni"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662062+00:00"
+  },
+  {
+    "quote": "La speranza è l'unico bene comune a tutti gli uomini.",
+    "author": "Talete",
+    "category": "speranza",
+    "caption": "Anche nei giorni più grigi, la speranza è l'ultima cosa che si spegne.",
+    "hashtags": [
+      "#speranza",
+      "#Talete",
+      "#fiducia",
+      "#futuro",
+      "#citazioni",
+      "#filosofia"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662065+00:00"
+  },
+  {
+    "quote": "Le delusioni sono il prezzo che paghiamo per aver creduto in qualcosa.",
+    "author": "George Bernard Shaw",
+    "category": "delusione",
+    "caption": "Chi non si è mai deluso, forse non ha mai creduto davvero a nulla.",
+    "hashtags": [
+      "#delusione",
+      "#Shaw",
+      "#fiducia",
+      "#aspettative",
+      "#citazioni",
+      "#emozioni"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662069+00:00"
+  },
+  {
+    "quote": "La filosofia comincia con la meraviglia.",
+    "author": "Platone",
+    "category": "filosofia",
+    "caption": "Chi smette di stupirsi, smette anche di pensare.",
+    "hashtags": [
+      "#filosofia",
+      "#Platone",
+      "#meraviglia",
+      "#pensiero",
+      "#citazioni",
+      "#saggezza"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662073+00:00"
+  },
+  {
+    "quote": "La semplicità è la cosa più difficile del mondo: è l'ultima conquista dell'esperienza.",
+    "author": "George Sand",
+    "category": "minimalismo",
+    "caption": "Togliere è più faticoso che aggiungere, ma è lì che si trova l'essenziale.",
+    "hashtags": [
+      "#minimalismo",
+      "#GeorgeSand",
+      "#semplicità",
+      "#essenziale",
+      "#citazioni",
+      "#sobrietà"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662076+00:00"
+  },
+  {
+    "quote": "La pace interiore è la più grande delle ricchezze.",
+    "author": "Buddha",
+    "category": "pace",
+    "caption": "Nessuna quiete esterna vale quanto una quiete dentro.",
+    "hashtags": [
+      "#pace",
+      "#Buddha",
+      "#serenità",
+      "#equilibrio",
+      "#citazioni",
+      "#benessere"
+    ],
+    "generated_at": "2026-11-28T19:19:13.662080+00:00"
   }
 ]

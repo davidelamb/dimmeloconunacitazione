@@ -1,110 +1,5 @@
 [
   {
-    "quote": "Non c'è niente di più odioso dell'ovvio.",
-    "author": "Oscar Wilde",
-    "category": "ironia",
-    "caption": "A volte la battuta più tagliente è quella che nessuno si aspettava.",
-    "hashtags": [
-      "#ironia",
-      "#oscarwilde",
-      "#citazioni",
-      "#aforismi",
-      "#umorismo",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-06T18:40:53.987301+00:00"
-  },
-  {
-    "quote": "Il sonno della ragione genera mostri.",
-    "author": "Francisco Goya",
-    "category": "consapevolezza",
-    "caption": "Quando smettiamo di pensare, qualcun altro inizia a farlo per noi.",
-    "hashtags": [
-      "#consapevolezza",
-      "#goya",
-      "#citazioni",
-      "#riflessioni",
-      "#pensierocritico",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-06T18:40:53.987331+00:00"
-  },
-  {
-    "quote": "La mia libertà finisce dove comincia la tua.",
-    "author": "John Stuart Mill",
-    "category": "libertà",
-    "caption": "Essere liberi non significa calpestare: significa saper convivere.",
-    "hashtags": [
-      "#libertà",
-      "#mill",
-      "#citazioni",
-      "#rispetto",
-      "#convivenza",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-06T18:40:53.987340+00:00"
-  },
-  {
-    "quote": "Non c'è nulla di più forte della gentilezza.",
-    "author": "Lev Tolstoj",
-    "category": "forza",
-    "caption": "La gentilezza non è debolezza: è una forza che si sceglie ogni giorno.",
-    "hashtags": [
-      "#gentilezza",
-      "#tolstoj",
-      "#citazioni",
-      "#forza",
-      "#umanità",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-06T18:40:53.987346+00:00"
-  },
-  {
-    "quote": "Chi non ha il coraggio di osare non ottiene nulla dalla vita.",
-    "author": "Sofocle",
-    "category": "coraggio",
-    "caption": "Il coraggio non è rumore: è quella voce che ti spinge a provarci comunque.",
-    "hashtags": [
-      "#coraggio",
-      "#sofocle",
-      "#citazioni",
-      "#osare",
-      "#determinazione",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-06T18:40:53.987351+00:00"
-  },
-  {
-    "quote": "La vera felicità non si trova, si costruisce.",
-    "author": "Aristotele",
-    "category": "felicità",
-    "caption": "La felicità è un cantiere aperto, non un traguardo da spuntare.",
-    "hashtags": [
-      "#felicità",
-      "#aristotele",
-      "#citazioni",
-      "#costruire",
-      "#benessere",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-06T18:40:53.987358+00:00"
-  },
-  {
-    "quote": "Non c'è nulla di più bello di un sogno che si avvera.",
-    "author": "Walt Disney",
-    "category": "sogni",
-    "caption": "I sogni non si realizzano da soli: hanno bisogno delle nostre mani.",
-    "hashtags": [
-      "#sogni",
-      "#disney",
-      "#citazioni",
-      "#ispirazione",
-      "#obiettivi",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-06T18:40:53.987365+00:00"
-  },
-  {
     "quote": "Chi non sa ascoltare non sa nemmeno parlare.",
     "author": "Plutarco",
     "category": "relazioni",
@@ -7345,5 +7240,104 @@
       "#essenze"
     ],
     "generated_at": "2026-11-29T19:42:32.703791+00:00"
+  },
+  {
+    "quote": "Diventa ciò che sei.",
+    "author": "Pindaro",
+    "category": "crescita personale",
+    "caption": "Non inventarti un'altra persona: scopri quella che sei già.",
+    "hashtags": [
+      "#crescita",
+      "#pindaro",
+      "#autenticità",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-01T00:39:33.833563+00:00"
+  },
+  {
+    "quote": "Il coraggio è la resistenza alla paura e il dominio della paura, non l'assenza di paura.",
+    "author": "Mark Twain",
+    "category": "coraggio",
+    "caption": "Avere paura è normale. Decidere di andare avanti comunque, no.",
+    "hashtags": [
+      "#coraggio",
+      "#marktwain",
+      "#paura",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-01T00:39:33.833590+00:00"
+  },
+  {
+    "quote": "L'amicizia è una sola anima che abita in due corpi.",
+    "author": "Aristotele",
+    "category": "amicizia",
+    "caption": "Ci sono persone con cui non devi spiegarti: si capiscono da sole.",
+    "hashtags": [
+      "#amicizia",
+      "#aristotele",
+      "#legami",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-01T00:39:33.833602+00:00"
+  },
+  {
+    "quote": "La famiglia è il luogo dove si impara ad amare.",
+    "author": "Papa Giovanni Paolo II",
+    "category": "famiglia",
+    "caption": "Non sempre è facile, ma è lì che impariamo le prime parole d'amore.",
+    "hashtags": [
+      "#famiglia",
+      "#giovannipaoloii",
+      "#amore",
+      "#radici",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-01T00:39:33.833605+00:00"
+  },
+  {
+    "quote": "L'ambizione senza valori è solo rumore.",
+    "author": "Anonimo",
+    "category": "ambizione",
+    "caption": "Correre veloce non serve, se non sai verso cosa.",
+    "hashtags": [
+      "#ambizione",
+      "#valori",
+      "#direzione",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-01T00:39:33.833611+00:00"
+  },
+  {
+    "quote": "Un leader è chi conosce la strada, la percorre e la mostra.",
+    "author": "John C. Maxwell",
+    "category": "leadership",
+    "caption": "Guidare non è indicare da lontano: è camminare per primi.",
+    "hashtags": [
+      "#leadership",
+      "#johncmaxwell",
+      "#esempio",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-01T00:39:33.833615+00:00"
+  },
+  {
+    "quote": "Il minimalismo è tenere solo ciò che ti rende più libero.",
+    "author": "Anonimo",
+    "category": "minimalismo",
+    "caption": "Togliere, togliere, togliere: finché resta solo l'essenziale.",
+    "hashtags": [
+      "#minimalismo",
+      "#essenziale",
+      "#semplicità",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-01T00:39:33.833624+00:00"
   }
 ]

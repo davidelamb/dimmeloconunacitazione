@@ -1,50 +1,5 @@
 [
   {
-    "quote": "Chi non sa popolare la propria solitudine non sa stare nemmeno con gli altri.",
-    "author": "Henry David Thoreau",
-    "category": "solitudine",
-    "caption": "Stare bene da soli è la premessa per stare bene insieme.",
-    "hashtags": [
-      "#solitudine",
-      "#thoreau",
-      "#citazioni",
-      "#starebene",
-      "#autonomia",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-06T18:40:53.987429+00:00"
-  },
-  {
-    "quote": "La motivazione ti fa iniziare, l'abitudine ti fa continuare.",
-    "author": "Jim Ryun",
-    "category": "motivazione",
-    "caption": "L'entusiasmo accende, la costanza tiene accesa la luce.",
-    "hashtags": [
-      "#citazioni",
-      "#motivazione",
-      "#abitudini",
-      "#costanza",
-      "#frasimotivazionali",
-      "#crescita"
-    ],
-    "generated_at": "2026-11-07T03:45:31.100094+00:00"
-  },
-  {
-    "quote": "La resilienza è la capacità di trasformare il dolore in forza.",
-    "author": "Boris Cyrulnik",
-    "category": "resilienza",
-    "caption": "Non è dimenticare: è dare una forma nuova a ciò che resta.",
-    "hashtags": [
-      "#citazioni",
-      "#resilienza",
-      "#forza",
-      "#rinascita",
-      "#frasisullaforza",
-      "#crescita"
-    ],
-    "generated_at": "2026-11-07T03:45:31.100122+00:00"
-  },
-  {
     "quote": "Il cambiamento è la legge della vita. E chi guarda solo al passato o al presente è sicuro di perdere il futuro.",
     "author": "John F. Kennedy",
     "category": "cambiamento",
@@ -7339,5 +7294,47 @@
       "#dimmeloconunacitazione"
     ],
     "generated_at": "2026-12-02T09:46:09.187477+00:00"
+  },
+  {
+    "quote": "Siamo quello che facciamo ripetutamente. L'eccellenza, quindi, non è un atto ma un'abitudine.",
+    "author": "Aristotele",
+    "category": "disciplina",
+    "caption": "Non serve un colpo di genio: serve ripetersi, giorno dopo giorno.",
+    "hashtags": [
+      "#disciplina",
+      "#abitudini",
+      "#eccellenza",
+      "#citazioni",
+      "#Aristotele"
+    ],
+    "generated_at": "2026-12-03T14:08:15.145380+00:00"
+  },
+  {
+    "quote": "L'uomo che non ha mai sognato non ha mai vissuto.",
+    "author": "Anonimo",
+    "category": "sogni",
+    "caption": "Testo di origine incerta, quindi lo saltiamo: meglio non rischiare.",
+    "hashtags": [
+      "#sogni",
+      "#citazioni",
+      "#vita",
+      "#dubbi",
+      "#verifica"
+    ],
+    "generated_at": "2026-12-03T14:08:15.145406+00:00"
+  },
+  {
+    "quote": "La felicità non è qualcosa di già pronto: viene dalle tue azioni.",
+    "author": "Dalai Lama",
+    "category": "felicità",
+    "caption": "Non arriva per posta: si costruisce, spesso con le mani sporche.",
+    "hashtags": [
+      "#felicità",
+      "#azioni",
+      "#citazioni",
+      "#DalaiLama",
+      "#vita"
+    ],
+    "generated_at": "2026-12-03T14:08:15.145425+00:00"
   }
 ]

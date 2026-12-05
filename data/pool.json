@@ -1,35 +1,5 @@
 [
   {
-    "quote": "Il coraggio è fatto per metà di paura e per metà di speranza.",
-    "author": "Oriana Fallaci",
-    "category": "coraggio",
-    "caption": "Essere coraggiosi non significa non tremare: significa tremare e andare lo stesso.",
-    "hashtags": [
-      "#coraggio",
-      "#paura",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#speranza",
-      "#forza"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731201+00:00"
-  },
-  {
-    "quote": "La felicità è come una farfalla: più la rincorri, più ti sfugge.",
-    "author": "Nathaniel Hawthorne",
-    "category": "felicità",
-    "caption": "Smetti di inseguirla e forse si poserà sulla tua spalla.",
-    "hashtags": [
-      "#felicità",
-      "#farfalla",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#vita",
-      "#leggerezza"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731207+00:00"
-  },
-  {
     "quote": "La libertà è partecipazione.",
     "author": "Giorgio Gaber",
     "category": "libertà",
@@ -7342,5 +7312,33 @@
       "#coraggio"
     ],
     "generated_at": "2026-12-04T12:04:07.705969+00:00"
+  },
+  {
+    "quote": "La libertà è la scelta di ciò che si vuole essere.",
+    "author": "Jean-Paul Sartre",
+    "category": "libertà",
+    "caption": "Scegliere è già un atto politico.",
+    "hashtags": [
+      "#libertà",
+      "#sartre",
+      "#scelte",
+      "#esistenzialismo",
+      "#citazioni"
+    ],
+    "generated_at": "2026-12-05T19:40:44.090805+00:00"
+  },
+  {
+    "quote": "La famiglia non è una cosa importante, è tutto.",
+    "author": "Michael J. Fox",
+    "category": "famiglia",
+    "caption": "Il resto è contorno.",
+    "hashtags": [
+      "#famiglia",
+      "#radici",
+      "#citazioni",
+      "#casa",
+      "#amore"
+    ],
+    "generated_at": "2026-12-05T19:40:44.090840+00:00"
   }
 ]

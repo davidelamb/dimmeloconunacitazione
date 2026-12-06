@@ -1,155 +1,5 @@
 [
   {
-    "quote": "La libertà è partecipazione.",
-    "author": "Giorgio Gaber",
-    "category": "libertà",
-    "caption": "Non è stare fuori da tutto: è entrarci, con la propria voce.",
-    "hashtags": [
-      "#libertà",
-      "#partecipazione",
-      "#gaber",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#impegno"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731212+00:00"
-  },
-  {
-    "quote": "Il lavoro è amore reso visibile.",
-    "author": "Kahlil Gibran",
-    "category": "lavoro",
-    "caption": "Quello che fai con cura parla di te più di qualsiasi discorso.",
-    "hashtags": [
-      "#lavoro",
-      "#gibran",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#passione",
-      "#cura"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731216+00:00"
-  },
-  {
-    "quote": "La crescita comincia quando accetti di non essere arrivato.",
-    "author": "James Clear",
-    "category": "crescita personale",
-    "caption": "Il punto di arrivo è solo un altro punto di partenza.",
-    "hashtags": [
-      "#crescita",
-      "#crescitapersonale",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#migliorarsi",
-      "#abitudini"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731221+00:00"
-  },
-  {
-    "quote": "Non importa quanto vai piano, purché tu non ti fermi.",
-    "author": "Confucio",
-    "category": "resilienza",
-    "caption": "La costanza batte la velocità. Sempre.",
-    "hashtags": [
-      "#resilienza",
-      "#costanza",
-      "#confucio",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#nonmollare"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731225+00:00"
-  },
-  {
-    "quote": "Non è la mente che va educata, ma il cuore.",
-    "author": "Lev Tolstoj",
-    "category": "famiglia",
-    "caption": "Le lezioni più importanti non si imparano sui libri.",
-    "hashtags": [
-      "#famiglia",
-      "#cuore",
-      "#tolstoj",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#educazione"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731230+00:00"
-  },
-  {
-    "quote": "La speranza è quella cosa con le piume che si posa nell'anima.",
-    "author": "Emily Dickinson",
-    "category": "speranza",
-    "caption": "Non fa rumore, non chiede permesso: resta, e canta.",
-    "hashtags": [
-      "#speranza",
-      "#dickinson",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#poesia",
-      "#resilienza"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731235+00:00"
-  },
-  {
-    "quote": "Il successo è la capacità di sopportare il successo.",
-    "author": "Pietro Citati",
-    "category": "successo",
-    "caption": "Vincere è facile. Restare se stessi dopo, molto meno.",
-    "hashtags": [
-      "#successo",
-      "#citazioni",
-      "#dimmelo conunacitazione",
-      "#umiltà",
-      "#equilibrio",
-      "#vita"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731239+00:00"
-  },
-  {
-    "quote": "Chi vuole fare qualcosa trova un modo, chi non vuole trova una scusa.",
-    "author": "Proverbio arabo",
-    "category": "motivazione",
-    "caption": "Le scuse sono comode, ma non portano da nessuna parte.",
-    "hashtags": [
-      "#motivazione",
-      "#proverbio",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#faredasé",
-      "#determinazione"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731243+00:00"
-  },
-  {
-    "quote": "La pace comincia con un sorriso.",
-    "author": "Madre Teresa di Calcutta",
-    "category": "pace",
-    "caption": "A volte la rivoluzione più grande è una gentilezza inattesa.",
-    "hashtags": [
-      "#pace",
-      "#madreteresa",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#gentilezza",
-      "#sorriso"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731253+00:00"
-  },
-  {
-    "quote": "Chi non legge, a settant'anni avrà vissuto una sola vita: la propria.",
-    "author": "Umberto Eco",
-    "category": "viaggio",
-    "caption": "I libri sono passaporti che non chiedono il visto.",
-    "hashtags": [
-      "#viaggio",
-      "#lettura",
-      "#eco",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#libri"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731257+00:00"
-  },
-  {
     "quote": "Il fallimento è il maestro dei saggi.",
     "author": "Proverbio cinese",
     "category": "fallimento",
@@ -7340,5 +7190,155 @@
       "#amore"
     ],
     "generated_at": "2026-12-05T19:40:44.090840+00:00"
+  },
+  {
+    "quote": "La vita comincia dove finisce la paura.",
+    "author": "Osho",
+    "category": "coraggio",
+    "caption": "Ogni volta che osi, un pezzo di te rinasce.",
+    "hashtags": [
+      "#coraggio",
+      "#paura",
+      "#citazioni",
+      "#rinascita",
+      "#dimmeloconunacitazione",
+      "#osare"
+    ],
+    "generated_at": "2026-12-06T04:52:38.833446+00:00"
+  },
+  {
+    "quote": "La disciplina è il ponte tra i sogni e la realtà.",
+    "author": "Jim Rohn",
+    "category": "disciplina",
+    "caption": "Non serve magia: serve costanza, anche nei giorni grigi.",
+    "hashtags": [
+      "#disciplina",
+      "#costanza",
+      "#obiettivi",
+      "#citazioni",
+      "#dimmeloconunacitazione",
+      "#jimrohn"
+    ],
+    "generated_at": "2026-12-06T04:52:38.833469+00:00"
+  },
+  {
+    "quote": "La felicità dipende da noi stessi.",
+    "author": "Aristotele",
+    "category": "felicità",
+    "caption": "Nessuno può regalartela: è un lavoro quotidiano, e vale la pena.",
+    "hashtags": [
+      "#felicità",
+      "#aristotele",
+      "#citazioni",
+      "#filosofia",
+      "#dimmeloconunacitazione",
+      "#benessere"
+    ],
+    "generated_at": "2026-12-06T04:52:38.833478+00:00"
+  },
+  {
+    "quote": "Chi non conosce il dolore non conosce la gioia.",
+    "author": "Fëdor Dostoevskij",
+    "category": "resilienza",
+    "caption": "Le ombre rendono più visibile la luce.",
+    "hashtags": [
+      "#resilienza",
+      "#dostoevskij",
+      "#dolore",
+      "#citazioni",
+      "#dimmeloconunacitazione",
+      "#gioia"
+    ],
+    "generated_at": "2026-12-06T04:52:38.833482+00:00"
+  },
+  {
+    "quote": "La cosa più rivoluzionaria è dire: questo non è abbastanza.",
+    "author": "Pier Paolo Pasolini",
+    "category": "consapevolezza",
+    "caption": "A volte svegliarsi è già un atto politico.",
+    "hashtags": [
+      "#consapevolezza",
+      "#pasolini",
+      "#citazioni",
+      "#pensierocritico",
+      "#dimmeloconunacitazione",
+      "#rivoluzione"
+    ],
+    "generated_at": "2026-12-06T04:52:38.833486+00:00"
+  },
+  {
+    "quote": "La solitudine è per lo spirito ciò che il cibo è per il corpo.",
+    "author": "Seneca",
+    "category": "solitudine",
+    "caption": "Stare soli non è vuoto: è nutrimento.",
+    "hashtags": [
+      "#solitudine",
+      "#seneca",
+      "#citazioni",
+      "#silenzio",
+      "#dimmeloconunacitazione",
+      "#interiorità"
+    ],
+    "generated_at": "2026-12-06T04:52:38.833495+00:00"
+  },
+  {
+    "quote": "Il tempo è la sostanza di cui è fatta la vita.",
+    "author": "Benjamin Franklin",
+    "category": "tempo",
+    "caption": "Non lo stai perdendo: lo stai spendendo. Scegli bene.",
+    "hashtags": [
+      "#tempo",
+      "#franklin",
+      "#citazioni",
+      "#vita",
+      "#dimmeloconunacitazione",
+      "#priorità"
+    ],
+    "generated_at": "2026-12-06T04:52:38.833499+00:00"
+  },
+  {
+    "quote": "Non si può insegnare nulla a un uomo: si può solo aiutarlo a trovare la verità dentro di sé.",
+    "author": "Galileo Galilei",
+    "category": "crescita personale",
+    "caption": "Le risposte sono già lì: serve qualcuno che ti faccia guardare meglio.",
+    "hashtags": [
+      "#crescita",
+      "#galileo",
+      "#citazioni",
+      "#verità",
+      "#dimmeloconunacitazione",
+      "#maestri"
+    ],
+    "generated_at": "2026-12-06T04:52:38.833504+00:00"
+  },
+  {
+    "quote": "Il cambiamento è la legge della vita. E chi guarda solo al passato perde il futuro.",
+    "author": "John F. Kennedy",
+    "category": "cambiamento",
+    "caption": "Puoi amare ciò che eri senza restare bloccato lì.",
+    "hashtags": [
+      "#cambiamento",
+      "#kennedy",
+      "#citazioni",
+      "#futuro",
+      "#dimmeloconunacitazione",
+      "#trasformazione"
+    ],
+    "generated_at": "2026-12-06T04:52:38.833514+00:00"
+  },
+  {
+    "quote": "Scegliere è rinunciare.",
+    "author": "Søren Kierkegaard",
+    "category": "scelte",
+    "caption": "Ogni sì vero contiene anche un no coraggioso.",
+    "hashtags": [
+      "#scelte",
+      "#kierkegaard",
+      "#citazioni",
+      "#decisioni",
+      "#dimmeloconunacitazione",
+      "#rinunce"
+    ],
+    "generated_at": "2026-12-06T04:52:38.833524+00:00"
   }
 ]

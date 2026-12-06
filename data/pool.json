@@ -1,95 +1,5 @@
 [
   {
-    "quote": "Il fallimento è il maestro dei saggi.",
-    "author": "Proverbio cinese",
-    "category": "fallimento",
-    "caption": "Sbagliare è un modo costoso ma efficace di imparare.",
-    "hashtags": [
-      "#fallimento",
-      "#proverbio",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#errori",
-      "#lezione"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731263+00:00"
-  },
-  {
-    "quote": "Ogni scelta è una rinuncia, ma anche una promessa.",
-    "author": "Søren Kierkegaard",
-    "category": "scelte",
-    "caption": "Scegliere significa dire addio a qualcosa per dire sì a qualcos'altro.",
-    "hashtags": [
-      "#scelte",
-      "#kierkegaard",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#decisioni",
-      "#vita"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731268+00:00"
-  },
-  {
-    "quote": "Il tempo è il fuoco in cui bruciamo.",
-    "author": "Publilio Siro",
-    "category": "tempo",
-    "caption": "Ogni giorno è legna che va in cenere: scegli bene cosa bruciare.",
-    "hashtags": [
-      "#tempo",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#presente",
-      "#consapevolezza",
-      "#vita"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731272+00:00"
-  },
-  {
-    "quote": "La vecchiaia è la giovinezza che ha imparato qualcosa.",
-    "author": "Henri Matisse",
-    "category": "maturità",
-    "caption": "Invecchiare bene è una forma di intelligenza.",
-    "hashtags": [
-      "#maturità",
-      "#vecchiaia",
-      "#matisse",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#saggezza"
-    ],
-    "generated_at": "2026-11-08T03:24:23.731276+00:00"
-  },
-  {
-    "quote": "Il modo migliore per iniziare è smettere di parlare e cominciare a fare.",
-    "author": "Walt Disney",
-    "category": "motivazione",
-    "caption": "Le idee restano idee finché non diventano azioni. Inizia oggi.",
-    "hashtags": [
-      "#motivazione",
-      "#waltdisney",
-      "#citazioni",
-      "#azione",
-      "#forza",
-      "#iniziare"
-    ],
-    "generated_at": "2026-11-08T17:23:52.092557+00:00"
-  },
-  {
-    "quote": "Chi non ha paura di morire ha già vinto la paura di vivere.",
-    "author": "Seneca",
-    "category": "coraggio",
-    "caption": "Il coraggio non è assenza di paura, è non lasciarsi fermare da essa.",
-    "hashtags": [
-      "#coraggio",
-      "#seneca",
-      "#citazioni",
-      "#filosofia",
-      "#paura",
-      "#forza"
-    ],
-    "generated_at": "2026-11-08T17:23:52.092583+00:00"
-  },
-  {
     "quote": "Non conosco la chiave del successo, ma la chiave del fallimento è cercare di accontentare tutti.",
     "author": "Bill Cosby",
     "category": "successo",
@@ -7340,5 +7250,95 @@
       "#rinunce"
     ],
     "generated_at": "2026-12-06T04:52:38.833524+00:00"
+  },
+  {
+    "quote": "Il successo è andare di fallimento in fallimento senza perdere l'entusiasmo.",
+    "author": "Winston Churchill",
+    "category": "fallimento",
+    "caption": "Cadere è parte del percorso. Restare a terra è una scelta.",
+    "hashtags": [
+      "#citazioni",
+      "#fallimento",
+      "#resilienza",
+      "#successo",
+      "#entusiasmo",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-06T19:40:23.159723+00:00"
+  },
+  {
+    "quote": "Sii il cambiamento che vuoi vedere nel mondo.",
+    "author": "Mahatma Gandhi",
+    "category": "cambiamento",
+    "caption": "Prima di chiedere al mondo di cambiare, inizia da te.",
+    "hashtags": [
+      "#citazioni",
+      "#cambiamento",
+      "#gandhi",
+      "#esempio",
+      "#mondo",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-06T19:40:23.159753+00:00"
+  },
+  {
+    "quote": "La vita è un sogno, ma sognarlo è vivere.",
+    "author": "Pedro Calderón de la Barca",
+    "category": "sogni",
+    "caption": "Sognare non è fuggire: è il primo modo di abitare la vita.",
+    "hashtags": [
+      "#citazioni",
+      "#sogni",
+      "#vita",
+      "#calderon",
+      "#letteratura",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-06T19:40:23.159761+00:00"
+  },
+  {
+    "quote": "Sono grato alle persone che mi hanno detto di no: mi hanno insegnato a camminare da solo.",
+    "author": "Johann Wolfgang von Goethe",
+    "category": "gratitudine",
+    "caption": "Anche i rifiuti, col tempo, diventano maestri.",
+    "hashtags": [
+      "#citazioni",
+      "#gratitudine",
+      "#rifiuto",
+      "#goethe",
+      "#crescita",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-06T19:40:23.159772+00:00"
+  },
+  {
+    "quote": "La felicità non è un ideale della ragione, ma dell'immaginazione.",
+    "author": "Immanuel Kant",
+    "category": "felicità",
+    "caption": "Forse la felicità non si dimostra: si immagina e si vive.",
+    "hashtags": [
+      "#citazioni",
+      "#felicità",
+      "#kant",
+      "#filosofia",
+      "#immaginazione",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-06T19:40:23.159783+00:00"
+  },
+  {
+    "quote": "Non si può attraversare il mare semplicemente stando in piedi a fissare l'acqua.",
+    "author": "Rabindranath Tagore",
+    "category": "scelte",
+    "caption": "Guardare non basta: a un certo punto bisogna salpare.",
+    "hashtags": [
+      "#citazioni",
+      "#scelte",
+      "#tagore",
+      "#agire",
+      "#mare",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-06T19:40:23.159797+00:00"
   }
 ]

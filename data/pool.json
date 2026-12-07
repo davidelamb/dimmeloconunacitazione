@@ -1,80 +1,5 @@
 [
   {
-    "quote": "Non conosco la chiave del successo, ma la chiave del fallimento è cercare di accontentare tutti.",
-    "author": "Bill Cosby",
-    "category": "successo",
-    "caption": "Il successo arriva a chi sceglie la propria strada, non a chi cerca applausi.",
-    "hashtags": [
-      "#successo",
-      "#citazioni",
-      "#scelte",
-      "#obiettivi",
-      "#determinazione",
-      "#crescita"
-    ],
-    "generated_at": "2026-11-08T17:23:52.092590+00:00"
-  },
-  {
-    "quote": "Il fallimento è il maestro che nessuno vuole ascoltare, ma che tutti dovrebbero.",
-    "author": "Henry Ford",
-    "category": "fallimento",
-    "caption": "Ogni caduta è una lezione, se hai il coraggio di guardarla in faccia.",
-    "hashtags": [
-      "#fallimento",
-      "#henryford",
-      "#citazioni",
-      "#resilienza",
-      "#lezione",
-      "#ripartire"
-    ],
-    "generated_at": "2026-11-08T17:23:52.092596+00:00"
-  },
-  {
-    "quote": "Non puoi cambiare il vento, ma puoi cambiare le vele.",
-    "author": "Aristotele",
-    "category": "cambiamento",
-    "caption": "Il cambiamento non è perdere qualcosa, è imparare a navigare diversamente.",
-    "hashtags": [
-      "#cambiamento",
-      "#aristotele",
-      "#citazioni",
-      "#adattarsi",
-      "#filosofia",
-      "#nuovevele"
-    ],
-    "generated_at": "2026-11-08T17:23:52.092602+00:00"
-  },
-  {
-    "quote": "La crescita personale inizia quando accetti di non essere arrivato.",
-    "author": "Carl Rogers",
-    "category": "crescita personale",
-    "caption": "Il primo passo per crescere è riconoscere che c'è ancora strada da fare.",
-    "hashtags": [
-      "#crescita",
-      "#carlrogers",
-      "#citazioni",
-      "#psicologia",
-      "#crescita personale",
-      "#consapevolezza"
-    ],
-    "generated_at": "2026-11-08T17:23:52.092607+00:00"
-  },
-  {
-    "quote": "L'autostima è la reputazione che hai di te stesso.",
-    "author": "Nathaniel Branden",
-    "category": "autostima",
-    "caption": "Coltiva la tua stima come coltivi un giardino: con cura e costanza.",
-    "hashtags": [
-      "#autostima",
-      "#branden",
-      "#citazioni",
-      "#fiducia",
-      "#benessere",
-      "#amor proprio"
-    ],
-    "generated_at": "2026-11-08T17:23:52.092611+00:00"
-  },
-  {
     "quote": "La felicità non è qualcosa di pronto: viene dalle tue azioni.",
     "author": "Dalai Lama",
     "category": "felicità",
@@ -7340,5 +7265,80 @@
       "#dimmeloconunacitazione"
     ],
     "generated_at": "2026-12-06T19:40:23.159797+00:00"
+  },
+  {
+    "quote": "Il modo migliore per predire il futuro è inventarlo.",
+    "author": "Alan Kay",
+    "category": "motivazione",
+    "caption": "Nessuno ti consegna il domani già scritto: è materiale grezzo da modellare.",
+    "hashtags": [
+      "#citazioni",
+      "#motivazione",
+      "#futuro",
+      "#alankay",
+      "#progettare",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-07T05:13:51.976256+00:00"
+  },
+  {
+    "quote": "La vita si rimpicciolisce o si espande in proporzione al proprio coraggio.",
+    "author": "Anaïs Nin",
+    "category": "coraggio",
+    "caption": "Il coraggio non è un salto nel vuoto: è decidere quanto spazio vuoi occupare.",
+    "hashtags": [
+      "#citazioni",
+      "#coraggio",
+      "#anaisnin",
+      "#crescita",
+      "#osare",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-07T05:13:51.976278+00:00"
+  },
+  {
+    "quote": "Non è il più forte della specie che sopravvive, né il più intelligente, ma quello che meglio si adatta al cambiamento.",
+    "author": "Charles Darwin",
+    "category": "cambiamento",
+    "caption": "La flessibilità è una forma di intelligenza che non fa rumore.",
+    "hashtags": [
+      "#citazioni",
+      "#cambiamento",
+      "#darwin",
+      "#adattarsi",
+      "#evoluzione",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-07T05:13:51.976284+00:00"
+  },
+  {
+    "quote": "Ho fallito ancora e ancora nella mia vita. Ed è per questo che ho successo.",
+    "author": "Michael Jordan",
+    "category": "fallimento",
+    "caption": "L'errore non è il contrario del successo: è una delle sue tappe obbligate.",
+    "hashtags": [
+      "#citazioni",
+      "#fallimento",
+      "#michaeljordan",
+      "#successo",
+      "#riprovare",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-07T05:13:51.976288+00:00"
+  },
+  {
+    "quote": "Non è la più forte delle specie che sopravvive, né la più intelligente, ma quella più ricettiva al cambiamento.",
+    "author": "Charles Darwin",
+    "category": "crescita personale",
+    "caption": "Crescere è accettare di non essere più la versione di ieri.",
+    "hashtags": [
+      "#citazioni",
+      "#crescita",
+      "#darwin",
+      "#evoluzione",
+      "#cambiamento",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-07T05:13:51.976294+00:00"
   }
 ]

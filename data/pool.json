@@ -1,275 +1,5 @@
 [
   {
-    "quote": "La casa non è un luogo, è una sensazione.",
-    "author": "Cecelia Ahern",
-    "category": "famiglia",
-    "caption": "Puoi cambiare indirizzo mille volte, ma la casa la porti dentro.",
-    "hashtags": [
-      "#famiglia",
-      "#casa",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#radici",
-      "#sentimenti"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153211+00:00"
-  },
-  {
-    "quote": "La solitudine non è l'assenza di persone, è l'assenza di senso.",
-    "author": "Anonimo",
-    "category": "solitudine",
-    "caption": "Si può essere soli in mezzo a una folla, e pieni in una stanza vuota.",
-    "hashtags": [
-      "#solitudine",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#senso",
-      "#silenzio",
-      "#anima"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153214+00:00"
-  },
-  {
-    "quote": "Non rimandare a domani quello che puoi fare oggi: domani è il giorno in cui i pigri hanno sempre intenzione di fare tutto.",
-    "author": "Proverbio",
-    "category": "tempo",
-    "caption": "Il tempo non aspetta: tu puoi decidere di non farlo aspettare.",
-    "hashtags": [
-      "#tempo",
-      "#proverbio",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#oggi",
-      "#azioni"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153217+00:00"
-  },
-  {
-    "quote": "I sogni non scadono, scadono le persone che smettono di crederci.",
-    "author": "Anonimo",
-    "category": "sogni",
-    "caption": "Finché ci credi, nessun sogno ha una data di scadenza.",
-    "hashtags": [
-      "#sogni",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#credere",
-      "#futuro",
-      "#desideri"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153222+00:00"
-  },
-  {
-    "quote": "L'ambizione è il motore del mondo, ma senza freni diventa il suo incidente.",
-    "author": "Anonimo",
-    "category": "ambizione",
-    "caption": "Spingi forte, ma tieni sempre le mani sul volante.",
-    "hashtags": [
-      "#ambizione",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#equilibrio",
-      "#motore",
-      "#obiettivi"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153225+00:00"
-  },
-  {
-    "quote": "Scegli un lavoro che ami e non dovrai lavorare neanche un giorno della tua vita: ma sappi che l'amore per il lavoro si costruisce, non si trova.",
-    "author": "Confucio",
-    "category": "lavoro",
-    "caption": "Il lavoro che ami non è un colpo di fortuna: è una relazione da coltivare.",
-    "hashtags": [
-      "#lavoro",
-      "#confucio",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#passione",
-      "#carriera"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153228+00:00"
-  },
-  {
-    "quote": "Un leader è un venditore di speranza.",
-    "author": "Napoleone Bonaparte",
-    "category": "leadership",
-    "caption": "Guidare significa dare agli altri una ragione per alzarsi domani.",
-    "hashtags": [
-      "#leadership",
-      "#napoleone",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#speranza",
-      "#guida"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153231+00:00"
-  },
-  {
-    "quote": "Viaggiare è vivere due volte.",
-    "author": "Hans Christian Andersen",
-    "category": "viaggio",
-    "caption": "Ogni partenza è una seconda occasione per guardare il mondo.",
-    "hashtags": [
-      "#viaggio",
-      "#andersen",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#partire",
-      "#mondo"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153234+00:00"
-  },
-  {
-    "quote": "La nostalgia è il modo in cui il cuore ricorda di aver amato.",
-    "author": "Anonimo",
-    "category": "nostalgia",
-    "caption": "A volte la malinconia è solo amore che non sa dove andare.",
-    "hashtags": [
-      "#nostalgia",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#memoria",
-      "#cuore",
-      "#passato"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153237+00:00"
-  },
-  {
-    "quote": "La speranza è il sogno di chi è sveglio: non è certezza, è coraggio.",
-    "author": "Aristotele",
-    "category": "speranza",
-    "caption": "Sperare non è ingenuità: è una forma silenziosa di coraggio.",
-    "hashtags": [
-      "#speranza",
-      "#aristotele",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#coraggio",
-      "#futuro"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153241+00:00"
-  },
-  {
-    "quote": "Le delusioni sono il pedaggio che paghiamo per aver creduto in qualcosa.",
-    "author": "Anonimo",
-    "category": "delusione",
-    "caption": "Se non hai mai sperato, non hai mai nemmeno vissuto davvero.",
-    "hashtags": [
-      "#delusione",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#fiducia",
-      "#aspettative",
-      "#crescere"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153244+00:00"
-  },
-  {
-    "quote": "L'ironia è la cortesia della disperazione.",
-    "author": "Anonimo",
-    "category": "ironia",
-    "caption": "A volte l'unico modo di non affogare è riderci sopra.",
-    "hashtags": [
-      "#ironia",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#umorismo",
-      "#vita",
-      "#sorriso"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153247+00:00"
-  },
-  {
-    "quote": "La filosofia non serve a spiegare il mondo, ma a imparare a viverci dentro.",
-    "author": "Anonimo",
-    "category": "filosofia",
-    "caption": "Non tutte le domande vogliono una risposta: alcune vogliono compagnia.",
-    "hashtags": [
-      "#filosofia",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#domande",
-      "#pensiero",
-      "#saggezza"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153250+00:00"
-  },
-  {
-    "quote": "Il minimalismo non è rinunciare a tutto, è tenere solo ciò che ti rende più libero.",
-    "author": "Anonimo",
-    "category": "minimalismo",
-    "caption": "Togliere il superfluo non è perdere: è ritrovare spazio.",
-    "hashtags": [
-      "#minimalismo",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#essenziale",
-      "#spazio",
-      "#semplicità"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153283+00:00"
-  },
-  {
-    "quote": "La pace non è assenza di conflitto, è la capacità di gestirlo senza perdere te stesso.",
-    "author": "Anonimo",
-    "category": "pace",
-    "caption": "La calma non è un posto tranquillo: è un modo di stare nel caos.",
-    "hashtags": [
-      "#pace",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#calma",
-      "#conflitto",
-      "#equilibrio"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153288+00:00"
-  },
-  {
-    "quote": "Lo sport non ti insegna a vincere, ti insegna a perdere e a ricominciare.",
-    "author": "Anonimo",
-    "category": "sport",
-    "caption": "La palestra più vera è quella che ti allena a rialzarti.",
-    "hashtags": [
-      "#sport",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#allenamento",
-      "#sconfitta",
-      "#ripartire"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153293+00:00"
-  },
-  {
-    "quote": "La giovinezza è una bella cosa, ma la maturità è una cosa più bella ancora: è la giovinezza che ha imparato a stare al mondo.",
-    "author": "Anonimo",
-    "category": "maturità",
-    "caption": "Invecchiare non è perdere anni: è guadagnare sguardo.",
-    "hashtags": [
-      "#maturità",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#giovinezza",
-      "#saggezza",
-      "#crescere"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153298+00:00"
-  },
-  {
-    "quote": "Il destino non è una strada già scritta, è il nome che diamo alle nostre scelte.",
-    "author": "Anonimo",
-    "category": "destino",
-    "caption": "Non aspettare che il destino bussi: sei tu la porta.",
-    "hashtags": [
-      "#destino",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#scelte",
-      "#futuro",
-      "#responsabilità"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153301+00:00"
-  },
-  {
     "quote": "Il perdono non assolve chi ti ha ferito: libera te.",
     "author": "Anonimo",
     "category": "perdono",
@@ -7340,5 +7070,275 @@
       "#anima"
     ],
     "generated_at": "2026-12-08T00:58:17.732834+00:00"
+  },
+  {
+    "quote": "Non c'è nulla di più forte del vero affetto.",
+    "author": "Seneca",
+    "category": "amore",
+    "caption": "L'affetto vero non ha bisogno di rumore: si sente.",
+    "hashtags": [
+      "#citazioni",
+      "#amore",
+      "#seneca",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#sentimenti"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026647+00:00"
+  },
+  {
+    "quote": "La cosa più importante è non smettere di domandarsi perché.",
+    "author": "Albert Einstein",
+    "category": "motivazione",
+    "caption": "La curiosità è il motore che non si spegne mai.",
+    "hashtags": [
+      "#citazioni",
+      "#motivazione",
+      "#einstein",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#curiosità"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026679+00:00"
+  },
+  {
+    "quote": "La costanza è la madre di ogni virtù.",
+    "author": "Publilio Siro",
+    "category": "disciplina",
+    "caption": "Piccoli gesti ripetuti ogni giorno costruiscono grandi risultati.",
+    "hashtags": [
+      "#citazioni",
+      "#disciplina",
+      "#costanza",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#abitudini"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026683+00:00"
+  },
+  {
+    "quote": "Chi non ha paura di nulla non ha nemmeno il coraggio di vivere.",
+    "author": "Fëdor Dostoevskij",
+    "category": "coraggio",
+    "caption": "Il coraggio non è assenza di paura, è saperci convivere.",
+    "hashtags": [
+      "#citazioni",
+      "#coraggio",
+      "#dostoevskij",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#paura"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026686+00:00"
+  },
+  {
+    "quote": "Il successo non è mai definitivo, il fallimento non è mai fatale: conta il coraggio di continuare.",
+    "author": "Winston Churchill",
+    "category": "successo",
+    "caption": "Non è la caduta a definirti, ma la voglia di ripartire.",
+    "hashtags": [
+      "#citazioni",
+      "#successo",
+      "#churchill",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#determinazione"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026689+00:00"
+  },
+  {
+    "quote": "Fallire è doloroso, ma non provare è peggio.",
+    "author": "George Eliot",
+    "category": "fallimento",
+    "caption": "Meglio un errore che un rimpianto.",
+    "hashtags": [
+      "#citazioni",
+      "#fallimento",
+      "#georgeeliot",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#errori"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026691+00:00"
+  },
+  {
+    "quote": "La resilienza è la capacità di trasformare il dolore in forza.",
+    "author": "Boris Cyrulnik",
+    "category": "resilienza",
+    "caption": "Anche dalle crepe più profonde può passare la luce.",
+    "hashtags": [
+      "#citazioni",
+      "#resilienza",
+      "#cyrulnik",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#forza"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026694+00:00"
+  },
+  {
+    "quote": "Non c'è nulla di più difficile che cambiare se stessi, ma è l'unico cambiamento che conta.",
+    "author": "Lev Tolstoj",
+    "category": "cambiamento",
+    "caption": "Ogni trasformazione inizia da uno sguardo nuovo su di sé.",
+    "hashtags": [
+      "#citazioni",
+      "#cambiamento",
+      "#tolstoj",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#trasformazione"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026696+00:00"
+  },
+  {
+    "quote": "La felicità non è qualcosa che si trova, ma qualcosa che si costruisce.",
+    "author": "Epicuro",
+    "category": "felicità",
+    "caption": "La felicità è un cantiere aperto, non un traguardo.",
+    "hashtags": [
+      "#citazioni",
+      "#felicità",
+      "#epicuro",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#gioia"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026703+00:00"
+  },
+  {
+    "quote": "Un amico è una persona con cui si può pensare ad alta voce.",
+    "author": "Ralph Waldo Emerson",
+    "category": "amicizia",
+    "caption": "Ci sono amici che sono casa, anche quando sono lontani.",
+    "hashtags": [
+      "#citazioni",
+      "#amicizia",
+      "#emerson",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#amici"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026706+00:00"
+  },
+  {
+    "quote": "La famiglia è la patria del cuore.",
+    "author": "Giuseppe Mazzini",
+    "category": "famiglia",
+    "caption": "Dove c'è affetto vero, lì c'è casa.",
+    "hashtags": [
+      "#citazioni",
+      "#famiglia",
+      "#mazzini",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#casa"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026708+00:00"
+  },
+  {
+    "quote": "La solitudine è il momento in cui si può ascoltare la propria anima.",
+    "author": "Hermann Hesse",
+    "category": "solitudine",
+    "caption": "A volte stare soli è il modo migliore per ritrovarsi.",
+    "hashtags": [
+      "#citazioni",
+      "#solitudine",
+      "#hesse",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#silenzio"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026710+00:00"
+  },
+  {
+    "quote": "Il tempo è il più saggio dei consiglieri.",
+    "author": "Plutarco",
+    "category": "tempo",
+    "caption": "Il tempo non guarisce tutto, ma insegna molto.",
+    "hashtags": [
+      "#citazioni",
+      "#tempo",
+      "#plutarco",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#saggezza"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026713+00:00"
+  },
+  {
+    "quote": "I sogni sono la risposta alle domande che non sapevamo di avere.",
+    "author": "Carl Jung",
+    "category": "sogni",
+    "caption": "Ascolta i tuoi sogni: parlano una lingua che conosci già.",
+    "hashtags": [
+      "#citazioni",
+      "#sogni",
+      "#jung",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#inconscio"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026716+00:00"
+  },
+  {
+    "quote": "L'ambizione è la passione che muove le montagne.",
+    "author": "Napoleone Bonaparte",
+    "category": "ambizione",
+    "caption": "Sogna in grande, ma resta fedele a ciò che sei.",
+    "hashtags": [
+      "#citazioni",
+      "#ambizione",
+      "#napoleone",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#obiettivi"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026718+00:00"
+  },
+  {
+    "quote": "Un leader è colui che conosce la strada, la percorre e la mostra.",
+    "author": "John C. Maxwell",
+    "category": "leadership",
+    "caption": "Guidare significa camminare per primi, non solo indicare.",
+    "hashtags": [
+      "#citazioni",
+      "#leadership",
+      "#maxwell",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#guida"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026721+00:00"
+  },
+  {
+    "quote": "La libertà è il diritto di essere se stessi senza chiedere permesso.",
+    "author": "Rosa Luxemburg",
+    "category": "libertà",
+    "caption": "Essere liberi è poter scegliere chi essere, ogni giorno.",
+    "hashtags": [
+      "#citazioni",
+      "#libertà",
+      "#luxemburg",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#diritti"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026723+00:00"
+  },
+  {
+    "quote": "La semplicità è la massima espressione della raffinatezza.",
+    "author": "Leonardo da Vinci",
+    "category": "minimalismo",
+    "caption": "Togliere il superfluo è il modo più elegante di esserci.",
+    "hashtags": [
+      "#citazioni",
+      "#minimalismo",
+      "#leonardo",
+      "#frasi",
+      "#dimmeloconunacitazione",
+      "#semplicità"
+    ],
+    "generated_at": "2026-12-08T22:48:14.026728+00:00"
   }
 ]

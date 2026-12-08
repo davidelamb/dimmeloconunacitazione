@@ -1,305 +1,5 @@
 [
   {
-    "quote": "La felicità non è qualcosa di pronto: viene dalle tue azioni.",
-    "author": "Dalai Lama",
-    "category": "felicità",
-    "caption": "La felicità si costruisce con piccoli gesti quotidiani.",
-    "hashtags": [
-      "#felicità",
-      "#dalailama",
-      "#citazioni",
-      "#gioia",
-      "#benessere",
-      "#quotidiano"
-    ],
-    "generated_at": "2026-11-08T17:23:52.092618+00:00"
-  },
-  {
-    "quote": "L'amicizia è una sola anima in due corpi.",
-    "author": "Aristotele",
-    "category": "amicizia",
-    "caption": "Un vero amico è una parte di te che cammina nel mondo.",
-    "hashtags": [
-      "#amicizia",
-      "#aristotele",
-      "#citazioni",
-      "#amici",
-      "#filosofia",
-      "#legame"
-    ],
-    "generated_at": "2026-11-08T17:23:52.092623+00:00"
-  },
-  {
-    "quote": "La famiglia non è un'importante cosa, è tutto.",
-    "author": "Michael J. Fox",
-    "category": "famiglia",
-    "caption": "Nelle giornate difficili, la famiglia è il posto dove tornare.",
-    "hashtags": [
-      "#famiglia",
-      "#citazioni",
-      "#amore",
-      "#casa",
-      "#legame",
-      "#insieme"
-    ],
-    "generated_at": "2026-11-08T17:23:52.092631+00:00"
-  },
-  {
-    "quote": "La disciplina è la libertà.",
-    "author": "Jocko Willink",
-    "category": "disciplina",
-    "caption": "Sembra un paradosso, ma è così: le regole che ti dai ti rendono libero.",
-    "hashtags": [
-      "#disciplina",
-      "#libertà",
-      "#abitudini",
-      "#costanza",
-      "#quotidiano",
-      "#mente"
-    ],
-    "generated_at": "2026-11-09T21:45:00.095952+00:00"
-  },
-  {
-    "quote": "Non è la montagna che conquistiamo, ma noi stessi.",
-    "author": "Edmund Hillary",
-    "category": "coraggio",
-    "caption": "Ogni salita è in realtà una discesa dentro.",
-    "hashtags": [
-      "#coraggio",
-      "#montagna",
-      "#sfida",
-      "#crescita",
-      "#impresa",
-      "#oltreilimiti"
-    ],
-    "generated_at": "2026-11-09T21:45:00.095982+00:00"
-  },
-  {
-    "quote": "La felicità non è qualcosa di già fatto: viene dalle tue azioni.",
-    "author": "Dalai Lama",
-    "category": "felicità",
-    "caption": "Non si aspetta: si costruisce, gesto dopo gesto.",
-    "hashtags": [
-      "#felicità",
-      "#dalailama",
-      "#azioni",
-      "#quotidiano",
-      "#gioia",
-      "#scelte"
-    ],
-    "generated_at": "2026-11-09T21:45:00.095991+00:00"
-  },
-  {
-    "quote": "La fantasia è più importante della conoscenza.",
-    "author": "Albert Einstein",
-    "category": "sogni",
-    "caption": "La conoscenza ha dei confini, l'immaginazione no.",
-    "hashtags": [
-      "#sogni",
-      "#fantasia",
-      "#einstein",
-      "#immaginazione",
-      "#creatività",
-      "#futuro"
-    ],
-    "generated_at": "2026-11-09T21:45:00.095995+00:00"
-  },
-  {
-    "quote": "Il talento vince le partite, ma il lavoro di squadra vince i campionati.",
-    "author": "Michael Jordan",
-    "category": "sport",
-    "caption": "Da soli si corre, insieme si arriva.",
-    "hashtags": [
-      "#sport",
-      "#squadra",
-      "#michaeljordan",
-      "#lavorodisquadra",
-      "#vittoria",
-      "#insieme"
-    ],
-    "generated_at": "2026-11-09T21:45:00.095999+00:00"
-  },
-  {
-    "quote": "Non c'è amicizia senza fiducia.",
-    "author": "Epicuro",
-    "category": "amicizia",
-    "caption": "Puoi chiamarlo amico solo quando non hai più bisogno di spiegarti.",
-    "hashtags": [
-      "#amicizia",
-      "#fiducia",
-      "#epicuro",
-      "#legami",
-      "#verità",
-      "#insieme"
-    ],
-    "generated_at": "2026-11-09T21:45:00.096004+00:00"
-  },
-  {
-    "quote": "Il coraggio è la prima delle qualità umane, perché rende possibili tutte le altre.",
-    "author": "Winston Churchill",
-    "category": "coraggio",
-    "caption": "Senza quel primo passo, il resto resta solo un'idea.",
-    "hashtags": [
-      "#coraggio",
-      "#churchill",
-      "#qualità",
-      "#paura",
-      "#azione",
-      "#forza"
-    ],
-    "generated_at": "2026-11-09T21:45:00.096009+00:00"
-  },
-  {
-    "quote": "Non ho nulla da offrire tranne sangue, fatica, lacrime e sudore.",
-    "author": "Winston Churchill",
-    "category": "motivazione",
-    "caption": "Le cose che valgono davvero non arrivano mai gratis.",
-    "hashtags": [
-      "#motivazione",
-      "#sacrificio",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#sudore",
-      "#obiettivi"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153154+00:00"
-  },
-  {
-    "quote": "La libertà degli altri finisce dove comincia la mia.",
-    "author": "John Stuart Mill",
-    "category": "libertà",
-    "caption": "Essere liberi non significa calpestare i confini di qualcun altro.",
-    "hashtags": [
-      "#libertà",
-      "#rispetto",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#confini",
-      "#società"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153177+00:00"
-  },
-  {
-    "quote": "Chi guarda fuori sogna, chi guarda dentro si sveglia.",
-    "author": "Carl Gustav Jung",
-    "category": "consapevolezza",
-    "caption": "Il viaggio più utile è quello che fai dentro te stesso.",
-    "hashtags": [
-      "#consapevolezza",
-      "#jung",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#introspezione",
-      "#crescita"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153182+00:00"
-  },
-  {
-    "quote": "Non si vede bene che col cuore: l'essenziale è invisibile agli occhi.",
-    "author": "Antoine de Saint-Exupéry",
-    "category": "amore",
-    "caption": "Le cose più importanti non si misurano, si sentono.",
-    "hashtags": [
-      "#amore",
-      "#piccoloprincipe",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#cuore",
-      "#essenziale"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153186+00:00"
-  },
-  {
-    "quote": "La vita non è né lunga né breve: è larga.",
-    "author": "Luciano De Crescenzo",
-    "category": "vita",
-    "caption": "Forse non conta quanto duriamo, ma quanto riusciamo ad abbracciare.",
-    "hashtags": [
-      "#vita",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#filosofia",
-      "#decrecenzo",
-      "#vivere"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153189+00:00"
-  },
-  {
-    "quote": "La cosa più difficile non è prendere una decisione, ma accettarne le conseguenze.",
-    "author": "Paulo Coelho",
-    "category": "scelte",
-    "caption": "Ogni scelta porta con sé un prezzo: meglio saperlo prima.",
-    "hashtags": [
-      "#scelte",
-      "#coelho",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#responsabilità",
-      "#decisioni"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153193+00:00"
-  },
-  {
-    "quote": "Il successo non è mai definitivo, il fallimento non è mai fatale: conta il coraggio di continuare.",
-    "author": "Winston Churchill",
-    "category": "resilienza",
-    "caption": "Né in cima né a terra: quello che conta è non fermarsi.",
-    "hashtags": [
-      "#resilienza",
-      "#churchill",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#coraggio",
-      "#continua"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153196+00:00"
-  },
-  {
-    "quote": "Non si può impedire agli uccelli del dolore di volare sopra la tua testa, ma puoi impedire che ti facciano il nido nei capelli.",
-    "author": "Proverbio cinese",
-    "category": "forza",
-    "caption": "Il dolore passa: sei tu a decidere se lasciarlo restare.",
-    "hashtags": [
-      "#forza",
-      "#proverbio",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#dolore",
-      "#mente"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153199+00:00"
-  },
-  {
-    "quote": "La gentilezza è una lingua che i sordi possono sentire e i ciechi possono vedere.",
-    "author": "Mark Twain",
-    "category": "gratitudine",
-    "caption": "Non serve gridare per farsi capire: basta essere gentili.",
-    "hashtags": [
-      "#gentilezza",
-      "#twain",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#gratitudine",
-      "#umanità"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153203+00:00"
-  },
-  {
-    "quote": "Un amico è colui che ti conosce e ti ama lo stesso.",
-    "author": "Elbert Hubbard",
-    "category": "amicizia",
-    "caption": "La vera amicizia non chiede che tu sia perfetto.",
-    "hashtags": [
-      "#amicizia",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#hubbard",
-      "#affetto",
-      "#verità"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153208+00:00"
-  },
-  {
     "quote": "La casa non è un luogo, è una sensazione.",
     "author": "Cecelia Ahern",
     "category": "famiglia",
@@ -7340,5 +7040,305 @@
       "#dimmeloconunacitazione"
     ],
     "generated_at": "2026-12-07T05:13:51.976294+00:00"
+  },
+  {
+    "quote": "Non ho mai incontrato una persona così ignorante da non poter imparare qualcosa da lei.",
+    "author": "Galileo Galilei",
+    "category": "crescita personale",
+    "caption": "Ogni persona che incroci ha una lezione nascosta in tasca. Anche quella che non sopporti.",
+    "hashtags": [
+      "#crescitapersonale",
+      "#galileo",
+      "#lezionidivita",
+      "#umilta",
+      "#imparare",
+      "#citazioni"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732733+00:00"
+  },
+  {
+    "quote": "Non c'è nulla di più difficile del non mentire a se stessi.",
+    "author": "Fëdor Dostoevskij",
+    "category": "consapevolezza",
+    "caption": "La bugia più pericolosa è quella che ci raccontiamo allo specchio ogni mattina.",
+    "hashtags": [
+      "#consapevolezza",
+      "#dostoevskij",
+      "#onesta",
+      "#verita",
+      "#citazioni",
+      "#riflessioni"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732761+00:00"
+  },
+  {
+    "quote": "Un uomo che non legge non ha alcun vantaggio su un uomo che non sa leggere.",
+    "author": "Mark Twain",
+    "category": "crescita personale",
+    "caption": "I libri non letti sono porte che restano chiuse. E tu hai le chiavi in tasca.",
+    "hashtags": [
+      "#libri",
+      "#lettura",
+      "#marktwain",
+      "#crescita",
+      "#citazioni",
+      "#cultura"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732766+00:00"
+  },
+  {
+    "quote": "Chi controlla il passato controlla il futuro.",
+    "author": "George Orwell",
+    "category": "filosofia",
+    "caption": "La memoria è potere. Chi la cancella, decide anche dove andrai domani.",
+    "hashtags": [
+      "#orwell",
+      "#memoria",
+      "#filosofia",
+      "#passato",
+      "#citazioni",
+      "#consapevolezza"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732770+00:00"
+  },
+  {
+    "quote": "La vita è troppo importante per essere presa sul serio.",
+    "author": "Oscar Wilde",
+    "category": "ironia",
+    "caption": "A volte l'unico modo sano di affrontare il mondo è riderci sopra. Con eleganza.",
+    "hashtags": [
+      "#ironia",
+      "#oscarwilde",
+      "#leggerezza",
+      "#citazioni",
+      "#umorismo",
+      "#vita"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732774+00:00"
+  },
+  {
+    "quote": "Non ho paura delle tempeste, perché sto imparando a navigare la mia nave.",
+    "author": "Louisa May Alcott",
+    "category": "resilienza",
+    "caption": "Non serve aspettare il mare calmo. Serve imparare a tenere la barra dritta.",
+    "hashtags": [
+      "#resilienza",
+      "#tempeste",
+      "#navigare",
+      "#citazioni",
+      "#forza",
+      "#coraggio"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732777+00:00"
+  },
+  {
+    "quote": "Ci vuole coraggio per crescere e diventare chi sei davvero.",
+    "author": "E.E. Cummings",
+    "category": "coraggio",
+    "caption": "Essere se stessi è la cosa più rivoluzionaria che puoi fare oggi.",
+    "hashtags": [
+      "#coraggio",
+      "#eecummings",
+      "#autenticita",
+      "#citazioni",
+      "#essereSeStessi",
+      "#crescita"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732782+00:00"
+  },
+  {
+    "quote": "La cosa più grande che puoi fare è amare ed essere amato.",
+    "author": "Madre Teresa di Calcutta",
+    "category": "amore",
+    "caption": "Non serve fare cose enormi. A volte basta restare, con il cuore aperto.",
+    "hashtags": [
+      "#amore",
+      "#madreteresa",
+      "#citazioni",
+      "#cuore",
+      "#relazioni",
+      "#gentilezza"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732790+00:00"
+  },
+  {
+    "quote": "Un viaggio di mille miglia inizia con un passo.",
+    "author": "Lao Tzu",
+    "category": "viaggio",
+    "caption": "Non serve vedere tutta la strada. Basta alzare il piede e fare il primo passo.",
+    "hashtags": [
+      "#viaggio",
+      "#laotzu",
+      "#primoPasso",
+      "#citazioni",
+      "#cammino",
+      "#filosofiaorientale"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732794+00:00"
+  },
+  {
+    "quote": "La cosa più difficile è conoscere se stessi.",
+    "author": "Talete",
+    "category": "consapevolezza",
+    "caption": "Lo specchio più onesto non è quello del bagno: è quello delle tue scelte.",
+    "hashtags": [
+      "#consapevolezza",
+      "#talete",
+      "#conoscersi",
+      "#citazioni",
+      "#filosofia",
+      "#riflessioni"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732799+00:00"
+  },
+  {
+    "quote": "La vera libertà è poter scegliere chi essere.",
+    "author": "Jean-Paul Sartre",
+    "category": "libertà",
+    "caption": "Non sei libero quando non hai vincoli. Sei libero quando scegli con coscienza.",
+    "hashtags": [
+      "#libertà",
+      "#sartre",
+      "#scelte",
+      "#citazioni",
+      "#esistenzialismo",
+      "#filosofia"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732803+00:00"
+  },
+  {
+    "quote": "La leadership è l'arte di far fare a qualcuno qualcosa che tu vuoi fare, perché lui vuole farlo.",
+    "author": "Dwight D. Eisenhower",
+    "category": "leadership",
+    "caption": "Comandare è facile. Ispirare è tutta un'altra storia.",
+    "hashtags": [
+      "#leadership",
+      "#eisenhower",
+      "#citazioni",
+      "#guidare",
+      "#squadra",
+      "#ispirazione"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732806+00:00"
+  },
+  {
+    "quote": "Non c'è niente di più forte di un cuore che sa aspettare.",
+    "author": "Gustave Flaubert",
+    "category": "pazienza",
+    "caption": "Aspettare non è perdere tempo. È prepararsi al momento giusto.",
+    "hashtags": [
+      "#pazienza",
+      "#flaubert",
+      "#citazioni",
+      "#attesa",
+      "#forza",
+      "#fiducia"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732809+00:00"
+  },
+  {
+    "quote": "La giovinezza è l'unica cosa che vale la pena di essere sprecata.",
+    "author": "George Bernard Shaw",
+    "category": "giovinezza",
+    "caption": "Sbaglia, corri, esagera. La giovinezza è fatta per essere consumata, non conservata.",
+    "hashtags": [
+      "#giovinezza",
+      "#georgebernardshaw",
+      "#citazioni",
+      "#vita",
+      "#spensieratezza",
+      "#giovani"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732812+00:00"
+  },
+  {
+    "quote": "Non c'è nulla di più pericoloso di un'idea quando è l'unica che hai.",
+    "author": "Émile-Auguste Chartier",
+    "category": "filosofia",
+    "caption": "Le certezze assolute sono la gabbia più comoda che esista.",
+    "hashtags": [
+      "#filosofia",
+      "#idee",
+      "#citazioni",
+      "#pensierocritico",
+      "#dubbio",
+      "#consapevolezza"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732815+00:00"
+  },
+  {
+    "quote": "La cosa più bella della vita è avere qualcuno che ti capisce senza spiegazioni.",
+    "author": "Anonimo",
+    "category": "amicizia",
+    "caption": "Le parole sono importanti, ma il silenzio condiviso con la persona giusta vale di più.",
+    "hashtags": [
+      "#amicizia",
+      "#comprensione",
+      "#citazioni",
+      "#relazioni",
+      "#silenzio",
+      "#affetto"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732821+00:00"
+  },
+  {
+    "quote": "La maturità è quando smetti di cercare scuse e cominci a cercare soluzioni.",
+    "author": "Anonimo",
+    "category": "maturità",
+    "caption": "Crescere è un passaggio di consegne: da vittima a responsabile.",
+    "hashtags": [
+      "#maturità",
+      "#responsabilita",
+      "#citazioni",
+      "#crescita",
+      "#scelte",
+      "#consapevolezza"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732824+00:00"
+  },
+  {
+    "quote": "La delusione è il prezzo che paghiamo per aver creduto in qualcosa.",
+    "author": "Anonimo",
+    "category": "delusione",
+    "caption": "Ma credere ne è valsa la pena. Sempre. Anche quando fa male.",
+    "hashtags": [
+      "#delusione",
+      "#fiducia",
+      "#citazioni",
+      "#relazioni",
+      "#dolore",
+      "#crescita"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732827+00:00"
+  },
+  {
+    "quote": "Il perdono non cancella il passato, ma libera il futuro.",
+    "author": "Anonimo",
+    "category": "perdono",
+    "caption": "Perdonare non è dimenticare. È smettere di portare quel peso ogni giorno.",
+    "hashtags": [
+      "#perdono",
+      "#liberazione",
+      "#citazioni",
+      "#passato",
+      "#pace",
+      "#cuore"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732830+00:00"
+  },
+  {
+    "quote": "La pace non è l'assenza di rumore, ma la presenza di senso.",
+    "author": "Anonimo",
+    "category": "pace",
+    "caption": "Puoi avere silenzio intorno e caos dentro. La pace vera è un'altra cosa.",
+    "hashtags": [
+      "#pace",
+      "#interiorita",
+      "#citazioni",
+      "#benessere",
+      "#silenzio",
+      "#anima"
+    ],
+    "generated_at": "2026-12-08T00:58:17.732834+00:00"
   }
 ]

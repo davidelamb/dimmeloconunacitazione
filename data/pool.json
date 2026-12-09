@@ -1,48 +1,5 @@
 [
   {
-    "quote": "Il perdono non assolve chi ti ha ferito: libera te.",
-    "author": "Anonimo",
-    "category": "perdono",
-    "caption": "Perdonare non è dire che va bene: è smettere di portare il peso.",
-    "hashtags": [
-      "#perdono",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#libertà",
-      "#ferite",
-      "#pace"
-    ],
-    "generated_at": "2026-11-10T05:14:44.153307+00:00"
-  },
-  {
-    "quote": "La vita è ciò che accade mentre sei impegnato a fare altri progetti.",
-    "author": "John Lennon",
-    "category": "vita",
-    "caption": "Forse il piano migliore è lasciare un po' di spazio agli imprevisti.",
-    "hashtags": [
-      "#citazioni",
-      "#vita",
-      "#imprevisti",
-      "#presente",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-10T19:03:29.738211+00:00"
-  },
-  {
-    "quote": "Non è che abbiamo poco tempo, è che ne perdiamo molto.",
-    "author": "Seneca",
-    "category": "tempo",
-    "caption": "Il problema non è l'orologio: è come lo guardiamo.",
-    "hashtags": [
-      "#citazioni",
-      "#tempo",
-      "#seneca",
-      "#filosofia",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-10T19:03:29.738264+00:00"
-  },
-  {
     "quote": "Tra stimolo e risposta c'è uno spazio, e in quello spazio sta la nostra libertà.",
     "author": "Viktor Frankl",
     "category": "libertà",
@@ -7340,5 +7297,50 @@
       "#semplicità"
     ],
     "generated_at": "2026-12-08T22:48:14.026728+00:00"
+  },
+  {
+    "quote": "Non c'è amore più sincero di quello che non chiede nulla in cambio.",
+    "author": "William Shakespeare",
+    "category": "amore",
+    "caption": "Amare senza contare è l'unico modo per farlo davvero.",
+    "hashtags": [
+      "#amore",
+      "#citazioni",
+      "#shakespeare",
+      "#senzapretese",
+      "#cuore",
+      "#parole"
+    ],
+    "generated_at": "2026-12-09T08:35:59.472509+00:00"
+  },
+  {
+    "quote": "Non ho fallito. Ho solo trovato diecimila modi che non funzionano.",
+    "author": "Thomas Edison",
+    "category": "fallimento",
+    "caption": "Ogni errore è un dato in più, non una condanna.",
+    "hashtags": [
+      "#fallimento",
+      "#edison",
+      "#citazioni",
+      "#errori",
+      "#riprovare",
+      "#resilienza"
+    ],
+    "generated_at": "2026-12-09T08:35:59.472548+00:00"
+  },
+  {
+    "quote": "Un amico è una persona con cui puoi pensare ad alta voce.",
+    "author": "Ralph Waldo Emerson",
+    "category": "amicizia",
+    "caption": "Quel raro privilegio di non dover spiegare ogni pensiero.",
+    "hashtags": [
+      "#amicizia",
+      "#emerson",
+      "#citazioni",
+      "#fiducia",
+      "#pensieri",
+      "#insieme"
+    ],
+    "generated_at": "2026-12-09T08:35:59.472559+00:00"
   }
 ]

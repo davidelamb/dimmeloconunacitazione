@@ -1,50 +1,5 @@
 [
   {
-    "quote": "La giovinezza è una bella cosa, ma la maturità è una cosa più bella ancora.",
-    "author": "George Bernard Shaw",
-    "category": "maturità",
-    "caption": "Crescere non è perdere freschezza: è imparare a usarla meglio.",
-    "hashtags": [
-      "#citazioni",
-      "#maturità",
-      "#georgebernardshaw",
-      "#crescita",
-      "#giovinezza",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-11T19:00:13.362522+00:00"
-  },
-  {
-    "quote": "La consapevolezza di sé è l'inizio di ogni saggezza.",
-    "author": "Socrate",
-    "category": "consapevolezza",
-    "caption": "Prima di cambiare il mondo, prova a guardarti dentro con onestà.",
-    "hashtags": [
-      "#citazioni",
-      "#consapevolezza",
-      "#socrate",
-      "#saggezza",
-      "#conoscenza",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-11T19:00:13.362527+00:00"
-  },
-  {
-    "quote": "La vita è quella cosa che accade mentre noi siamo impegnati a fare altro.",
-    "author": "John Lennon",
-    "category": "vita",
-    "caption": "Alza lo sguardo: la vita sta succedendo proprio ora.",
-    "hashtags": [
-      "#citazioni",
-      "#vita",
-      "#presente",
-      "#dimmeloconunacitazione",
-      "#filosofia",
-      "#attimo"
-    ],
-    "generated_at": "2026-11-12T04:55:36.312725+00:00"
-  },
-  {
     "quote": "Il successo è la capacità di andare di fallimento in fallimento senza perdere entusiasmo.",
     "author": "Winston Churchill",
     "category": "successo",
@@ -7342,5 +7297,50 @@
       "#dimmeloconunacitazione"
     ],
     "generated_at": "2026-12-10T01:58:31.534863+00:00"
+  },
+  {
+    "quote": "Non possiamo fare grandi cose, solo piccole cose con grande amore.",
+    "author": "Madre Teresa di Calcutta",
+    "category": "amore",
+    "caption": "Le grandi rivoluzioni iniziano da gesti minuscoli e pieni di cura.",
+    "hashtags": [
+      "#amore",
+      "#piccoligesti",
+      "#madreteresa",
+      "#curaquotidiana",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-11T04:59:10.225929+00:00"
+  },
+  {
+    "quote": "Vivi come se dovessi morire domani. Impara come se dovessi vivere per sempre.",
+    "author": "Mahatma Gandhi",
+    "category": "vita",
+    "caption": "Equilibrio tra urgenza e pazienza: forse è tutto qui.",
+    "hashtags": [
+      "#vita",
+      "#gandhi",
+      "#equilibrio",
+      "#imparare",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-11T04:59:10.225960+00:00"
+  },
+  {
+    "quote": "Il modo per iniziare è smettere di parlare e cominciare a fare.",
+    "author": "Walt Disney",
+    "category": "motivazione",
+    "caption": "Le parole preparano, le azioni cambiano le cose.",
+    "hashtags": [
+      "#motivazione",
+      "#fare",
+      "#waltdisney",
+      "#azioni",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-11T04:59:10.225966+00:00"
   }
 ]

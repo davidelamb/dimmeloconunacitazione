@@ -1,65 +1,5 @@
 [
   {
-    "quote": "Il successo è la capacità di andare di fallimento in fallimento senza perdere entusiasmo.",
-    "author": "Winston Churchill",
-    "category": "successo",
-    "caption": "L'entusiasmo è la bussola quando i risultati tardano.",
-    "hashtags": [
-      "#citazioni",
-      "#successo",
-      "#entusiasmo",
-      "#churchill",
-      "#dimmeloconunacitazione",
-      "#motivazione"
-    ],
-    "generated_at": "2026-11-12T04:55:36.312750+00:00"
-  },
-  {
-    "quote": "Il fallimento è semplicemente l'opportunità di ricominciare, questa volta in modo più intelligente.",
-    "author": "Henry Ford",
-    "category": "fallimento",
-    "caption": "Ricominciare non è tornare indietro: è partire più preparati.",
-    "hashtags": [
-      "#citazioni",
-      "#fallimento",
-      "#ripartire",
-      "#henryford",
-      "#dimmeloconunacitazione",
-      "#resilienza"
-    ],
-    "generated_at": "2026-11-12T04:55:36.312756+00:00"
-  },
-  {
-    "quote": "Non ho nulla da offrire se non sangue, fatica, lacrime e sudore.",
-    "author": "Winston Churchill",
-    "category": "motivazione",
-    "caption": "Nessuna scorciatoia: il resto è marketing.",
-    "hashtags": [
-      "#motivazione",
-      "#citazioni",
-      "#churchill",
-      "#sudore",
-      "#impegno",
-      "#parolechecontano"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618294+00:00"
-  },
-  {
-    "quote": "L'uomo è condannato a essere libero.",
-    "author": "Jean-Paul Sartre",
-    "category": "libertà",
-    "caption": "La libertà non è un regalo: è una condanna da assumersi.",
-    "hashtags": [
-      "#libertà",
-      "#citazioni",
-      "#sartre",
-      "#filosofia",
-      "#scelte",
-      "#esistenza"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618322+00:00"
-  },
-  {
     "quote": "C'è sempre un po' di follia nell'amore. Ma c'è sempre un po' di ragione nella follia.",
     "author": "Friedrich Nietzsche",
     "category": "amore",
@@ -7342,5 +7282,61 @@
       "#dimmeloconunacitazione"
     ],
     "generated_at": "2026-12-11T04:59:10.225966+00:00"
+  },
+  {
+    "quote": "La vita è un'avventura audace o non è nulla.",
+    "author": "Helen Keller",
+    "category": "coraggio",
+    "caption": "Scegli l'avventura, anche quando fa paura.",
+    "hashtags": [
+      "#coraggio",
+      "#citazioni",
+      "#helenkeller",
+      "#vita",
+      "#avventura"
+    ],
+    "generated_at": "2026-12-13T03:33:17.887106+00:00"
+  },
+  {
+    "quote": "Non c'è amore più grande che dare la propria vita per gli amici.",
+    "author": "Vangelo di Giovanni",
+    "category": "amicizia",
+    "caption": "L'amicizia vera ha il coraggio del dono.",
+    "hashtags": [
+      "#amicizia",
+      "#citazioni",
+      "#amore",
+      "#dono",
+      "#legami"
+    ],
+    "generated_at": "2026-12-13T03:33:17.887130+00:00"
+  },
+  {
+    "quote": "Il successo è andare da un fallimento all'altro senza perdere l'entusiasmo.",
+    "author": "Winston Churchill",
+    "category": "successo",
+    "caption": "L'entusiasmo è la bussola del successo.",
+    "hashtags": [
+      "#successo",
+      "#churchill",
+      "#citazioni",
+      "#entusiasmo",
+      "#motivazione"
+    ],
+    "generated_at": "2026-12-13T03:33:17.887135+00:00"
+  },
+  {
+    "quote": "La resilienza è accettare la realtà e trovare un senso nella sofferenza.",
+    "author": "Viktor Frankl",
+    "category": "resilienza",
+    "caption": "Anche nel dolore si può trovare un senso.",
+    "hashtags": [
+      "#resilienza",
+      "#viktorfrankl",
+      "#citazioni",
+      "#sofferenza",
+      "#forza"
+    ],
+    "generated_at": "2026-12-13T03:33:17.887140+00:00"
   }
 ]

@@ -1,50 +1,5 @@
 [
   {
-    "quote": "C'è sempre un po' di follia nell'amore. Ma c'è sempre un po' di ragione nella follia.",
-    "author": "Friedrich Nietzsche",
-    "category": "amore",
-    "caption": "Nessuno ama con il solo cuore: serve anche la testa.",
-    "hashtags": [
-      "#amore",
-      "#citazioni",
-      "#nietzsche",
-      "#follia",
-      "#filosofia",
-      "#cuoreetesta"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618328+00:00"
-  },
-  {
-    "quote": "La vita non esaminata non vale la pena di essere vissuta.",
-    "author": "Socrate",
-    "category": "filosofia",
-    "caption": "Farsi domande non è tempo perso: è l'unico tempo speso bene.",
-    "hashtags": [
-      "#filosofia",
-      "#citazioni",
-      "#socrate",
-      "#domande",
-      "#pensiero",
-      "#vita"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618334+00:00"
-  },
-  {
-    "quote": "Chi ha un perché per vivere può sopportare quasi ogni come.",
-    "author": "Friedrich Nietzsche",
-    "category": "resilienza",
-    "caption": "Il senso è la spina dorsale che ti tiene in piedi.",
-    "hashtags": [
-      "#resilienza",
-      "#citazioni",
-      "#nietzsche",
-      "#senso",
-      "#forza",
-      "#filosofia"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618341+00:00"
-  },
-  {
     "quote": "Non è la morte che gli uomini dovrebbero temere, ma di non cominciare mai a vivere.",
     "author": "Marco Aurelio",
     "category": "coraggio",
@@ -7338,5 +7293,50 @@
       "#forza"
     ],
     "generated_at": "2026-12-13T03:33:17.887140+00:00"
+  },
+  {
+    "quote": "Nel mezzo delle difficoltà nasce l'opportunità.",
+    "author": "Albert Einstein",
+    "category": "resilienza",
+    "caption": "Non è ottimismo cieco: è lo sguardo che cerca la crepa da cui passa la luce.",
+    "hashtags": [
+      "#resilienza",
+      "#citazioni",
+      "#einstein",
+      "#opportunità",
+      "#crescita",
+      "#dimmeloConUnaCitazione"
+    ],
+    "generated_at": "2026-12-15T09:08:51.398475+00:00"
+  },
+  {
+    "quote": "La semplicità è la suprema raffinatezza.",
+    "author": "Leonardo da Vinci",
+    "category": "minimalismo",
+    "caption": "Togliere, togliere, togliere: finché resta solo l'essenziale.",
+    "hashtags": [
+      "#minimalismo",
+      "#semplicità",
+      "#leonardodavinci",
+      "#citazioni",
+      "#essenziale",
+      "#dimmeloConUnaCitazione"
+    ],
+    "generated_at": "2026-12-15T09:08:51.398498+00:00"
+  },
+  {
+    "quote": "Non importa quanto vai piano, purché tu non ti fermi.",
+    "author": "Confucio",
+    "category": "motivazione",
+    "caption": "La lentezza non è un difetto: è solo un altro passo.",
+    "hashtags": [
+      "#motivazione",
+      "#confucio",
+      "#citazioni",
+      "#costanza",
+      "#passi",
+      "#dimmeloConUnaCitazione"
+    ],
+    "generated_at": "2026-12-15T09:08:51.398521+00:00"
   }
 ]

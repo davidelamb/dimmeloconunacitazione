@@ -1,335 +1,5 @@
 [
   {
-    "quote": "Non è la morte che gli uomini dovrebbero temere, ma di non cominciare mai a vivere.",
-    "author": "Marco Aurelio",
-    "category": "coraggio",
-    "caption": "La paura più cara è quella di restare fermi.",
-    "hashtags": [
-      "#coraggio",
-      "#citazioni",
-      "#marcoaurelio",
-      "#stoicismo",
-      "#vivere",
-      "#paura"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618345+00:00"
-  },
-  {
-    "quote": "La più grande scoperta della mia generazione è che un essere umano può cambiare la propria vita cambiando il proprio atteggiamento mentale.",
-    "author": "William James",
-    "category": "crescita personale",
-    "caption": "Cambia la lente e cambia il paesaggio.",
-    "hashtags": [
-      "#crescitapersonale",
-      "#citazioni",
-      "#williamjames",
-      "#mentalità",
-      "#cambiamento",
-      "#psicologia"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618349+00:00"
-  },
-  {
-    "quote": "Non ho mai lasciato che la scuola interferisse con la mia educazione.",
-    "author": "Mark Twain",
-    "category": "ironia",
-    "caption": "I titoli non sono l'unico modo di imparare qualcosa.",
-    "hashtags": [
-      "#ironia",
-      "#citazioni",
-      "#marktwain",
-      "#umorismo",
-      "#scuola",
-      "#sapere"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618362+00:00"
-  },
-  {
-    "quote": "La solitudine è il rifugio di chi ha bisogno di ascoltarsi.",
-    "author": "Henry David Thoreau",
-    "category": "solitudine",
-    "caption": "A volte il silenzio è l'unica compagnia decente.",
-    "hashtags": [
-      "#solitudine",
-      "#citazioni",
-      "#thoreau",
-      "#silenzio",
-      "#introspezione",
-      "#natura"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618369+00:00"
-  },
-  {
-    "quote": "Il successo non è finale, il fallimento non è fatale: è il coraggio di continuare che conta.",
-    "author": "Winston Churchill",
-    "category": "fallimento",
-    "caption": "Cadere è un dettaglio, rialzarsi è la storia.",
-    "hashtags": [
-      "#fallimento",
-      "#citazioni",
-      "#churchill",
-      "#coraggio",
-      "#resilienza",
-      "#ripartire"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618374+00:00"
-  },
-  {
-    "quote": "Il modo migliore per trovare te stesso è perderti al servizio degli altri.",
-    "author": "Mahatma Gandhi",
-    "category": "gratitudine",
-    "caption": "Aprire le mani è il modo più semplice per riempirle.",
-    "hashtags": [
-      "#gratitudine",
-      "#citazioni",
-      "#gandhi",
-      "#servizio",
-      "#altruismo",
-      "#cuore"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618378+00:00"
-  },
-  {
-    "quote": "Non c'è amico come un libro.",
-    "author": "Ernest Hemingway",
-    "category": "amicizia",
-    "caption": "Alcuni amici non parlano, ma ti capiscono lo stesso.",
-    "hashtags": [
-      "#amicizia",
-      "#citazioni",
-      "#hemingway",
-      "#libri",
-      "#lettura",
-      "#compagnia"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618382+00:00"
-  },
-  {
-    "quote": "Ogni uomo è colpevole di tutto il bene che non ha fatto.",
-    "author": "Voltaire",
-    "category": "consapevolezza",
-    "caption": "L'indifferenza è una colpa silenziosa.",
-    "hashtags": [
-      "#consapevolezza",
-      "#citazioni",
-      "#voltaire",
-      "#responsabilità",
-      "#etica",
-      "#scelte"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618386+00:00"
-  },
-  {
-    "quote": "Niente al mondo è più potente di un'idea arrivata al momento giusto.",
-    "author": "Victor Hugo",
-    "category": "ambizione",
-    "caption": "Le idee non aspettano il permesso per accadere.",
-    "hashtags": [
-      "#ambizione",
-      "#citazioni",
-      "#victorhugo",
-      "#idee",
-      "#cambiamento",
-      "#forza"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618391+00:00"
-  },
-  {
-    "quote": "La libertà non è l'assenza di impegno, ma la capacità di sceglierlo.",
-    "author": "Paulo Freire",
-    "category": "libertà",
-    "caption": "Essere liberi non significa non avere legami, ma sceglierli.",
-    "hashtags": [
-      "#libertà",
-      "#citazioni",
-      "#paolofreire",
-      "#impegno",
-      "#scelte",
-      "#educazione"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618395+00:00"
-  },
-  {
-    "quote": "Chi non sa guardare indietro non sa dove sta andando.",
-    "author": "José Saramago",
-    "category": "memoria",
-    "caption": "La memoria non è nostalgia: è bussola.",
-    "hashtags": [
-      "#memoria",
-      "#citazioni",
-      "#saramago",
-      "#passato",
-      "#identità",
-      "#consapevolezza"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618399+00:00"
-  },
-  {
-    "quote": "La speranza è un rischio da correre.",
-    "author": "Papa Francesco",
-    "category": "speranza",
-    "caption": "Sperare è un atto di coraggio, non di ingenuità.",
-    "hashtags": [
-      "#speranza",
-      "#citazioni",
-      "#papafrancesco",
-      "#coraggio",
-      "#futuro",
-      "#fiducia"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618403+00:00"
-  },
-  {
-    "quote": "La leadership è l'arte di far fare a qualcun altro ciò che vuoi perché lui lo vuole fare.",
-    "author": "Dwight D. Eisenhower",
-    "category": "leadership",
-    "caption": "Guidare non è spingere: è accendere.",
-    "hashtags": [
-      "#leadership",
-      "#citazioni",
-      "#eisenhower",
-      "#squadra",
-      "#fiducia",
-      "#guidare"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618407+00:00"
-  },
-  {
-    "quote": "Il lavoro è il rifugio di chi non sa stare con se stesso.",
-    "author": "Seneca",
-    "category": "lavoro",
-    "caption": "A volte corriamo per non doverci fermare.",
-    "hashtags": [
-      "#lavoro",
-      "#citazioni",
-      "#seneca",
-      "#stoicismo",
-      "#equilibrio",
-      "#tempo"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618410+00:00"
-  },
-  {
-    "quote": "Non è la specie più forte che sopravvive, ma quella più adatta al cambiamento.",
-    "author": "Charles Darwin",
-    "category": "cambiamento",
-    "caption": "L'adattamento non è debolezza: è intelligenza.",
-    "hashtags": [
-      "#cambiamento",
-      "#citazioni",
-      "#darwin",
-      "#evoluzione",
-      "#adattarsi",
-      "#scienza"
-    ],
-    "generated_at": "2026-11-12T19:19:08.618414+00:00"
-  },
-  {
-    "quote": "L'unico modo per fare un ottimo lavoro è amare quello che fai.",
-    "author": "Steve Jobs",
-    "category": "lavoro",
-    "caption": "Se la mattina ti alzi controvoglia, forse il problema non è la sveglia.",
-    "hashtags": [
-      "#lavoro",
-      "#passione",
-      "#stevejobs",
-      "#citazioni",
-      "#carriera",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-13T04:07:37.737736+00:00"
-  },
-  {
-    "quote": "La vita è quello che succede mentre sei impegnato a fare altri progetti.",
-    "author": "John Lennon",
-    "category": "vita",
-    "caption": "Mentre organizzi tutto, la vita passa a salutarti da dietro.",
-    "hashtags": [
-      "#vita",
-      "#johnlennon",
-      "#citazioni",
-      "#presente",
-      "#imprevisti",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-13T04:07:37.737761+00:00"
-  },
-  {
-    "quote": "Non puoi attraversare il mare semplicemente stando in piedi a fissare l'acqua.",
-    "author": "Rabindranath Tagore",
-    "category": "coraggio",
-    "caption": "A un certo punto la riva finisce: o salti o resti a guardare.",
-    "hashtags": [
-      "#coraggio",
-      "#tagore",
-      "#citazioni",
-      "#mare",
-      "#osare",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-13T04:07:37.737767+00:00"
-  },
-  {
-    "quote": "La più grande gloria della vita non sta nel non cadere mai, ma nel rialzarsi ogni volta che cadiamo.",
-    "author": "Nelson Mandela",
-    "category": "resilienza",
-    "caption": "Cadere è un atto involontario. Rialzarsi è una scelta.",
-    "hashtags": [
-      "#resilienza",
-      "#mandela",
-      "#citazioni",
-      "#rialzarsi",
-      "#forza",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-13T04:07:37.737772+00:00"
-  },
-  {
-    "quote": "Sii grato per ciò che hai; finirai per avere di più.",
-    "author": "Oprah Winfrey",
-    "category": "gratitudine",
-    "caption": "La gratitudine non è un buon proposito: è un modo di guardare.",
-    "hashtags": [
-      "#gratitudine",
-      "#oprah",
-      "#citazioni",
-      "#riconoscenza",
-      "#quotidiano",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-13T04:07:37.737778+00:00"
-  },
-  {
-    "quote": "L'amore non consiste nel guardarsi l'un l'altro, ma nel guardare insieme nella stessa direzione.",
-    "author": "Antoine de Saint-Exupéry",
-    "category": "amore",
-    "caption": "Non serve essere identici: serve puntare allo stesso orizzonte.",
-    "hashtags": [
-      "#amore",
-      "#saintexupery",
-      "#citazioni",
-      "#coppia",
-      "#orizzonte",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-13T04:07:37.737783+00:00"
-  },
-  {
-    "quote": "Il nostro più grande timore non è di essere inadeguati. È di essere potenti oltre misura.",
-    "author": "Marianne Williamson",
-    "category": "autostima",
-    "caption": "A volte la paura più grande non è fallire, ma riuscire.",
-    "hashtags": [
-      "#autostima",
-      "#citazioni",
-      "#paura",
-      "#potenziale",
-      "#crescita",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-13T04:07:37.737787+00:00"
-  },
-  {
     "quote": "Non tutte le giornate sono belle, ma c'è qualcosa di bello in ogni giornata.",
     "author": "Anonimo",
     "category": "felicità",
@@ -7338,5 +7008,335 @@
       "#dimmeloConUnaCitazione"
     ],
     "generated_at": "2026-12-15T09:08:51.398521+00:00"
+  },
+  {
+    "quote": "La vita è ciò che facciamo di essa.",
+    "author": "Jean-Paul Sartre",
+    "category": "vita",
+    "caption": "Nessuno ci consegna un destino già scritto: siamo noi a decidere cosa farne.",
+    "hashtags": [
+      "#vita",
+      "#scelte",
+      "#filosofia",
+      "#consapevolezza",
+      "#dimmelo con una citazione",
+      "#crescita personale"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568680+00:00"
+  },
+  {
+    "quote": "L'essenziale è invisibile agli occhi.",
+    "author": "Antoine de Saint-Exupéry",
+    "category": "consapevolezza",
+    "caption": "Spesso le cose che contano davvero non si vedono, ma si sentono.",
+    "hashtags": [
+      "#consapevolezza",
+      "#essenziale",
+      "#minimalismo",
+      "#vita",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568709+00:00"
+  },
+  {
+    "quote": "Non si vede bene che col cuore.",
+    "author": "Antoine de Saint-Exupéry",
+    "category": "amore",
+    "caption": "Il cuore sa guardare dove gli occhi si fermano.",
+    "hashtags": [
+      "#amore",
+      "#cuore",
+      "#citazioni",
+      "#sentimenti",
+      "#vita",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568714+00:00"
+  },
+  {
+    "quote": "Il dubbio è il principio della saggezza.",
+    "author": "Aristotele",
+    "category": "filosofia",
+    "caption": "Farsi domande non è debolezza: è l'inizio di ogni vera conoscenza.",
+    "hashtags": [
+      "#filosofia",
+      "#saggezza",
+      "#dubbio",
+      "#conoscenza",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568717+00:00"
+  },
+  {
+    "quote": "La felicità dipende da noi.",
+    "author": "Aristotele",
+    "category": "felicità",
+    "caption": "Non aspettare che arrivi: costruiscila con le tue scelte quotidiane.",
+    "hashtags": [
+      "#felicità",
+      "#scelte",
+      "#filosofia",
+      "#vita",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568725+00:00"
+  },
+  {
+    "quote": "L'amicizia è una sola anima in due corpi.",
+    "author": "Aristotele",
+    "category": "amicizia",
+    "caption": "Ci sono legami che non hanno bisogno di spiegazioni.",
+    "hashtags": [
+      "#amicizia",
+      "#legami",
+      "#filosofia",
+      "#citazioni",
+      "#sentimenti",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568728+00:00"
+  },
+  {
+    "quote": "Ogni cosa al suo tempo.",
+    "author": "Publilio Siro",
+    "category": "pazienza",
+    "caption": "Forzare i tempi è il modo più rapido per rovinare le cose belle.",
+    "hashtags": [
+      "#pazienza",
+      "#tempo",
+      "#attesa",
+      "#saggezza",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568731+00:00"
+  },
+  {
+    "quote": "Il tempo guarisce ogni ferita.",
+    "author": "Publilio Siro",
+    "category": "resilienza",
+    "caption": "Non tutto si sistema subito, ma quasi tutto trova il suo posto col tempo.",
+    "hashtags": [
+      "#resilienza",
+      "#tempo",
+      "#guarigione",
+      "#forza",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568734+00:00"
+  },
+  {
+    "quote": "Non è abbastanza fare il proprio dovere, bisogna farlo bene.",
+    "author": "Publilio Siro",
+    "category": "lavoro",
+    "caption": "La differenza tra fare e fare bene è tutta lì.",
+    "hashtags": [
+      "#lavoro",
+      "#eccellenza",
+      "#disciplina",
+      "#professionalità",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568737+00:00"
+  },
+  {
+    "quote": "Chi ha paura di sbagliare non farà mai nulla.",
+    "author": "Publilio Siro",
+    "category": "coraggio",
+    "caption": "Il rischio di sbagliare è il prezzo per una vita che valga la pena.",
+    "hashtags": [
+      "#coraggio",
+      "#rischio",
+      "#errori",
+      "#vita",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568740+00:00"
+  },
+  {
+    "quote": "La religione è il sospiro della creatura oppressa.",
+    "author": "Karl Marx",
+    "category": "filosofia",
+    "caption": "Una riflessione forte sul bisogno umano di senso e di conforto.",
+    "hashtags": [
+      "#filosofia",
+      "#società",
+      "#pensiero",
+      "#citazioni",
+      "#storia",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568745+00:00"
+  },
+  {
+    "quote": "La storia si ripete: la prima volta come tragedia, la seconda come farsa.",
+    "author": "Karl Marx",
+    "category": "filosofia",
+    "caption": "A volte il passato torna, e non sempre nel modo in cui vorremmo.",
+    "hashtags": [
+      "#filosofia",
+      "#storia",
+      "#tempo",
+      "#pensiero",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568748+00:00"
+  },
+  {
+    "quote": "L'uomo è condannato a essere libero.",
+    "author": "Jean-Paul Sartre",
+    "category": "libertà",
+    "caption": "La libertà non è comodità: è una responsabilità che non possiamo evitare.",
+    "hashtags": [
+      "#libertà",
+      "#responsabilità",
+      "#scelte",
+      "#filosofia",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568751+00:00"
+  },
+  {
+    "quote": "Non si nasce donna, si diventa.",
+    "author": "Simone de Beauvoir",
+    "category": "consapevolezza",
+    "caption": "L'identità non è un destino: è un percorso che si costruisce.",
+    "hashtags": [
+      "#consapevolezza",
+      "#identità",
+      "#filosofia",
+      "#libertà",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568756+00:00"
+  },
+  {
+    "quote": "Il sesso è una categoria politica.",
+    "author": "Simone de Beauvoir",
+    "category": "consapevolezza",
+    "caption": "Una frase che ha cambiato il modo di pensare il corpo e il potere.",
+    "hashtags": [
+      "#consapevolezza",
+      "#filosofia",
+      "#società",
+      "#pensiero",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568759+00:00"
+  },
+  {
+    "quote": "La vita può essere compresa solo all'indietro, ma deve essere vissuta in avanti.",
+    "author": "Søren Kierkegaard",
+    "category": "tempo",
+    "caption": "Il senso arriva dopo, quando ormai devi continuare a camminare.",
+    "hashtags": [
+      "#tempo",
+      "#vita",
+      "#filosofia",
+      "#pensiero",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568763+00:00"
+  },
+  {
+    "quote": "Chi lotta con i mostri deve guardarsi dal diventare un mostro.",
+    "author": "Friedrich Nietzsche",
+    "category": "consapevolezza",
+    "caption": "Attenzione a ciò che combatti: rischia di trasformarti.",
+    "hashtags": [
+      "#consapevolezza",
+      "#filosofia",
+      "#forza",
+      "#pensiero",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568766+00:00"
+  },
+  {
+    "quote": "Ciò che non mi uccide mi rende più forte.",
+    "author": "Friedrich Nietzsche",
+    "category": "forza",
+    "caption": "Non è un invito a soffrire, ma a non sprecare ciò che ci ha messi alla prova.",
+    "hashtags": [
+      "#forza",
+      "#resilienza",
+      "#filosofia",
+      "#vita",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568769+00:00"
+  },
+  {
+    "quote": "Non rimandare a domani quello che puoi fare oggi.",
+    "author": "Benjamin Franklin",
+    "category": "disciplina",
+    "caption": "La disciplina comincia da una piccola decisione presa subito.",
+    "hashtags": [
+      "#disciplina",
+      "#azione",
+      "#lavoro",
+      "#motivazione",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568773+00:00"
+  },
+  {
+    "quote": "In tempi di inganno universale, dire la verità è un atto rivoluzionario.",
+    "author": "George Orwell",
+    "category": "coraggio",
+    "caption": "A volte la cosa più coraggiosa è dire semplicemente come stanno le cose.",
+    "hashtags": [
+      "#coraggio",
+      "#verità",
+      "#libertà",
+      "#pensiero",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568777+00:00"
+  },
+  {
+    "quote": "Il sonno della ragione genera mostri.",
+    "author": "Francisco Goya",
+    "category": "consapevolezza",
+    "caption": "Quando smettiamo di pensare, qualcosa di oscuro prende il nostro posto.",
+    "hashtags": [
+      "#consapevolezza",
+      "#ragione",
+      "#arte",
+      "#pensiero",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568780+00:00"
+  },
+  {
+    "quote": "La fantasia, abbandonata a se stessa, produce mostri.",
+    "author": "Francisco Goya",
+    "category": "filosofia",
+    "caption": "Anche l'immaginazione ha bisogno di essere educata.",
+    "hashtags": [
+      "#filosofia",
+      "#immaginazione",
+      "#arte",
+      "#pensiero",
+      "#citazioni",
+      "#dimmelo con una citazione"
+    ],
+    "generated_at": "2026-12-16T05:23:57.568782+00:00"
   }
 ]

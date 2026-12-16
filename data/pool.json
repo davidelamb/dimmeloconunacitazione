@@ -1,32 +1,5 @@
 [
   {
-    "quote": "Non tutte le giornate sono belle, ma c'è qualcosa di bello in ogni giornata.",
-    "author": "Anonimo",
-    "category": "felicità",
-    "caption": "Frase di autore incerto? No, la lasciamo fuori: qui solo citazioni verificabili.",
-    "hashtags": [
-      "#felicità",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-13T04:07:37.737792+00:00"
-  },
-  {
-    "quote": "Non c'è vento favorevole per il navigatore che non sa dove andare.",
-    "author": "Lucio Anneo Seneca",
-    "category": "scelte",
-    "caption": "Prima di remare, decidi la rotta.",
-    "hashtags": [
-      "#scelte",
-      "#seneca",
-      "#rotta",
-      "#filosofia",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-14T17:28:18.520259+00:00"
-  },
-  {
     "quote": "La semplicità è la cosa più difficile del mondo.",
     "author": "Winston Churchill",
     "category": "minimalismo",
@@ -7338,5 +7311,35 @@
       "#dimmelo con una citazione"
     ],
     "generated_at": "2026-12-16T05:23:57.568782+00:00"
+  },
+  {
+    "quote": "Il cuore ha le sue ragioni che la ragione non conosce.",
+    "author": "Blaise Pascal",
+    "category": "amore",
+    "caption": "A volte amiamo prima di capire, e capiamo solo dopo di aver amato.",
+    "hashtags": [
+      "#amore",
+      "#cuore",
+      "#filosofia",
+      "#citazioni",
+      "#sentimenti",
+      "#pascal"
+    ],
+    "generated_at": "2026-12-16T20:35:42.874211+00:00"
+  },
+  {
+    "quote": "Chi ha un perché per vivere può sopportare quasi qualsiasi come.",
+    "author": "Friedrich Nietzsche",
+    "category": "resilienza",
+    "caption": "Quando il senso è chiaro, anche la strada più dura diventa percorribile.",
+    "hashtags": [
+      "#resilienza",
+      "#senso",
+      "#filosofia",
+      "#nietszche",
+      "#forza",
+      "#citazioni"
+    ],
+    "generated_at": "2026-12-16T20:35:42.874234+00:00"
   }
 ]

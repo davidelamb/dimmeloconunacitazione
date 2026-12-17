@@ -1,20 +1,5 @@
 [
   {
-    "quote": "La semplicità è la cosa più difficile del mondo.",
-    "author": "Winston Churchill",
-    "category": "minimalismo",
-    "caption": "Togliere, non aggiungere: lì sta il talento.",
-    "hashtags": [
-      "#minimalismo",
-      "#semplicità",
-      "#churchill",
-      "#citazioni",
-      "#essenziale",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-14T17:28:18.520283+00:00"
-  },
-  {
     "quote": "Non tutti coloro che vagano sono perduti.",
     "author": "J. R. R. Tolkien",
     "category": "viaggio",
@@ -7341,5 +7326,19 @@
       "#citazioni"
     ],
     "generated_at": "2026-12-16T20:35:42.874234+00:00"
+  },
+  {
+    "quote": "Vivere è la cosa più rara al mondo. La maggior parte delle persone esiste, tutto qui.",
+    "author": "Oscar Wilde",
+    "category": "vita",
+    "caption": "Esistere è facile. Vivere richiede una scelta.",
+    "hashtags": [
+      "#vita",
+      "#oscarwilde",
+      "#citazioni",
+      "#vivere",
+      "#ispirazione"
+    ],
+    "generated_at": "2026-12-17T03:55:20.894464+00:00"
   }
 ]

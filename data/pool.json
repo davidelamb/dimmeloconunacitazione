@@ -1,33 +1,5 @@
 [
   {
-    "quote": "La libertà è il diritto di dire no.",
-    "author": "Proverbio",
-    "category": "libertà",
-    "caption": "Essere liberi significa poter scegliere, anche quando costa.",
-    "hashtags": [
-      "#libertà",
-      "#scelta",
-      "#citazioni",
-      "#diritti",
-      "#consapevolezza"
-    ],
-    "generated_at": "2026-11-15T18:13:33.066664+00:00"
-  },
-  {
-    "quote": "Chi semina con pazienza raccoglie con gioia.",
-    "author": "Proverbio",
-    "category": "gratitudine",
-    "caption": "Ogni piccolo gesto di oggi è un raccolto che verrà.",
-    "hashtags": [
-      "#gratitudine",
-      "#raccolto",
-      "#citazioni",
-      "#pazienza",
-      "#gioia"
-    ],
-    "generated_at": "2026-11-15T18:13:33.066667+00:00"
-  },
-  {
     "quote": "Il fallimento è il primo passo verso il successo.",
     "author": "Proverbio",
     "category": "fallimento",
@@ -7339,5 +7311,35 @@
       "#valore"
     ],
     "generated_at": "2026-12-18T03:13:37.882667+00:00"
+  },
+  {
+    "quote": "Non c'è strada per la felicità: la felicità è la strada.",
+    "author": "Buddha",
+    "category": "felicità",
+    "caption": "Forse il punto non è arrivare, ma accorgersi di essere già in cammino.",
+    "hashtags": [
+      "#felicità",
+      "#filosofia",
+      "#citazioni",
+      "#crescita",
+      "#consapevolezza",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-18T17:06:19.097799+00:00"
+  },
+  {
+    "quote": "Il successo è una scala che non puoi scalare con le mani in tasca.",
+    "author": "Zig Ziglar",
+    "category": "successo",
+    "caption": "Le mani in tasca non costruiscono nulla: il primo scalino lo fai con il fare.",
+    "hashtags": [
+      "#successo",
+      "#motivazione",
+      "#disciplina",
+      "#citazioni",
+      "#obiettivi",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-18T17:06:19.097820+00:00"
   }
 ]

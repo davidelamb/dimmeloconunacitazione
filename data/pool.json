@@ -1,47 +1,5 @@
 [
   {
-    "quote": "Il coraggio è la luce che si accende quando tutto sembra buio.",
-    "author": "Proverbio",
-    "category": "coraggio",
-    "caption": "Non serve assenza di paura: basta un piccolo fuoco per fare luce.",
-    "hashtags": [
-      "#coraggio",
-      "#luce",
-      "#citazioni",
-      "#paura",
-      "#forza"
-    ],
-    "generated_at": "2026-11-15T18:13:33.066651+00:00"
-  },
-  {
-    "quote": "La pazienza è la compagna della saggezza.",
-    "author": "Sant'Agostino",
-    "category": "pazienza",
-    "caption": "Chi sa aspettare il momento giusto, spesso lo riconosce prima degli altri.",
-    "hashtags": [
-      "#pazienza",
-      "#saggezza",
-      "#citazioni",
-      "#Agostino",
-      "#attesa"
-    ],
-    "generated_at": "2026-11-15T18:13:33.066656+00:00"
-  },
-  {
-    "quote": "Non c'è nulla di più forte di un cuore in pace.",
-    "author": "Proverbio",
-    "category": "pace",
-    "caption": "La calma non è debolezza: è la forma più silenziosa della forza.",
-    "hashtags": [
-      "#pace",
-      "#calma",
-      "#citazioni",
-      "#serenita",
-      "#forza"
-    ],
-    "generated_at": "2026-11-15T18:13:33.066660+00:00"
-  },
-  {
     "quote": "La libertà è il diritto di dire no.",
     "author": "Proverbio",
     "category": "libertà",
@@ -7336,5 +7294,50 @@
       "#dimmeloConUnaCitazione"
     ],
     "generated_at": "2026-12-17T17:26:53.953041+00:00"
+  },
+  {
+    "quote": "Non possiamo fare grandi cose in questa vita, solo piccole cose con grande amore.",
+    "author": "Madre Teresa di Calcutta",
+    "category": "amore",
+    "caption": "Piccoli gesti, grandi amori. ❤️",
+    "hashtags": [
+      "#amore",
+      "#piccoligesti",
+      "#madreteresa",
+      "#citazioni",
+      "#dimmeloconunacitazione",
+      "#ispirazione"
+    ],
+    "generated_at": "2026-12-18T03:13:37.882599+00:00"
+  },
+  {
+    "quote": "Il modo migliore per iniziare è smettere di parlare e cominciare a fare.",
+    "author": "Walt Disney",
+    "category": "motivazione",
+    "caption": "Basta parole: agisci. 🚀",
+    "hashtags": [
+      "#motivazione",
+      "#azione",
+      "#waltdisney",
+      "#citazioni",
+      "#dimmeloconunacitazione",
+      "#fai"
+    ],
+    "generated_at": "2026-12-18T03:13:37.882653+00:00"
+  },
+  {
+    "quote": "Non conosciamo mai il valore dell'acqua finché il pozzo non si prosciuga.",
+    "author": "Thomas Paine",
+    "category": "gratitudine",
+    "caption": "Impara a ringraziare prima di perdere. 💧",
+    "hashtags": [
+      "#gratitudine",
+      "#thomaspaine",
+      "#consapevolezza",
+      "#citazioni",
+      "#dimmeloconunacitazione",
+      "#valore"
+    ],
+    "generated_at": "2026-12-18T03:13:37.882667+00:00"
   }
 ]

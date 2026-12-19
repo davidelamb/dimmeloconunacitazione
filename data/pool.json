@@ -1,80 +1,5 @@
 [
   {
-    "quote": "La mente è come un paracadute: non funziona se non si apre.",
-    "author": "Frank Zappa",
-    "category": "consapevolezza",
-    "caption": "Aprire, sempre. Anche quando fa rumore.",
-    "hashtags": [
-      "#consapevolezza",
-      "#mente",
-      "#frankzappa",
-      "#apertura",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-16T03:50:49.032767+00:00"
-  },
-  {
-    "quote": "Il mondo rompe tutti, e poi molti sono forti nei punti in cui si sono rotti.",
-    "author": "Ernest Hemingway",
-    "category": "resilienza",
-    "caption": "Le crepe sono il punto in cui siamo diventati noi.",
-    "hashtags": [
-      "#resilienza",
-      "#forza",
-      "#hemingway",
-      "#ferite",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-16T03:50:49.032772+00:00"
-  },
-  {
-    "quote": "Essere o non essere: questo è il problema.",
-    "author": "William Shakespeare",
-    "category": "scelte",
-    "caption": "Ogni scelta comincia da una domanda.",
-    "hashtags": [
-      "#scelte",
-      "#shakespeare",
-      "#domande",
-      "#esistere",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-16T03:50:49.032775+00:00"
-  },
-  {
-    "quote": "L'uomo è un mistero: bisogna svelarlo, e se ci vorrà tutta la vita, non dire che è tempo sprecato.",
-    "author": "Fëdor Dostoevskij",
-    "category": "filosofia",
-    "caption": "Conoscersi è il lavoro di una vita intera.",
-    "hashtags": [
-      "#filosofia",
-      "#mistero",
-      "#dostoevskij",
-      "#conoscersi",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-16T03:50:49.032778+00:00"
-  },
-  {
-    "quote": "La perfezione si raggiunge non quando non c'è più nulla da aggiungere, ma quando non c'è più nulla da togliere.",
-    "author": "Antoine de Saint-Exupéry",
-    "category": "minimalismo",
-    "caption": "Meno cose, più spazio per ciò che conta.",
-    "hashtags": [
-      "#minimalismo",
-      "#sottrazione",
-      "#saintexupery",
-      "#essenziale",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-16T03:50:49.032781+00:00"
-  },
-  {
     "quote": "La vita è lunga, se sai come viverla.",
     "author": "Seneca",
     "category": "tempo",
@@ -7358,5 +7283,80 @@
       "#filosofia"
     ],
     "generated_at": "2026-12-19T03:07:14.471965+00:00"
+  },
+  {
+    "quote": "Il modo migliore per predire il futuro è crearlo.",
+    "author": "Peter Drucker",
+    "category": "ambizione",
+    "caption": "Il futuro non si aspetta: si costruisce un pezzo alla volta.",
+    "hashtags": [
+      "#citazioni",
+      "#ambizione",
+      "#futuro",
+      "#drucker",
+      "#crescita",
+      "#obiettivi"
+    ],
+    "generated_at": "2026-12-19T16:15:39.577650+00:00"
+  },
+  {
+    "quote": "Chi lotta può perdere, chi non lotta ha già perso.",
+    "author": "Bertolt Brecht",
+    "category": "coraggio",
+    "caption": "Il vero rischio è restare fermi.",
+    "hashtags": [
+      "#citazioni",
+      "#coraggio",
+      "#brecht",
+      "#lotta",
+      "#nonarrendersi",
+      "#motivazione"
+    ],
+    "generated_at": "2026-12-19T16:15:39.577678+00:00"
+  },
+  {
+    "quote": "La libertà è la consapevolezza della necessità.",
+    "author": "Friedrich Hegel",
+    "category": "libertà",
+    "caption": "Capire i limiti è il primo passo per essere davvero liberi.",
+    "hashtags": [
+      "#citazioni",
+      "#libertà",
+      "#hegel",
+      "#filosofia",
+      "#consapevolezza",
+      "#pensiero"
+    ],
+    "generated_at": "2026-12-19T16:15:39.577686+00:00"
+  },
+  {
+    "quote": "La pazienza è amara, ma il suo frutto è dolce.",
+    "author": "Jean-Jacques Rousseau",
+    "category": "pazienza",
+    "caption": "Aspettare costa, ma spesso ripaga.",
+    "hashtags": [
+      "#citazioni",
+      "#pazienza",
+      "#rousseau",
+      "#attesa",
+      "#vita",
+      "#saggezza"
+    ],
+    "generated_at": "2026-12-19T16:15:39.577691+00:00"
+  },
+  {
+    "quote": "Il fallimento è il condimento che dà il sapore al successo.",
+    "author": "Truman Capote",
+    "category": "fallimento",
+    "caption": "Senza qualche caduta, la vittoria avrebbe meno gusto.",
+    "hashtags": [
+      "#citazioni",
+      "#fallimento",
+      "#capote",
+      "#successo",
+      "#ripartire",
+      "#ironia"
+    ],
+    "generated_at": "2026-12-19T16:15:39.577704+00:00"
   }
 ]

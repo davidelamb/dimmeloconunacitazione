@@ -1,174 +1,5 @@
 [
   {
-    "quote": "La speranza è il pane dei giorni difficili.",
-    "author": "Lev Tolstoj",
-    "category": "speranza",
-    "caption": "Anche un piccolo pane basta per un altro giorno.",
-    "hashtags": [
-      "#speranza",
-      "#tolstoj",
-      "#citazioni",
-      "#giornidifficili",
-      "#fiducia",
-      "#resilienza"
-    ],
-    "generated_at": "2026-11-18T05:09:45.573113+00:00"
-  },
-  {
-    "quote": "Siamo fatti della stessa sostanza dei sogni.",
-    "author": "William Shakespeare",
-    "category": "sogni",
-    "caption": "Piccolo promemoria per le notti in cui ti sembra di non combinare nulla.",
-    "hashtags": [
-      "#sogni",
-      "#shakespeare",
-      "#citazioni",
-      "#ispirazione",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883351+00:00"
-  },
-  {
-    "quote": "Non c'è niente di buono o di cattivo, ma il pensiero lo rende tale.",
-    "author": "William Shakespeare",
-    "category": "filosofia",
-    "caption": "Quante volte la giornata è cambiata solo perché è cambiato il modo di guardarla.",
-    "hashtags": [
-      "#filosofia",
-      "#pensiero",
-      "#citazioni",
-      "#prospettiva",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883378+00:00"
-  },
-  {
-    "quote": "L'inferno sono gli altri.",
-    "author": "Jean-Paul Sartre",
-    "category": "relazioni",
-    "caption": "Da leggere con calma, senza prendere la frase troppo alla lettera.",
-    "hashtags": [
-      "#relazioni",
-      "#sartre",
-      "#citazioni",
-      "#riflessioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883387+00:00"
-  },
-  {
-    "quote": "La vita è ciò che accade mentre facciamo altri progetti.",
-    "author": "John Lennon",
-    "category": "vita",
-    "caption": "E allora alziamo lo sguardo ogni tanto, che il bello passa di lì.",
-    "hashtags": [
-      "#vita",
-      "#lennon",
-      "#citazioni",
-      "#presente",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883393+00:00"
-  },
-  {
-    "quote": "Tutti sanno contare le mele, ma nessuno sa contare le stelle.",
-    "author": "Jim Morrison",
-    "category": "sogni",
-    "caption": "Per fortuna c'è ancora chi alza gli occhi invece di fare i conti.",
-    "hashtags": [
-      "#sogni",
-      "#morrison",
-      "#citazioni",
-      "#meraviglia",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883398+00:00"
-  },
-  {
-    "quote": "Il futuro è già qui, solo che non è ancora distribuito.",
-    "author": "William Gibson",
-    "category": "cambiamento",
-    "caption": "A volte il domani arriva prima che ce ne accorgiamo.",
-    "hashtags": [
-      "#cambiamento",
-      "#gibson",
-      "#citazioni",
-      "#futuro",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883403+00:00"
-  },
-  {
-    "quote": "Non ho paura delle tempeste, perché sto imparando a governare la mia nave.",
-    "author": "Louisa May Alcott",
-    "category": "resilienza",
-    "caption": "Si impara navigando, non aspettando che il mare si calmi.",
-    "hashtags": [
-      "#resilienza",
-      "#alcott",
-      "#citazioni",
-      "#forza",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883408+00:00"
-  },
-  {
-    "quote": "Non c'è nulla come restare a casa per scoprire quanto è bello tornare.",
-    "author": "Louisa May Alcott",
-    "category": "famiglia",
-    "caption": "Per chi parte sempre e per chi aspetta sempre.",
-    "hashtags": [
-      "#famiglia",
-      "#casa",
-      "#citazioni",
-      "#ritorni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883413+00:00"
-  },
-  {
-    "quote": "Sono così intelligente che a volte non capisco una parola di quello che dico.",
-    "author": "Oscar Wilde",
-    "category": "ironia",
-    "caption": "L'autoironia è un superpotere sottovalutato.",
-    "hashtags": [
-      "#ironia",
-      "#wilde",
-      "#citazioni",
-      "#autoironia",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883417+00:00"
-  },
-  {
-    "quote": "Esperienza è il nome che tutti diamo ai propri errori.",
-    "author": "Oscar Wilde",
-    "category": "fallimento",
-    "caption": "Consolazione elegante per ogni volta che sbagliamo.",
-    "hashtags": [
-      "#fallimento",
-      "#wilde",
-      "#citazioni",
-      "#errori",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883422+00:00"
-  },
-  {
-    "quote": "Non c'è amicizia senza fiducia e non c'è fiducia senza lealtà.",
-    "author": "John Locke",
-    "category": "amicizia",
-    "caption": "Il resto sono solo conoscenze che si salutano.",
-    "hashtags": [
-      "#amicizia",
-      "#fiducia",
-      "#citazioni",
-      "#lealta",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883426+00:00"
-  },
-  {
     "quote": "La mente è tutto: diventi ciò che pensi.",
     "author": "Buddha",
     "category": "crescita personale",
@@ -7364,5 +7195,180 @@
       "#tempo"
     ],
     "generated_at": "2026-12-21T03:08:58.461160+00:00"
+  },
+  {
+    "quote": "Non c'è vento favorevole per il marinaio che non sa dove andare.",
+    "author": "Lucio Anneo Seneca",
+    "category": "scelte",
+    "caption": "Prima di issare le vele, scegli la direzione.",
+    "hashtags": [
+      "#seneca",
+      "#scelte",
+      "#direzione",
+      "#filosofia",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T20:35:55.856684+00:00"
+  },
+  {
+    "quote": "L'uomo è ciò che mangia.",
+    "author": "Ludwig Feuerbach",
+    "category": "filosofia",
+    "caption": "Siamo anche ciò che nutriamo: corpo, mente e spirito.",
+    "hashtags": [
+      "#feuerbach",
+      "#filosofia",
+      "#nutrizione",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T20:35:55.856708+00:00"
+  },
+  {
+    "quote": "La musica è la più alta forma di filosofia.",
+    "author": "Platone",
+    "category": "filosofia",
+    "caption": "A volte la risposta non è in un libro, ma in una melodia.",
+    "hashtags": [
+      "#platone",
+      "#musica",
+      "#filosofia",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T20:35:55.856712+00:00"
+  },
+  {
+    "quote": "La fantasia è più importante della conoscenza.",
+    "author": "Albert Einstein",
+    "category": "sogni",
+    "caption": "La conoscenza ha limiti, l'immaginazione abbraccia il mondo.",
+    "hashtags": [
+      "#einstein",
+      "#fantasia",
+      "#sogni",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T20:35:55.856715+00:00"
+  },
+  {
+    "quote": "L'arte è la menzogna che ci fa conoscere la verità.",
+    "author": "Pablo Picasso",
+    "category": "consapevolezza",
+    "caption": "A volte la verità si nasconde dietro un pennello.",
+    "hashtags": [
+      "#picasso",
+      "#arte",
+      "#verità",
+      "#consapevolezza",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T20:35:55.856719+00:00"
+  },
+  {
+    "quote": "La libertà è la libertà di dire che due più due fa quattro.",
+    "author": "George Orwell",
+    "category": "libertà",
+    "caption": "Se questo è vietato, il resto è solo una concessione.",
+    "hashtags": [
+      "#orwell",
+      "#libertà",
+      "#verità",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T20:35:55.856726+00:00"
+  },
+  {
+    "quote": "La vita è un mistero da vivere, non un problema da risolvere.",
+    "author": "Søren Kierkegaard",
+    "category": "vita",
+    "caption": "Smetti di decifrarla e inizia a assaporarla.",
+    "hashtags": [
+      "#kierkegaard",
+      "#vita",
+      "#mistero",
+      "#filosofia",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T20:35:55.856729+00:00"
+  },
+  {
+    "quote": "Non si vede bene che col cuore. L'essenziale è invisibile agli occhi.",
+    "author": "Antoine de Saint-Exupéry",
+    "category": "consapevolezza",
+    "caption": "Guarda oltre le apparenze: lì abita la verità.",
+    "hashtags": [
+      "#saintexupery",
+      "#cuore",
+      "#essenziale",
+      "#consapevolezza",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T20:35:55.856731+00:00"
+  },
+  {
+    "quote": "L'uomo è un animale sociale.",
+    "author": "Aristotele",
+    "category": "relazioni",
+    "caption": "Non siamo fatti per isolarci, ma per intrecciare storie.",
+    "hashtags": [
+      "#aristotele",
+      "#relazioni",
+      "#socialità",
+      "#filosofia",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T20:35:55.856735+00:00"
+  },
+  {
+    "quote": "Il coraggio è la prima delle virtù umane, perché rende possibili tutte le altre.",
+    "author": "Winston Churchill",
+    "category": "coraggio",
+    "caption": "Senza coraggio, ogni altra qualità resta sopita.",
+    "hashtags": [
+      "#churchill",
+      "#coraggio",
+      "#virtù",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T20:35:55.856739+00:00"
+  },
+  {
+    "quote": "Il successo è la capacità di passare da un fallimento all'altro senza perdere l'entusiasmo.",
+    "author": "Winston Churchill",
+    "category": "successo",
+    "caption": "L'entusiasmo è il carburante che trasforma le cadute in ripartenze.",
+    "hashtags": [
+      "#churchill",
+      "#successo",
+      "#fallimento",
+      "#entusiasmo",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T20:35:55.856742+00:00"
+  },
+  {
+    "quote": "La motivazione ti fa iniziare, l'abitudine ti fa continuare.",
+    "author": "Jim Rohn",
+    "category": "motivazione",
+    "caption": "Non affidarti all'umore: affidati alla routine.",
+    "hashtags": [
+      "#jimrohn",
+      "#motivazione",
+      "#abitudini",
+      "#disciplina",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T20:35:55.856745+00:00"
   }
 ]

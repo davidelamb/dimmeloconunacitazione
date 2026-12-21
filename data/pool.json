@@ -1,95 +1,5 @@
 [
   {
-    "quote": "La vera scoperta non consiste nel trovare nuove terre, ma nell'avere occhi nuovi.",
-    "author": "Marcel Proust",
-    "category": "crescita personale",
-    "caption": "Cambiare sguardo vale più di cambiare posto.",
-    "hashtags": [
-      "#crescita",
-      "#proust",
-      "#citazioni",
-      "#sguardo",
-      "#cambiamento",
-      "#consapevolezza"
-    ],
-    "generated_at": "2026-11-18T05:09:45.573051+00:00"
-  },
-  {
-    "quote": "L'uomo è un animale politico.",
-    "author": "Aristotele",
-    "category": "relazioni",
-    "caption": "Siamo fatti per stare insieme, anche quando è faticoso.",
-    "hashtags": [
-      "#relazioni",
-      "#aristotele",
-      "#citazioni",
-      "#comunità",
-      "#politica",
-      "#umanità"
-    ],
-    "generated_at": "2026-11-18T05:09:45.573054+00:00"
-  },
-  {
-    "quote": "Il coraggio è la paura che ha detto sì.",
-    "author": "Jean-Paul Sartre",
-    "category": "coraggio",
-    "caption": "Non è non avere paura: è andare lo stesso.",
-    "hashtags": [
-      "#coraggio",
-      "#sartre",
-      "#citazioni",
-      "#paura",
-      "#osare",
-      "#filosofia"
-    ],
-    "generated_at": "2026-11-18T05:09:45.573058+00:00"
-  },
-  {
-    "quote": "La vera forza è la calma.",
-    "author": "Seneca",
-    "category": "forza",
-    "caption": "A volte la risposta più forte è il silenzio.",
-    "hashtags": [
-      "#forza",
-      "#seneca",
-      "#citazioni",
-      "#calma",
-      "#stoicismo",
-      "#equilibrio"
-    ],
-    "generated_at": "2026-11-18T05:09:45.573088+00:00"
-  },
-  {
-    "quote": "Chi non sogna non vive.",
-    "author": "Victor Hugo",
-    "category": "sogni",
-    "caption": "I sogni non sono evasione: sono direzione.",
-    "hashtags": [
-      "#sogni",
-      "#victorhugo",
-      "#citazioni",
-      "#immaginare",
-      "#futuro",
-      "#desideri"
-    ],
-    "generated_at": "2026-11-18T05:09:45.573098+00:00"
-  },
-  {
-    "quote": "La pazienza è l'arte di saper aspettare.",
-    "author": "Molière",
-    "category": "pazienza",
-    "caption": "Le cose migliori raramente arrivano di corsa.",
-    "hashtags": [
-      "#pazienza",
-      "#moliere",
-      "#citazioni",
-      "#attesa",
-      "#tempo",
-      "#saggezza"
-    ],
-    "generated_at": "2026-11-18T05:09:45.573106+00:00"
-  },
-  {
     "quote": "La speranza è il pane dei giorni difficili.",
     "author": "Lev Tolstoj",
     "category": "speranza",
@@ -7364,5 +7274,95 @@
       "#umiltà"
     ],
     "generated_at": "2026-12-20T02:51:39.773980+00:00"
+  },
+  {
+    "quote": "Non ho nulla da offrire se non sangue, fatica, lacrime e sudore.",
+    "author": "Winston Churchill",
+    "category": "motivazione",
+    "caption": "Nessuna scorciatoia: solo lavoro, e poi ancora lavoro.",
+    "hashtags": [
+      "#motivazione",
+      "#churchill",
+      "#citazioni",
+      "#fatica",
+      "#dimmelloconunacitazione",
+      "#obiettivi"
+    ],
+    "generated_at": "2026-12-21T03:08:58.461109+00:00"
+  },
+  {
+    "quote": "Un uomo che non legge buoni libri non ha alcun vantaggio rispetto a chi non sa leggere.",
+    "author": "Mark Twain",
+    "category": "crescita personale",
+    "caption": "Leggere è la palestra più economica che esista.",
+    "hashtags": [
+      "#crescitapersonale",
+      "#marktwain",
+      "#libri",
+      "#lettura",
+      "#citazioni",
+      "#dimmelloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T03:08:58.461133+00:00"
+  },
+  {
+    "quote": "La libertà è innanzitutto responsabilità.",
+    "author": "Jean-Paul Sartre",
+    "category": "libertà",
+    "caption": "Essere liberi costa: bisogna rispondere di ciò che si sceglie.",
+    "hashtags": [
+      "#libertà",
+      "#sartre",
+      "#responsabilità",
+      "#filosofia",
+      "#citazioni",
+      "#dimmelloconunacitazione"
+    ],
+    "generated_at": "2026-12-21T03:08:58.461141+00:00"
+  },
+  {
+    "quote": "La felicità è un modo di viaggiare, non una destinazione.",
+    "author": "Margaret Lee Runbeck",
+    "category": "felicità",
+    "caption": "Smetti di rimandarla a quando arriverai: è già nel tragitto.",
+    "hashtags": [
+      "#felicità",
+      "#citazioni",
+      "#viaggio",
+      "#dimmelloconunacitazione",
+      "#frasicitazionali",
+      "#vita"
+    ],
+    "generated_at": "2026-12-21T03:08:58.461146+00:00"
+  },
+  {
+    "quote": "La musica è il suono della vita.",
+    "author": "Friedrich Nietzsche",
+    "category": "vita",
+    "caption": "Quando le parole non bastano, basta una nota.",
+    "hashtags": [
+      "#vita",
+      "#nietzsche",
+      "#musica",
+      "#citazioni",
+      "#dimmelloconunacitazione",
+      "#frasicitazionali"
+    ],
+    "generated_at": "2026-12-21T03:08:58.461151+00:00"
+  },
+  {
+    "quote": "La vecchiaia è l'inverno della vita.",
+    "author": "Cicerone",
+    "category": "maturità",
+    "caption": "Ogni stagione ha il suo modo di essere piena.",
+    "hashtags": [
+      "#maturità",
+      "#cicero",
+      "#citazioni",
+      "#stagioni",
+      "#dimmelloconunacitazione",
+      "#tempo"
+    ],
+    "generated_at": "2026-12-21T03:08:58.461160+00:00"
   }
 ]

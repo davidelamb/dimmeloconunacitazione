@@ -1,47 +1,5 @@
 [
   {
-    "quote": "La solitudine è pericolosa quando ci si perde dentro, ma è preziosa quando ci si ritrova.",
-    "author": "Madre Teresa di Calcutta",
-    "category": "solitudine",
-    "caption": "Stare soli non è un difetto, è una palestra.",
-    "hashtags": [
-      "#solitudine",
-      "#citazioni",
-      "#silenzio",
-      "#ritrovarsi",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883445+00:00"
-  },
-  {
-    "quote": "Quasi tutti possono sopportare le avversità, ma se vuoi mettere alla prova il carattere di un uomo, dagli il potere.",
-    "author": "Abraham Lincoln",
-    "category": "leadership",
-    "caption": "Il potere non cambia le persone: le rivela.",
-    "hashtags": [
-      "#leadership",
-      "#lincoln",
-      "#citazioni",
-      "#carattere",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883450+00:00"
-  },
-  {
-    "quote": "Non puoi risolvere un problema con lo stesso livello di pensiero che l'ha creato.",
-    "author": "Albert Einstein",
-    "category": "consapevolezza",
-    "caption": "A volte serve solo cambiare punto di vista, non farsi più forza.",
-    "hashtags": [
-      "#consapevolezza",
-      "#einstein",
-      "#citazioni",
-      "#pensiero",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883459+00:00"
-  },
-  {
     "quote": "La libertà è la capacità di dire no.",
     "author": "Viktor Frankl",
     "category": "libertà",
@@ -7372,5 +7330,50 @@
       "#dimmelloconunacitazione"
     ],
     "generated_at": "2026-12-22T04:52:57.126640+00:00"
+  },
+  {
+    "quote": "L'amore è composto da un solo anima che abita in due corpi.",
+    "author": "Aristotele",
+    "category": "amore",
+    "caption": "Due persone, un solo respiro.",
+    "hashtags": [
+      "#amore",
+      "#frasi",
+      "#citazioni",
+      "#anima",
+      "#coppia",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-22T18:30:27.179246+00:00"
+  },
+  {
+    "quote": "La vita non è un problema da risolvere, ma una realtà da vivere.",
+    "author": "Søren Kierkegaard",
+    "category": "vita",
+    "caption": "Smettiamo di analizzarla e iniziamo a viverla.",
+    "hashtags": [
+      "#vita",
+      "#filosofia",
+      "#citazioni",
+      "#frasi",
+      "#crescita",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-22T18:30:27.179276+00:00"
+  },
+  {
+    "quote": "Noi siamo ciò che facciamo ripetutamente.",
+    "author": "Aristotele",
+    "category": "disciplina",
+    "caption": "La ripetizione è il segreto silenzioso.",
+    "hashtags": [
+      "#disciplina",
+      "#abitudini",
+      "#citazioni",
+      "#frasi",
+      "#costanza",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-22T18:30:27.179282+00:00"
   }
 ]

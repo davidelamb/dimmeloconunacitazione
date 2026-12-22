@@ -1,33 +1,5 @@
 [
   {
-    "quote": "La mente è tutto: diventi ciò che pensi.",
-    "author": "Buddha",
-    "category": "crescita personale",
-    "caption": "Mezzo secondo di pensiero può cambiare la giornata intera.",
-    "hashtags": [
-      "#crescita",
-      "#buddha",
-      "#citazioni",
-      "#pensieri",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883434+00:00"
-  },
-  {
-    "quote": "La pace viene da dentro di te. Non cercarla fuori.",
-    "author": "Buddha",
-    "category": "pace",
-    "caption": "Nessuna vacanza ti salverà se non ti parli con gentilezza.",
-    "hashtags": [
-      "#pace",
-      "#buddha",
-      "#citazioni",
-      "#interiorita",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883438+00:00"
-  },
-  {
     "quote": "La solitudine è pericolosa quando ci si perde dentro, ma è preziosa quando ci si ritrova.",
     "author": "Madre Teresa di Calcutta",
     "category": "solitudine",
@@ -7370,5 +7342,35 @@
       "#dimmeloconunacitazione"
     ],
     "generated_at": "2026-12-21T20:35:55.856745+00:00"
+  },
+  {
+    "quote": "La felicità non è avere tutto, ma godere di ciò che si ha.",
+    "author": "Publilio Siro",
+    "category": "felicità",
+    "caption": "Forse il segreto è smettere di contare ciò che manca.",
+    "hashtags": [
+      "#felicità",
+      "#gratitudine",
+      "#mindfulness",
+      "#citazioni",
+      "#dimmelloconunacitazione",
+      "#vivere"
+    ],
+    "generated_at": "2026-12-22T04:52:57.126615+00:00"
+  },
+  {
+    "quote": "Chi ha un perché per vivere può sopportare quasi ogni come.",
+    "author": "Friedrich Nietzsche",
+    "category": "forza",
+    "caption": "Quando il senso è chiaro, anche il resto pesa meno.",
+    "hashtags": [
+      "#forza",
+      "#senso",
+      "#nietzsche",
+      "#citazioni",
+      "#resilienza",
+      "#dimmelloconunacitazione"
+    ],
+    "generated_at": "2026-12-22T04:52:57.126640+00:00"
   }
 ]

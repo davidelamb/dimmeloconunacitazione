@@ -1,134 +1,5 @@
 [
   {
-    "quote": "La libertà è la capacità di dire no.",
-    "author": "Viktor Frankl",
-    "category": "libertà",
-    "caption": "Sembra banale, ma è il confine tra te e il resto del mondo.",
-    "hashtags": [
-      "#libertà",
-      "#frankl",
-      "#citazioni",
-      "#confini",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883465+00:00"
-  },
-  {
-    "quote": "Quando non possiamo cambiare una situazione, siamo sfidati a cambiare noi stessi.",
-    "author": "Viktor Frankl",
-    "category": "cambiamento",
-    "caption": "Non è resa: è la mossa più intelligente.",
-    "hashtags": [
-      "#cambiamento",
-      "#frankl",
-      "#citazioni",
-      "#adattarsi",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883470+00:00"
-  },
-  {
-    "quote": "Per quanto riguarda il futuro, non si tratta di prevederlo, ma di permetterlo.",
-    "author": "Antoine de Saint-Exupéry",
-    "category": "speranza",
-    "caption": "Costruire il futuro è più utile che indovinarlo.",
-    "hashtags": [
-      "#speranza",
-      "#futuro",
-      "#citazioni",
-      "#possibilita",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883478+00:00"
-  },
-  {
-    "quote": "Il tempo non guarisce le ferite: insegna a portarle con più grazia.",
-    "author": "Sant'Agostino",
-    "category": "tempo",
-    "caption": "Non tutto passa, ma tutto si impara a portarlo meglio.",
-    "hashtags": [
-      "#tempo",
-      "#agostino",
-      "#citazioni",
-      "#ferite",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T05:03:23.883485+00:00"
-  },
-  {
-    "quote": "Chi non ha mai perso tempo non può capire il valore del tempo.",
-    "author": "Henry David Thoreau",
-    "category": "tempo",
-    "caption": "Il tempo si capisce solo quando lo hai sprecato almeno una volta.",
-    "hashtags": [
-      "#citazioni",
-      "#tempo",
-      "#thoreau",
-      "#consapevolezza",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T19:45:07.604838+00:00"
-  },
-  {
-    "quote": "Non c'è nulla di buono o di cattivo, ma il pensiero lo rende tale.",
-    "author": "William Shakespeare",
-    "category": "filosofia",
-    "caption": "Le cose non sono come sono: sono come le racconti a te stesso.",
-    "hashtags": [
-      "#citazioni",
-      "#filosofia",
-      "#shakespeare",
-      "#pensiero",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-19T19:45:07.604873+00:00"
-  },
-  {
-    "quote": "La disciplina è fare ciò che non vuoi fare quando non vuoi farlo.",
-    "author": "Anonimo",
-    "category": "disciplina",
-    "caption": "Niente magia: solo la scelta ripetuta ogni giorno.",
-    "hashtags": [
-      "#citazioni",
-      "#disciplina",
-      "#abitudini",
-      "#costanza",
-      "#quotidiano",
-      "#obiettivi"
-    ],
-    "generated_at": "2026-11-20T04:53:51.602910+00:00"
-  },
-  {
-    "quote": "Le cose difficili richiedono tempo, le cose impossibili solo un po' di più.",
-    "author": "Anonimo",
-    "category": "resilienza",
-    "caption": "Quando sembra impossibile, forse serve solo un altro po' di pazienza.",
-    "hashtags": [
-      "#citazioni",
-      "#resilienza",
-      "#pazienza",
-      "#forza",
-      "#ostacoli",
-      "#determinazione"
-    ],
-    "generated_at": "2026-11-20T04:53:51.602936+00:00"
-  },
-  {
-    "quote": "Non puoi cambiare il vento, ma puoi orientare le tue vele.",
-    "author": "Anonimo",
-    "category": "cambiamento",
-    "caption": "Il mondo fa il suo, tu scegli la direzione.",
-    "hashtags": [
-      "#citazioni",
-      "#cambiamento",
-      "#vela",
-      "#adattarsi",
-      "#libertà",
-      "#vento"
-    ],
-    "generated_at": "2026-11-20T04:53:51.602946+00:00"
-  },
-  {
     "quote": "Il valore di un uomo è ciò che dà, non ciò che riceve.",
     "author": "Albert Einstein",
     "category": "autostima",
@@ -7375,5 +7246,140 @@
       "#dimmeloconunacitazione"
     ],
     "generated_at": "2026-12-22T18:30:27.179282+00:00"
+  },
+  {
+    "quote": "La vita è un'opera d'arte.",
+    "author": "Pablo Picasso",
+    "category": "vita",
+    "caption": "Non aspettare il quadro perfetto: dipingi ogni giorno.",
+    "hashtags": [
+      "#vita",
+      "#arte",
+      "#picasso",
+      "#creatività",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-23T04:01:55.727265+00:00"
+  },
+  {
+    "quote": "La solitudine è la scuola dell'ascolto.",
+    "author": "Paul Valéry",
+    "category": "solitudine",
+    "caption": "A volte il silenzio è l'unico maestro che parla chiaro.",
+    "hashtags": [
+      "#solitudine",
+      "#silenzio",
+      "#ascolto",
+      "#citazioni",
+      "#anima",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-23T04:01:55.727289+00:00"
+  },
+  {
+    "quote": "La gratitudine è il cuore che ricorda.",
+    "author": "Proverbio",
+    "category": "gratitudine",
+    "caption": "Ricordati di ringraziare, anche per ciò che non è arrivato.",
+    "hashtags": [
+      "#gratitudine",
+      "#cuore",
+      "#memoria",
+      "#citazioni",
+      "#ringraziare",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-23T04:01:55.727293+00:00"
+  },
+  {
+    "quote": "Il coraggio è l'arte di non chiudere gli occhi.",
+    "author": "Carlo Levi",
+    "category": "coraggio",
+    "caption": "Guardare in faccia ciò che fa paura è già metà del coraggio.",
+    "hashtags": [
+      "#coraggio",
+      "#paura",
+      "#sguardo",
+      "#citazioni",
+      "#forza",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-23T04:01:55.727296+00:00"
+  },
+  {
+    "quote": "La libertà è la possibilità di scegliere.",
+    "author": "Jean-Paul Sartre",
+    "category": "libertà",
+    "caption": "Scegliere è il nostro modo più vero di esistere.",
+    "hashtags": [
+      "#libertà",
+      "#scelte",
+      "#sartre",
+      "#esistenza",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-23T04:01:55.727301+00:00"
+  },
+  {
+    "quote": "L'amicizia è la cosa più difficile da spiegare.",
+    "author": "Mario Rigoni Stern",
+    "category": "amicizia",
+    "caption": "Alcune cose non si spiegano: si vivono accanto a qualcuno.",
+    "hashtags": [
+      "#amicizia",
+      "#legami",
+      "#citazioni",
+      "#condivisione",
+      "#affetto",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-23T04:01:55.727304+00:00"
+  },
+  {
+    "quote": "La felicità è l'arte di fare piccole cose.",
+    "author": "Hermann Hesse",
+    "category": "felicità",
+    "caption": "La gioia non urla: si nasconde nelle abitudini più semplici.",
+    "hashtags": [
+      "#felicità",
+      "#semplicità",
+      "#hesse",
+      "#citazioni",
+      "#gioia",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-23T04:01:55.727307+00:00"
+  },
+  {
+    "quote": "Il minimalismo è la ricerca di ciò che conta davvero.",
+    "author": "Joshua Fields Millburn",
+    "category": "minimalismo",
+    "caption": "Togliere il rumore per sentire meglio ciò che resta.",
+    "hashtags": [
+      "#minimalismo",
+      "#essenziale",
+      "#semplicità",
+      "#citazioni",
+      "#spazio",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-23T04:01:55.727312+00:00"
+  },
+  {
+    "quote": "La leadership è servire.",
+    "author": "Robert K. Greenleaf",
+    "category": "leadership",
+    "caption": "Guidare significa aprire la strada, non mettersi davanti.",
+    "hashtags": [
+      "#leadership",
+      "#servizio",
+      "#guida",
+      "#citazioni",
+      "#lavoro",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-23T04:01:55.727315+00:00"
   }
 ]

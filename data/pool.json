@@ -1,20 +1,5 @@
 [
   {
-    "quote": "Il valore di un uomo è ciò che dà, non ciò che riceve.",
-    "author": "Albert Einstein",
-    "category": "autostima",
-    "caption": "Vali per quello che offri, non per quello che incassi.",
-    "hashtags": [
-      "#citazioni",
-      "#autostima",
-      "#einstein",
-      "#valori",
-      "#dare",
-      "#identità"
-    ],
-    "generated_at": "2026-11-20T04:53:51.602952+00:00"
-  },
-  {
     "quote": "La felicità non è qualcosa di già fatto. Viene dalle tue azioni.",
     "author": "Dalai Lama",
     "category": "felicità",
@@ -7381,5 +7366,20 @@
       "#dimmeloconunacitazione"
     ],
     "generated_at": "2026-12-23T04:01:55.727315+00:00"
+  },
+  {
+    "quote": "La pace non è l'assenza di conflitto, ma la capacità di gestirlo.",
+    "author": "Mahatma Gandhi",
+    "category": "pace",
+    "caption": "La pace è un'arte che si pratica ogni giorno, dentro e fuori di noi.",
+    "hashtags": [
+      "#pace",
+      "#conflitto",
+      "#gestione",
+      "#gandhi",
+      "#nonviolenza",
+      "#anima"
+    ],
+    "generated_at": "2026-12-23T18:25:18.604479+00:00"
   }
 ]

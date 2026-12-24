@@ -1,119 +1,5 @@
 [
   {
-    "quote": "La vita è quella cosa che ci accade mentre siamo occupati a fare altri progetti.",
-    "author": "John Lennon",
-    "category": "vita",
-    "caption": "A volte i piani migliori sono quelli che non avevamo fatto.",
-    "hashtags": [
-      "#vita",
-      "#citazioni",
-      "#frasicitazionifamose",
-      "#dimmeloconunacitazione",
-      "#presente"
-    ],
-    "generated_at": "2026-11-20T19:26:09.355474+00:00"
-  },
-  {
-    "quote": "Che tu creda di farcela o che creda di non farcela, avrai comunque ragione.",
-    "author": "Henry Ford",
-    "category": "motivazione",
-    "caption": "La prima cosa che costruiamo è il pensiero che ci abita.",
-    "hashtags": [
-      "#motivazione",
-      "#citazioni",
-      "#mindset",
-      "#dimmeloconunacitazione",
-      "#crescita"
-    ],
-    "generated_at": "2026-11-20T19:26:09.355499+00:00"
-  },
-  {
-    "quote": "La costanza è la compagna silenziosa del talento.",
-    "author": "Seneca",
-    "category": "disciplina",
-    "caption": "Il talento fa rumore, la costanza fa strada.",
-    "hashtags": [
-      "#disciplina",
-      "#citazioni",
-      "#costanza",
-      "#dimmeloconunacitazione",
-      "#lavoro"
-    ],
-    "generated_at": "2026-11-20T19:26:09.355506+00:00"
-  },
-  {
-    "quote": "Il cambiamento è la legge della vita, e chi guarda solo al passato è destinato a perderlo.",
-    "author": "John F. Kennedy",
-    "category": "cambiamento",
-    "caption": "Guardare avanti non è dimenticare: è scegliere di non restare fermi.",
-    "hashtags": [
-      "#cambiamento",
-      "#citazioni",
-      "#futuro",
-      "#dimmeloconunacitazione",
-      "#crescita"
-    ],
-    "generated_at": "2026-11-20T19:26:09.355517+00:00"
-  },
-  {
-    "quote": "Non si finisce mai di crescere: si smette solo di volerlo.",
-    "author": "Eleanor Roosevelt",
-    "category": "crescita personale",
-    "caption": "Crescere non è un traguardo: è una scelta quotidiana.",
-    "hashtags": [
-      "#crescitapersonale",
-      "#citazioni",
-      "#evoluzione",
-      "#dimmeloconunacitazione",
-      "#mindset"
-    ],
-    "generated_at": "2026-11-20T19:26:09.355522+00:00"
-  },
-  {
-    "quote": "Scegli un lavoro che ami e non dovrai lavorare neanche un giorno della tua vita.",
-    "author": "Confucio",
-    "category": "lavoro",
-    "caption": "Non è una promessa di leggerezza: è un invito a scegliere bene.",
-    "hashtags": [
-      "#lavoro",
-      "#citazioni",
-      "#passione",
-      "#dimmeloconunacitazione",
-      "#carriera"
-    ],
-    "generated_at": "2026-11-20T19:26:09.355540+00:00"
-  },
-  {
-    "quote": "Non è la forza che vince, ma la costanza.",
-    "author": "Jean de La Fontaine",
-    "category": "resilienza",
-    "caption": "Continua anche quando nessuno applaude.",
-    "hashtags": [
-      "#costanza",
-      "#resilienza",
-      "#forza",
-      "#citazioni",
-      "#determinazione",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-21T18:28:08.139076+00:00"
-  },
-  {
-    "quote": "Chi guarda troppo al passato rischia di perdere il presente.",
-    "author": "Anonimo",
-    "category": "tempo",
-    "caption": "Non è memoria, è nostalgia: e a volte pesa.",
-    "hashtags": [
-      "#tempo",
-      "#presente",
-      "#passato",
-      "#citazioni",
-      "#consapevolezza",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-21T18:28:08.139103+00:00"
-  },
-  {
     "quote": "Un uomo che non ha mai fatto errori non ha mai provato nulla di nuovo.",
     "author": "Albert Einstein",
     "category": "fallimento",
@@ -7381,5 +7267,125 @@
       "#frasi"
     ],
     "generated_at": "2026-12-24T04:08:10.965774+00:00"
+  },
+  {
+    "quote": "La conoscenza è potere.",
+    "author": "Francis Bacon",
+    "category": "crescita personale",
+    "caption": "Studiare non è mai tempo perso: è investimento.",
+    "hashtags": [
+      "#crescita personale",
+      "#conoscenza",
+      "#studio",
+      "#citazioni",
+      "#ispirazione",
+      "#sapere"
+    ],
+    "generated_at": "2026-12-24T18:04:32.617530+00:00"
+  },
+  {
+    "quote": "L'ordine è la metà della vita.",
+    "author": "Friedrich Nietzsche",
+    "category": "disciplina",
+    "caption": "Mettere in ordine fuori aiuta a farlo anche dentro.",
+    "hashtags": [
+      "#disciplina",
+      "#ordine",
+      "#citazioni",
+      "#quotidiano",
+      "#metodo",
+      "#vita"
+    ],
+    "generated_at": "2026-12-24T18:04:32.617602+00:00"
+  },
+  {
+    "quote": "Il cuore ha le sue ragioni.",
+    "author": "Blaise Pascal",
+    "category": "amore",
+    "caption": "Non sempre si può spiegare ciò che si sente.",
+    "hashtags": [
+      "#amore",
+      "#cuore",
+      "#citazioni",
+      "#frasi",
+      "#sentimenti",
+      "#pensieri"
+    ],
+    "generated_at": "2026-12-24T18:04:32.617613+00:00"
+  },
+  {
+    "quote": "La semplicità è la massima espressione di raffinatezza.",
+    "author": "Leonardo da Vinci",
+    "category": "minimalismo",
+    "caption": "Togliere il superfluo è un'arte.",
+    "hashtags": [
+      "#minimalismo",
+      "#semplicità",
+      "#citazioni",
+      "#essenziale",
+      "#stile",
+      "#vita"
+    ],
+    "generated_at": "2026-12-24T18:04:32.617628+00:00"
+  },
+  {
+    "quote": "La musica è il linguaggio dell'anima.",
+    "author": "William Shakespeare",
+    "category": "felicità",
+    "caption": "Ci sono emozioni che solo una melodia sa dire.",
+    "hashtags": [
+      "#felicità",
+      "#musica",
+      "#citazioni",
+      "#emozioni",
+      "#anima",
+      "#vita"
+    ],
+    "generated_at": "2026-12-24T18:04:32.617637+00:00"
+  },
+  {
+    "quote": "La verità vi renderà liberi.",
+    "author": "Gesù di Nazareth",
+    "category": "libertà",
+    "caption": "A volte la libertà inizia da una domanda scomoda.",
+    "hashtags": [
+      "#libertà",
+      "#verità",
+      "#citazioni",
+      "#pensieri",
+      "#consapevolezza",
+      "#vita"
+    ],
+    "generated_at": "2026-12-24T18:04:32.617645+00:00"
+  },
+  {
+    "quote": "Chi semina vento raccoglie tempesta.",
+    "author": "Osea",
+    "category": "scelte",
+    "caption": "Ogni scelta porta con sé le sue conseguenze.",
+    "hashtags": [
+      "#scelte",
+      "#conseguenze",
+      "#citazioni",
+      "#saggezza",
+      "#vita",
+      "#riflessioni"
+    ],
+    "generated_at": "2026-12-24T18:04:32.617649+00:00"
+  },
+  {
+    "quote": "La curiosità è l'inizio della conoscenza.",
+    "author": "Platone",
+    "category": "crescita personale",
+    "caption": "Non smettere mai di chiederti il perché.",
+    "hashtags": [
+      "#crescita personale",
+      "#curiosità",
+      "#conoscenza",
+      "#citazioni",
+      "#studio",
+      "#mente"
+    ],
+    "generated_at": "2026-12-24T18:04:32.617654+00:00"
   }
 ]

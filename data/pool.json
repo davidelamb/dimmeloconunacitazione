@@ -1,50 +1,5 @@
 [
   {
-    "quote": "Un uomo che non ha mai fatto errori non ha mai provato nulla di nuovo.",
-    "author": "Albert Einstein",
-    "category": "fallimento",
-    "caption": "Sbagliare è il prezzo giusto per imparare qualcosa di vero.",
-    "hashtags": [
-      "#fallimento",
-      "#errori",
-      "#Einstein",
-      "#crescita",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-21T18:28:08.139107+00:00"
-  },
-  {
-    "quote": "L'uomo che non sa sorridere non è mai stato giovane.",
-    "author": "Anonimo",
-    "category": "ironia",
-    "caption": "La leggerezza è una forma di intelligenza.",
-    "hashtags": [
-      "#ironia",
-      "#leggerezza",
-      "#sorriso",
-      "#citazioni",
-      "#giovinezza",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-21T18:28:08.139114+00:00"
-  },
-  {
-    "quote": "La virtù non è un abito che si indossa per gli altri.",
-    "author": "Lucio Anneo Seneca",
-    "category": "consapevolezza",
-    "caption": "Sii coerente anche quando nessuno ti guarda.",
-    "hashtags": [
-      "#virtù",
-      "#Seneca",
-      "#coerenza",
-      "#citazioni",
-      "#filosofia",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-21T18:28:08.139119+00:00"
-  },
-  {
     "quote": "Chi non ha il coraggio di osare non otterrà nulla di grande.",
     "author": "Anonimo",
     "category": "coraggio",
@@ -7387,5 +7342,50 @@
       "#mente"
     ],
     "generated_at": "2026-12-24T18:04:32.617654+00:00"
+  },
+  {
+    "quote": "Il fallimento è un maestro severo, ma è l'unico che corregge i compiti.",
+    "author": "Proverbio",
+    "category": "fallimento",
+    "caption": "Nessuno impara davvero senza sbagliare almeno una volta.",
+    "hashtags": [
+      "#fallimento",
+      "#errori",
+      "#imparare",
+      "#crescita",
+      "#resilienza",
+      "#citazioni"
+    ],
+    "generated_at": "2026-12-25T03:52:54.565638+00:00"
+  },
+  {
+    "quote": "La disciplina è la scelta tra ciò che vuoi ora e ciò che vuoi davvero.",
+    "author": "Anonimo",
+    "category": "disciplina",
+    "caption": "Ogni piccolo no di oggi è un sì più grande domani.",
+    "hashtags": [
+      "#disciplina",
+      "#obiettivi",
+      "#costanza",
+      "#motivazione",
+      "#abitudini",
+      "#citazioni"
+    ],
+    "generated_at": "2026-12-25T03:52:54.565668+00:00"
+  },
+  {
+    "quote": "Il coraggio non è l'assenza di paura, ma la decisione di andare avanti comunque.",
+    "author": "Nelson Mandela",
+    "category": "coraggio",
+    "caption": "La paura resta, ma non decide per te.",
+    "hashtags": [
+      "#coraggio",
+      "#paura",
+      "#andareavanti",
+      "#forza",
+      "#citazioni",
+      "#ispirazione"
+    ],
+    "generated_at": "2026-12-25T03:52:54.565674+00:00"
   }
 ]

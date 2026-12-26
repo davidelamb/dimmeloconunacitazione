@@ -1,20 +1,5 @@
 [
   {
-    "quote": "La speranza non è certezza, ma è ciò che ci tiene in piedi.",
-    "author": "Anonimo",
-    "category": "speranza",
-    "caption": "Non serve sapere come andrà: serve credere che valga la pena.",
-    "hashtags": [
-      "#speranza",
-      "#fiducia",
-      "#citazioni",
-      "#resilienza",
-      "#domani",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-21T18:28:08.139151+00:00"
-  },
-  {
     "quote": "La delusione è il prezzo di un'aspettativa che non avevi verificato.",
     "author": "Anonimo",
     "category": "delusione",
@@ -7387,5 +7372,20 @@
       "#libertà"
     ],
     "generated_at": "2026-12-25T18:04:42.117687+00:00"
+  },
+  {
+    "quote": "La vita è un sogno, e i sogni sono la vita.",
+    "author": "Pedro Calderón de la Barca",
+    "category": "sogni",
+    "caption": "Quando la realtà si fa troppo stretta, vale la pena ricordare che anche il sogno ha le sue regole.",
+    "hashtags": [
+      "#sogni",
+      "#vita",
+      "#filosofia",
+      "#citazioni",
+      "#dimmeloconunacitazione",
+      "#letteratura"
+    ],
+    "generated_at": "2026-12-26T03:51:30.005008+00:00"
   }
 ]

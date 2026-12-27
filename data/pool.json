@@ -1,20 +1,5 @@
 [
   {
-    "quote": "La leadership è servire, non dominare.",
-    "author": "Anonimo",
-    "category": "leadership",
-    "caption": "Chi guida davvero si mette a disposizione.",
-    "hashtags": [
-      "#leadership",
-      "#servizio",
-      "#squadra",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#guida"
-    ],
-    "generated_at": "2026-11-22T04:03:56.918335+00:00"
-  },
-  {
     "quote": "Il viaggio è la ricompensa.",
     "author": "Proverbio",
     "category": "viaggio",
@@ -7387,5 +7372,20 @@
       "#filosofia"
     ],
     "generated_at": "2026-12-26T17:07:59.527153+00:00"
+  },
+  {
+    "quote": "Non possiamo comandare il vento, ma possiamo orientare le vele.",
+    "author": "Seneca",
+    "category": "resilienza",
+    "caption": "Forse la vita non chiede di controllare tutto, ma di scegliere dove puntare la barca.",
+    "hashtags": [
+      "#resilienza",
+      "#seneca",
+      "#filosofia",
+      "#vita",
+      "#citazioni",
+      "#dimmelloconunacitazione"
+    ],
+    "generated_at": "2026-12-27T03:27:18.321656+00:00"
   }
 ]

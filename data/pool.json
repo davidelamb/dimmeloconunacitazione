@@ -1,20 +1,5 @@
 [
   {
-    "quote": "Il viaggio è la ricompensa.",
-    "author": "Proverbio",
-    "category": "viaggio",
-    "caption": "Non conta la meta: conta come ci arrivi.",
-    "hashtags": [
-      "#viaggio",
-      "#cammino",
-      "#esperienza",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#strada"
-    ],
-    "generated_at": "2026-11-22T04:03:56.918342+00:00"
-  },
-  {
     "quote": "La resilienza è la capacità di ricominciare.",
     "author": "Anonimo",
     "category": "resilienza",
@@ -7387,5 +7372,20 @@
       "#dimmelloconunacitazione"
     ],
     "generated_at": "2026-12-27T03:27:18.321656+00:00"
+  },
+  {
+    "quote": "La vita è un viaggio, non una destinazione.",
+    "author": "Ralph Waldo Emerson",
+    "category": "viaggio",
+    "caption": "Goditi il percorso.",
+    "hashtags": [
+      "#viaggio",
+      "#emerson",
+      "#citazioni",
+      "#vita",
+      "#percorso",
+      "#avventura"
+    ],
+    "generated_at": "2026-12-27T17:37:56.481041+00:00"
   }
 ]

@@ -1,35 +1,5 @@
 [
   {
-    "quote": "La resilienza è la capacità di ricominciare.",
-    "author": "Anonimo",
-    "category": "resilienza",
-    "caption": "Non è non cadere: è tornare in piedi.",
-    "hashtags": [
-      "#resilienza",
-      "#ripartire",
-      "#forza",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#rinascita"
-    ],
-    "generated_at": "2026-11-22T04:03:56.918348+00:00"
-  },
-  {
-    "quote": "Chi non rischia nulla, non otterrà nulla.",
-    "author": "Anonimo",
-    "category": "coraggio",
-    "caption": "Il coraggio è un investimento, non una scommessa.",
-    "hashtags": [
-      "#coraggio",
-      "#rischio",
-      "#audacia",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#decisioni"
-    ],
-    "generated_at": "2026-11-22T04:03:56.918354+00:00"
-  },
-  {
     "quote": "Il successo è la conseguenza di abitudini quotidiane.",
     "author": "Anonimo",
     "category": "successo",
@@ -7387,5 +7357,35 @@
       "#avventura"
     ],
     "generated_at": "2026-12-27T17:37:56.481041+00:00"
+  },
+  {
+    "quote": "Non è la forza che ti sostiene, ma la tua capacità di rialzarti.",
+    "author": "Confucio",
+    "category": "resilienza",
+    "caption": "Cadere è umano. Rialzarsi è una scelta.",
+    "hashtags": [
+      "#resilienza",
+      "#confucio",
+      "#citazioni",
+      "#forza",
+      "#ripartire",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-29T19:23:54.204267+00:00"
+  },
+  {
+    "quote": "La pace comincia con un sorriso.",
+    "author": "Madre Teresa di Calcutta",
+    "category": "pace",
+    "caption": "A volte basta un sorriso per fermare una guerra.",
+    "hashtags": [
+      "#pace",
+      "#madreteresa",
+      "#citazioni",
+      "#sorriso",
+      "#gentilezza",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2026-12-29T19:23:54.204294+00:00"
   }
 ]

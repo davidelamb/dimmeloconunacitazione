@@ -1,215 +1,5 @@
 [
   {
-    "quote": "Il successo è la conseguenza di abitudini quotidiane.",
-    "author": "Anonimo",
-    "category": "successo",
-    "caption": "Non serve un colpo di fortuna: serve una routine.",
-    "hashtags": [
-      "#successo",
-      "#abitudini",
-      "#quotidiano",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#costanza"
-    ],
-    "generated_at": "2026-11-22T04:03:56.918361+00:00"
-  },
-  {
-    "quote": "La solitudine è un ponte verso te stesso.",
-    "author": "Anonimo",
-    "category": "solitudine",
-    "caption": "Stare soli non è vuoto: è spazio.",
-    "hashtags": [
-      "#solitudine",
-      "#silenzio",
-      "#ascolto",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#interiorità"
-    ],
-    "generated_at": "2026-11-22T04:03:56.918366+00:00"
-  },
-  {
-    "quote": "La nostalgia è il cuore che guarda indietro con tenerezza.",
-    "author": "Anonimo",
-    "category": "nostalgia",
-    "caption": "Ricordare non è tornare: è portare con sé.",
-    "hashtags": [
-      "#nostalgia",
-      "#ricordi",
-      "#passato",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#memoria"
-    ],
-    "generated_at": "2026-11-22T04:03:56.918370+00:00"
-  },
-  {
-    "quote": "La delusione è una maestra severa ma onesta.",
-    "author": "Anonimo",
-    "category": "delusione",
-    "caption": "A volte ti insegna più di una vittoria.",
-    "hashtags": [
-      "#delusione",
-      "#aspettative",
-      "#lezione",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#verità"
-    ],
-    "generated_at": "2026-11-22T04:03:56.918375+00:00"
-  },
-  {
-    "quote": "La giovinezza è un atteggiamento, non un'età.",
-    "author": "Anonimo",
-    "category": "giovinezza",
-    "caption": "Si è giovani finché si ha voglia di imparare.",
-    "hashtags": [
-      "#giovinezza",
-      "#atteggiamento",
-      "#curiosità",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#energia"
-    ],
-    "generated_at": "2026-11-22T04:03:56.918382+00:00"
-  },
-  {
-    "quote": "La maturità è sapere quando tacere e quando parlare.",
-    "author": "Anonimo",
-    "category": "maturità",
-    "caption": "Crescere è anche scegliere il silenzio giusto.",
-    "hashtags": [
-      "#maturità",
-      "#silenzio",
-      "#parole",
-      "#citazioni",
-      "#dimmeloconunacitazione",
-      "#saggezza"
-    ],
-    "generated_at": "2026-11-22T04:03:56.918386+00:00"
-  },
-  {
-    "quote": "Il successo è la somma di piccoli sforzi ripetuti giorno dopo giorno.",
-    "author": "Robert Collier",
-    "category": "disciplina",
-    "caption": "Nessun colpo di fortuna: solo giorni uguali che alla fine fanno la differenza.",
-    "hashtags": [
-      "#citazioni",
-      "#disciplina",
-      "#costanza",
-      "#piccolipassi",
-      "#successo",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-22T18:50:28.659168+00:00"
-  },
-  {
-    "quote": "Coraggio è ciò che serve per alzarsi e parlare; coraggio è anche ciò che serve per sedersi e ascoltare.",
-    "author": "Winston Churchill",
-    "category": "coraggio",
-    "caption": "A volte il gesto più coraggioso è stare zitti e dare spazio a qualcun altro.",
-    "hashtags": [
-      "#citazioni",
-      "#coraggio",
-      "#churchill",
-      "#ascolto",
-      "#umilta",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-22T18:50:28.659190+00:00"
-  },
-  {
-    "quote": "La vita è al 10% ciò che ti accade e al 90% come reagisci.",
-    "author": "Charles R. Swindoll",
-    "category": "resilienza",
-    "caption": "Gli eventi non li scegliamo. La risposta, quasi sempre, sì.",
-    "hashtags": [
-      "#citazioni",
-      "#resilienza",
-      "#atteggiamento",
-      "#reazione",
-      "#forza",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-22T18:50:28.659198+00:00"
-  },
-  {
-    "quote": "Non puoi tornare indietro e cambiare l'inizio, ma puoi iniziare da dove sei e cambiare il finale.",
-    "author": "C.S. Lewis",
-    "category": "cambiamento",
-    "caption": "Il capitolo di ieri è scritto. Quello di oggi è ancora in bozza.",
-    "hashtags": [
-      "#citazioni",
-      "#cambiamento",
-      "#cslewis",
-      "#ricominciare",
-      "#futuro",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-22T18:50:28.659203+00:00"
-  },
-  {
-    "quote": "Il più grande errore che puoi fare nella vita è avere paura di fare errori.",
-    "author": "John C. Maxwell",
-    "category": "crescita personale",
-    "caption": "Il perfezionismo è una gabbia elegante: sembra sicurezza, è solo paura.",
-    "hashtags": [
-      "#citazioni",
-      "#crescita",
-      "#errori",
-      "#perfezionismo",
-      "#imparare",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-22T18:50:28.659208+00:00"
-  },
-  {
-    "quote": "La felicità non è qualcosa di già pronto. Viene dalle tue azioni.",
-    "author": "Dalai Lama",
-    "category": "felicità",
-    "caption": "Non è uno stato da raggiungere: è una pratica quotidiana.",
-    "hashtags": [
-      "#citazioni",
-      "#felicita",
-      "#dalailama",
-      "#azioni",
-      "#quotidiano",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-22T18:50:28.659217+00:00"
-  },
-  {
-    "quote": "La gratitudine è la memoria del cuore.",
-    "author": "Jean-Baptiste Massieu",
-    "category": "gratitudine",
-    "caption": "Ricordarsi di ciò che si è ricevuto è già un modo di restituire.",
-    "hashtags": [
-      "#citazioni",
-      "#gratitudine",
-      "#memoria",
-      "#cuore",
-      "#riconoscenza",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-22T18:50:28.659221+00:00"
-  },
-  {
-    "quote": "L'amicizia raddoppia le gioie e dimezza i dolori.",
-    "author": "Francesco Bacone",
-    "category": "amicizia",
-    "caption": "Non serve un pubblico: serve qualcuno che resti anche quando smetti di brillare.",
-    "hashtags": [
-      "#citazioni",
-      "#amicizia",
-      "#bacone",
-      "#condivisione",
-      "#lealta",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-22T18:50:28.659226+00:00"
-  },
-  {
     "quote": "Il tempo è la cosa più preziosa che un uomo possa spendere.",
     "author": "Teofrasto",
     "category": "tempo",
@@ -7387,5 +7177,215 @@
       "#dimmeloconunacitazione"
     ],
     "generated_at": "2026-12-29T19:23:54.204294+00:00"
+  },
+  {
+    "quote": "Il segreto del cambiamento è concentrare tutta l'energia non sul combattere il vecchio, ma sul costruire il nuovo.",
+    "author": "Socrate",
+    "category": "cambiamento",
+    "caption": "Costruisci ciò che vuoi vedere, invece di lamentarti di ciò che non va.",
+    "hashtags": [
+      "#cambiamento",
+      "#socrate",
+      "#citazioni",
+      "#costruire",
+      "#filosofia",
+      "#crescita"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949375+00:00"
+  },
+  {
+    "quote": "E colui che lotta con i mostri deve guardare di non diventare, a sua volta, un mostro.",
+    "author": "Friedrich Nietzsche",
+    "category": "consapevolezza",
+    "caption": "Attento a come combatti: il modo in cui lotti ti cambia.",
+    "hashtags": [
+      "#consapevolezza",
+      "#nietzsche",
+      "#citazioni",
+      "#filosofia",
+      "#lotta",
+      "#equilibrio"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949399+00:00"
+  },
+  {
+    "quote": "La vita non è né lunga né breve: è ciò che ne facciamo.",
+    "author": "Seneca",
+    "category": "vita",
+    "caption": "Non conta quanto dura, ma quanto la riempi di senso.",
+    "hashtags": [
+      "#vita",
+      "#seneca",
+      "#citazioni",
+      "#senso",
+      "#tempo",
+      "#filosofia"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949404+00:00"
+  },
+  {
+    "quote": "Non è che abbiamo poco tempo: è che ne perdiamo molto.",
+    "author": "Seneca",
+    "category": "tempo",
+    "caption": "Il tempo non manca: spesso siamo noi a lasciarlo scivolare.",
+    "hashtags": [
+      "#tempo",
+      "#seneca",
+      "#citazioni",
+      "#priorità",
+      "#vita",
+      "#filosofia"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949408+00:00"
+  },
+  {
+    "quote": "Il destino guida chi vuole, trascina chi non vuole.",
+    "author": "Seneca",
+    "category": "destino",
+    "caption": "Puoi assecondare ciò che accade o farti trascinare: cambia tutto.",
+    "hashtags": [
+      "#destino",
+      "#seneca",
+      "#citazioni",
+      "#scelte",
+      "#filosofia",
+      "#vita"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949412+00:00"
+  },
+  {
+    "quote": "Non è l'uomo che ha poco, ma l'uomo che desidera di più, che è povero.",
+    "author": "Seneca",
+    "category": "minimalismo",
+    "caption": "La ricchezza vera comincia quando smetti di volere sempre di più.",
+    "hashtags": [
+      "#minimalismo",
+      "#seneca",
+      "#citazioni",
+      "#semplicità",
+      "#essenziale",
+      "#filosofia"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949417+00:00"
+  },
+  {
+    "quote": "Il successo non è definitivo, il fallimento non è fatale: è il coraggio di continuare che conta.",
+    "author": "Winston Churchill",
+    "category": "successo",
+    "caption": "Né la vetta né la caduta durano per sempre: conta il prossimo passo.",
+    "hashtags": [
+      "#successo",
+      "#churchill",
+      "#citazioni",
+      "#fallimento",
+      "#resilienza",
+      "#motivazione"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949423+00:00"
+  },
+  {
+    "quote": "Tutti pensano a cambiare il mondo, ma nessuno pensa a cambiare se stesso.",
+    "author": "Lev Tolstoj",
+    "category": "cambiamento",
+    "caption": "Il cambiamento più difficile è quello che comincia dallo specchio.",
+    "hashtags": [
+      "#cambiamento",
+      "#tolstoj",
+      "#citazioni",
+      "#consapevolezza",
+      "#crescita",
+      "#vita"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949430+00:00"
+  },
+  {
+    "quote": "Il segreto dell'esistenza umana non è solo vivere, ma sapere per che cosa si vive.",
+    "author": "Fëdor Dostoevskij",
+    "category": "filosofia",
+    "caption": "Chiediti perché, prima di chiederti come.",
+    "hashtags": [
+      "#filosofia",
+      "#dostoevskij",
+      "#citazioni",
+      "#senso",
+      "#vita",
+      "#domande"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949434+00:00"
+  },
+  {
+    "quote": "La cosa più importante è non smettere di farsi domande.",
+    "author": "Albert Einstein",
+    "category": "consapevolezza",
+    "caption": "La curiosità è una bussola che non si scarica mai.",
+    "hashtags": [
+      "#consapevolezza",
+      "#einstein",
+      "#citazioni",
+      "#curiosità",
+      "#domande",
+      "#crescita"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949440+00:00"
+  },
+  {
+    "quote": "Non si può risolvere un problema con lo stesso tipo di pensiero che lo ha creato.",
+    "author": "Albert Einstein",
+    "category": "crescita personale",
+    "caption": "Per uscire da un vicolo cieco, a volte serve cambiare sguardo.",
+    "hashtags": [
+      "#crescita",
+      "#einstein",
+      "#citazioni",
+      "#pensiero",
+      "#cambiamento",
+      "#soluzioni"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949444+00:00"
+  },
+  {
+    "quote": "Da soli possiamo fare così poco; insieme possiamo fare così tanto.",
+    "author": "Helen Keller",
+    "category": "relazioni",
+    "caption": "Le grandi cose nascono quasi sempre da una collaborazione.",
+    "hashtags": [
+      "#relazioni",
+      "#helenkeller",
+      "#citazioni",
+      "#insieme",
+      "#collaborazione",
+      "#amicizia"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949448+00:00"
+  },
+  {
+    "quote": "La cosa più difficile è conoscere se stessi, la più facile è dare consigli agli altri.",
+    "author": "Tales",
+    "category": "consapevolezza",
+    "caption": "Prima di indicare la strada agli altri, controlla la tua.",
+    "hashtags": [
+      "#consapevolezza",
+      "#tales",
+      "#citazioni",
+      "#conoscersi",
+      "#filosofia",
+      "#saggezza"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949451+00:00"
+  },
+  {
+    "quote": "L'uomo è la misura di tutte le cose.",
+    "author": "Protagora",
+    "category": "filosofia",
+    "caption": "Il mondo passa sempre attraverso il nostro modo di guardarlo.",
+    "hashtags": [
+      "#filosofia",
+      "#protagora",
+      "#citazioni",
+      "#prospettiva",
+      "#pensiero",
+      "#saggezza"
+    ],
+    "generated_at": "2026-12-30T04:10:35.949454+00:00"
   }
 ]

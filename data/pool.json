@@ -1,92 +1,5 @@
 [
   {
-    "quote": "Il tempo è la cosa più preziosa che un uomo possa spendere.",
-    "author": "Teofrasto",
-    "category": "tempo",
-    "caption": "Non si conserva: si sceglie ogni giorno con chi e per cosa spenderlo.",
-    "hashtags": [
-      "#citazioni",
-      "#tempo",
-      "#teofrasto",
-      "#scelte",
-      "#priorita",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-22T18:50:28.659232+00:00"
-  },
-  {
-    "quote": "Chi non si aspetta nulla non sarà mai deluso.",
-    "author": "Alexander Pope",
-    "category": "delusione",
-    "caption": "Ma attenzione: chi non si aspetta nulla rischia anche di non riconoscere il bello quando arriva.",
-    "hashtags": [
-      "#citazioni",
-      "#delusione",
-      "#pope",
-      "#aspettative",
-      "#equilibrio",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-22T18:50:28.659246+00:00"
-  },
-  {
-    "quote": "Non c'è niente di permanente, tranne il cambiamento.",
-    "author": "Eraclito",
-    "category": "tempo",
-    "caption": "Anche le cose che sembrano ferme, in realtà stanno andando.",
-    "hashtags": [
-      "#citazioni",
-      "#tempo",
-      "#eraclito",
-      "#frasi",
-      "#cambiamento",
-      "#filosofia"
-    ],
-    "generated_at": "2026-11-23T04:46:04.109651+00:00"
-  },
-  {
-    "quote": "Fatti una vita, non una reputazione.",
-    "author": "Chuck Palahniuk",
-    "category": "autostima",
-    "caption": "Costruire sé stessi vale più che costruire un'immagine.",
-    "hashtags": [
-      "#autostima",
-      "#identità",
-      "#vitavera",
-      "#citazioni",
-      "#crescita"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026023+00:00"
-  },
-  {
-    "quote": "La moderazione è una virtù che si impara con il tempo.",
-    "author": "Baltasar Gracián",
-    "category": "pazienza",
-    "caption": "Il tempo insegna ciò che la fretta non concede mai.",
-    "hashtags": [
-      "#pazienza",
-      "#tempo",
-      "#moderazione",
-      "#citazioni",
-      "#saggezza"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026048+00:00"
-  },
-  {
-    "quote": "Chi non sa soffrire non sa nemmeno gioire.",
-    "author": "Fëdor Dostoevskij",
-    "category": "resilienza",
-    "caption": "La gioia ha radici profonde, spesso nel dolore attraversato.",
-    "hashtags": [
-      "#resilienza",
-      "#dolore",
-      "#gioia",
-      "#citazioni",
-      "#letteratura"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026055+00:00"
-  },
-  {
     "quote": "Non si può essere felici se non si è liberi.",
     "author": "Seneca",
     "category": "libertà",
@@ -7387,5 +7300,95 @@
       "#saggezza"
     ],
     "generated_at": "2026-12-30T04:10:35.949454+00:00"
+  },
+  {
+    "quote": "La mia libertà finisce dove comincia quella degli altri.",
+    "author": "Martin Luther King Jr.",
+    "category": "libertà",
+    "caption": "Essere liberi non significa calpestare gli altri.",
+    "hashtags": [
+      "#libertà",
+      "#diritti",
+      "#citazioni",
+      "#rispetto",
+      "#società",
+      "#mlk"
+    ],
+    "generated_at": "2026-12-30T23:17:20.506571+00:00"
+  },
+  {
+    "quote": "La vita è ciò che ci accade mentre facciamo altri progetti.",
+    "author": "John Lennon",
+    "category": "vita",
+    "caption": "Forse è ora di vivere anche l'imprevisto.",
+    "hashtags": [
+      "#vita",
+      "#lennon",
+      "#citazioni",
+      "#imprevisti",
+      "#presente",
+      "#filosofia"
+    ],
+    "generated_at": "2026-12-30T23:17:20.506601+00:00"
+  },
+  {
+    "quote": "Non c'è amicizia senza fiducia.",
+    "author": "Cicerone",
+    "category": "amicizia",
+    "caption": "La fiducia è il primo passo di ogni legame.",
+    "hashtags": [
+      "#amicizia",
+      "#fiducia",
+      "#cicerone",
+      "#citazioni",
+      "#legami",
+      "#rispetto"
+    ],
+    "generated_at": "2026-12-30T23:17:20.506608+00:00"
+  },
+  {
+    "quote": "La gratitudine è la memoria del cuore.",
+    "author": "Jean-Baptiste Massieu",
+    "category": "gratitudine",
+    "caption": "Ricordare chi ci ha fatto bene è già un grazie.",
+    "hashtags": [
+      "#gratitudine",
+      "#memoria",
+      "#cuore",
+      "#citazioni",
+      "#ringraziare",
+      "#vita"
+    ],
+    "generated_at": "2026-12-30T23:17:20.506613+00:00"
+  },
+  {
+    "quote": "L'ironia è la cortesia della disperazione.",
+    "author": "Heinrich Heine",
+    "category": "ironia",
+    "caption": "Ridere, a volte, è l'unico modo per non affondare.",
+    "hashtags": [
+      "#ironia",
+      "#heine",
+      "#citazioni",
+      "#umorismo",
+      "#vita",
+      "#filosofia"
+    ],
+    "generated_at": "2026-12-30T23:17:20.506627+00:00"
+  },
+  {
+    "quote": "La forza non è nel non cadere mai, ma nel rialzarsi ogni volta.",
+    "author": "Confucio",
+    "category": "forza",
+    "caption": "La vera forza si vede dopo la caduta.",
+    "hashtags": [
+      "#forza",
+      "#confucio",
+      "#citazioni",
+      "#rialzarsi",
+      "#resilienza",
+      "#vita"
+    ],
+    "generated_at": "2026-12-30T23:17:20.506632+00:00"
   }
 ]

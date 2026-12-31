@@ -1,47 +1,5 @@
 [
   {
-    "quote": "La semplicità è il sigillo della verità.",
-    "author": "Lev Tolstoj",
-    "category": "minimalismo",
-    "caption": "Le cose vere non hanno bisogno di essere complicate.",
-    "hashtags": [
-      "#minimalismo",
-      "#semplicità",
-      "#tolstoj",
-      "#citazioni",
-      "#verità"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026123+00:00"
-  },
-  {
-    "quote": "La giovinezza è una malattia da cui si guarisce con il tempo.",
-    "author": "George Bernard Shaw",
-    "category": "giovinezza",
-    "caption": "Cresciamo, e forse impariamo a sorridere delle nostre certezze.",
-    "hashtags": [
-      "#giovinezza",
-      "#shawa",
-      "#maturità",
-      "#citazioni",
-      "#ironia"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026128+00:00"
-  },
-  {
-    "quote": "L'ambizione è la passione di dominare.",
-    "author": "David Hume",
-    "category": "ambizione",
-    "caption": "L'ambizione è potente: la domanda è chi o cosa vuole dominare.",
-    "hashtags": [
-      "#ambizione",
-      "#hume",
-      "#potere",
-      "#citazioni",
-      "#filosofia"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026132+00:00"
-  },
-  {
     "quote": "Non c'è nulla di permanente tranne l'impermanenza.",
     "author": "Eraclito",
     "category": "cambiamento",
@@ -7400,5 +7358,50 @@
       "#senso"
     ],
     "generated_at": "2026-12-31T04:21:22.334476+00:00"
+  },
+  {
+    "quote": "Non possiamo comandare la direzione del vento, ma possiamo orientare le vele.",
+    "author": "Seneca",
+    "category": "scelte",
+    "caption": "La tempesta non si decide. La rotta sì.",
+    "hashtags": [
+      "#seneca",
+      "#scelte",
+      "#rotta",
+      "#stoicismo",
+      "#citazioni",
+      "#dimmelloconunacitazione"
+    ],
+    "generated_at": "2026-12-31T19:14:41.898459+00:00"
+  },
+  {
+    "quote": "Il successo è la somma di piccoli sforzi ripetuti giorno dopo giorno.",
+    "author": "Robert Collier",
+    "category": "disciplina",
+    "caption": "Nessun colpo di scena: solo piccoli colpi quotidiani.",
+    "hashtags": [
+      "#collier",
+      "#disciplina",
+      "#costanza",
+      "#successo",
+      "#citazioni",
+      "#dimmelloconunacitazione"
+    ],
+    "generated_at": "2026-12-31T19:14:41.898486+00:00"
+  },
+  {
+    "quote": "Un amico è qualcuno che sa tutto di te e ti vuole ancora bene.",
+    "author": "Elbert Hubbard",
+    "category": "amicizia",
+    "caption": "L'amicizia vera non chiede una versione migliore di te.",
+    "hashtags": [
+      "#hubbard",
+      "#amicizia",
+      "#fiducia",
+      "#verita",
+      "#citazioni",
+      "#dimmelloconunacitazione"
+    ],
+    "generated_at": "2026-12-31T19:14:41.898497+00:00"
   }
 ]

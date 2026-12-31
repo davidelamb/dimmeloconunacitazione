@@ -1,145 +1,5 @@
 [
   {
-    "quote": "Non si può essere felici se non si è liberi.",
-    "author": "Seneca",
-    "category": "libertà",
-    "caption": "La felicità è un respiro, e il respiro chiede spazio.",
-    "hashtags": [
-      "#libertà",
-      "#felicità",
-      "#seneca",
-      "#citazioni",
-      "#filosofia"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026062+00:00"
-  },
-  {
-    "quote": "La vera amicizia è come la salute: non ne senti il valore finché non la perdi.",
-    "author": "Charles Caleb Colton",
-    "category": "amicizia",
-    "caption": "A volte ci accorgiamo di un amico solo quando ci manca.",
-    "hashtags": [
-      "#amicizia",
-      "#salute",
-      "#presenza",
-      "#citazioni",
-      "#relazioni"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026070+00:00"
-  },
-  {
-    "quote": "L'amore è un atto di coraggio.",
-    "author": "Paulo Coelho",
-    "category": "amore",
-    "caption": "Amare è sempre un salto, mai una garanzia.",
-    "hashtags": [
-      "#amore",
-      "#coraggio",
-      "#coelho",
-      "#citazioni",
-      "#sentimenti"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026075+00:00"
-  },
-  {
-    "quote": "Non c'è nulla di più saggio che sapere di non sapere.",
-    "author": "Socrate",
-    "category": "consapevolezza",
-    "caption": "L'umiltà di non sapere apre ogni porta.",
-    "hashtags": [
-      "#consapevolezza",
-      "#socrate",
-      "#umiltà",
-      "#citazioni",
-      "#filosofia"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026080+00:00"
-  },
-  {
-    "quote": "La disciplina è l'anima di un esercito.",
-    "author": "George Washington",
-    "category": "disciplina",
-    "caption": "Anche la libertà più grande ha bisogno di regole.",
-    "hashtags": [
-      "#disciplina",
-      "#regole",
-      "#leadership",
-      "#citazioni",
-      "#forza"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026085+00:00"
-  },
-  {
-    "quote": "Sono le piccole cose che fanno la felicità.",
-    "author": "Robert Louis Stevenson",
-    "category": "felicità",
-    "caption": "La felicità non fa rumore: spesso ha la voce delle piccole cose.",
-    "hashtags": [
-      "#felicità",
-      "#piccolecose",
-      "#quotidiano",
-      "#citazioni",
-      "#gioia"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026089+00:00"
-  },
-  {
-    "quote": "La vera misura di un uomo è ciò che fa con il potere.",
-    "author": "Platone",
-    "category": "leadership",
-    "caption": "Il potere rivela, non trasforma: mostra chi sei davvero.",
-    "hashtags": [
-      "#leadership",
-      "#potere",
-      "#platone",
-      "#citazioni",
-      "#etica"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026098+00:00"
-  },
-  {
-    "quote": "Il tempo è denaro.",
-    "author": "Benjamin Franklin",
-    "category": "tempo",
-    "caption": "Non è solo denaro: è la materia di cui è fatta la nostra vita.",
-    "hashtags": [
-      "#tempo",
-      "#franklin",
-      "#citazioni",
-      "#consapevolezza",
-      "#vita"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026106+00:00"
-  },
-  {
-    "quote": "La speranza è il sogno dell'uomo sveglio.",
-    "author": "Aristotele",
-    "category": "speranza",
-    "caption": "Sperare non è dormire: è tenere gli occhi aperti sul possibile.",
-    "hashtags": [
-      "#speranza",
-      "#aristotele",
-      "#sogni",
-      "#citazioni",
-      "#futuro"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026113+00:00"
-  },
-  {
-    "quote": "Il perdono è la chiave che apre la porta del rancore.",
-    "author": "Anonimo",
-    "category": "perdono",
-    "caption": "Perdonare non cancella il passato, ma libera il presente.",
-    "hashtags": [
-      "#perdono",
-      "#rancore",
-      "#libertà",
-      "#citazioni",
-      "#pace"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026118+00:00"
-  },
-  {
     "quote": "La semplicità è il sigillo della verità.",
     "author": "Lev Tolstoj",
     "category": "minimalismo",
@@ -7390,5 +7250,155 @@
       "#vita"
     ],
     "generated_at": "2026-12-30T23:17:20.506632+00:00"
+  },
+  {
+    "quote": "Chi guarda fuori sogna; chi guarda dentro si sveglia.",
+    "author": "Carl Gustav Jung",
+    "category": "consapevolezza",
+    "caption": "Lo specchio è più utile della finestra.",
+    "hashtags": [
+      "#jung",
+      "#consapevolezza",
+      "#interiorità",
+      "#psicologia",
+      "#citazioni",
+      "#dimmelo_con_una_citazione"
+    ],
+    "generated_at": "2026-12-31T04:21:22.334410+00:00"
+  },
+  {
+    "quote": "La gioia è la prova più semplice e sicura della presenza di Dio.",
+    "author": "Pierre Teilhard de Chardin",
+    "category": "felicità",
+    "caption": "A volte il sacro è semplicemente allegria.",
+    "hashtags": [
+      "#gioia",
+      "#felicità",
+      "#teolharddechardin",
+      "#spiritualità",
+      "#citazioni",
+      "#dimmelo_con_una_citazione"
+    ],
+    "generated_at": "2026-12-31T04:21:22.334434+00:00"
+  },
+  {
+    "quote": "Nessun inverno dura per sempre, nessuna primavera salta il suo turno.",
+    "author": "Hal Borland",
+    "category": "speranza",
+    "caption": "La stagione girata è già una promessa.",
+    "hashtags": [
+      "#speranza",
+      "#primavera",
+      "#stagioni",
+      "#citazioni",
+      "#dimmelo_con_una_citazione",
+      "#fiducia"
+    ],
+    "generated_at": "2026-12-31T04:21:22.334440+00:00"
+  },
+  {
+    "quote": "La felicità è uno stato d'animo, non una destinazione.",
+    "author": "Anonimo",
+    "category": "felicità",
+    "caption": "Non la cerco in cartina: la cerco in me.",
+    "hashtags": [
+      "#felicità",
+      "#stato_d_animo",
+      "#citazioni",
+      "#dimmelo_con_una_citazione",
+      "#quotidiano",
+      "#equilibrio"
+    ],
+    "generated_at": "2026-12-31T04:21:22.334446+00:00"
+  },
+  {
+    "quote": "Il coraggio è il prezzo della libertà.",
+    "author": "Sofocle",
+    "category": "coraggio",
+    "caption": "Nessuna libertà è gratis, nemmeno quella interiore.",
+    "hashtags": [
+      "#coraggio",
+      "#libertà",
+      "#sofocle",
+      "#classici",
+      "#citazioni",
+      "#dimmelo_con_una_citazione"
+    ],
+    "generated_at": "2026-12-31T04:21:22.334452+00:00"
+  },
+  {
+    "quote": "La solitudine è il luogo in cui si ascolta la propria voce.",
+    "author": "Paul Tillich",
+    "category": "solitudine",
+    "caption": "A volte il silenzio è la stanza più affollata di verità.",
+    "hashtags": [
+      "#solitudine",
+      "#ascolto",
+      "#silenzio",
+      "#citazioni",
+      "#dimmelo_con_una_citazione",
+      "#introspezione"
+    ],
+    "generated_at": "2026-12-31T04:21:22.334455+00:00"
+  },
+  {
+    "quote": "Chi non ha mai sognato non ha mai vissuto.",
+    "author": "Victor Hugo",
+    "category": "sogni",
+    "caption": "Sognare è la prima forma di resistenza.",
+    "hashtags": [
+      "#sogni",
+      "#victorhugo",
+      "#vita",
+      "#citazioni",
+      "#dimmelo_con_una_citazione",
+      "#immaginazione"
+    ],
+    "generated_at": "2026-12-31T04:21:22.334459+00:00"
+  },
+  {
+    "quote": "Il destino non è una questione di caso, è una questione di scelta.",
+    "author": "William Jennings Bryan",
+    "category": "destino",
+    "caption": "Il caso passa, la scelta resta.",
+    "hashtags": [
+      "#destino",
+      "#scelte",
+      "#responsabilità",
+      "#citazioni",
+      "#dimmelo_con_una_citazione",
+      "#vita"
+    ],
+    "generated_at": "2026-12-31T04:21:22.334462+00:00"
+  },
+  {
+    "quote": "L'amicizia è un'anima in due corpi.",
+    "author": "Aristotele",
+    "category": "amicizia",
+    "caption": "C'è chi ti capisce senza tradurre.",
+    "hashtags": [
+      "#amicizia",
+      "#aristotele",
+      "#anima",
+      "#citazioni",
+      "#dimmelo_con_una_citazione",
+      "#legami"
+    ],
+    "generated_at": "2026-12-31T04:21:22.334466+00:00"
+  },
+  {
+    "quote": "La filosofia è imparare a morire.",
+    "author": "Platone",
+    "category": "filosofia",
+    "caption": "Pensare alla fine per dare senso al presente.",
+    "hashtags": [
+      "#filosofia",
+      "#platone",
+      "#vita",
+      "#citazioni",
+      "#dimmelo_con_una_citazione",
+      "#senso"
+    ],
+    "generated_at": "2026-12-31T04:21:22.334476+00:00"
   }
 ]

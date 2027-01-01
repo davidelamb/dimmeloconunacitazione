@@ -1,200 +1,5 @@
 [
   {
-    "quote": "La misura dell'intelligenza è la capacità di cambiare.",
-    "author": "Albert Einstein",
-    "category": "cambiamento",
-    "caption": "Adattarsi non è debolezza: è intelligenza in movimento.",
-    "hashtags": [
-      "#einstein",
-      "#cambiamento",
-      "#intelligenza",
-      "#adattarsi",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136057+00:00"
-  },
-  {
-    "quote": "La bellezza comincia nel momento in cui decidi di essere te stesso.",
-    "author": "Coco Chanel",
-    "category": "autostima",
-    "caption": "Nessun filtro batte l'autenticità.",
-    "hashtags": [
-      "#cocochanel",
-      "#autostima",
-      "#autenticità",
-      "#bellezza",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136085+00:00"
-  },
-  {
-    "quote": "Non è la specie più forte che sopravvive, né la più intelligente, ma quella più capace di adattarsi.",
-    "author": "Charles Darwin",
-    "category": "resilienza",
-    "caption": "Flessibile non vuol dire fragile.",
-    "hashtags": [
-      "#darwin",
-      "#resilienza",
-      "#adattamento",
-      "#evoluzione",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136090+00:00"
-  },
-  {
-    "quote": "La gioia è il segno più sicuro della presenza di Dio.",
-    "author": "Pierre Teilhard de Chardin",
-    "category": "felicità",
-    "caption": "Cerchiamo segnali complicati, poi arriva la gioia.",
-    "hashtags": [
-      "#gioia",
-      "#felicità",
-      "#teiharddechardin",
-      "#quotidiano",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136094+00:00"
-  },
-  {
-    "quote": "Chi non ha mai commesso un errore non ha mai tentato nulla.",
-    "author": "Henry Ford",
-    "category": "fallimento",
-    "caption": "Gli errori sono la ricevuta di chi ci ha provato.",
-    "hashtags": [
-      "#henryford",
-      "#fallimento",
-      "#errori",
-      "#tentare",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136097+00:00"
-  },
-  {
-    "quote": "Il modo migliore per cominciare è smettere di parlare e iniziare a fare.",
-    "author": "Walt Disney",
-    "category": "motivazione",
-    "caption": "Le idee diventano belle solo quando si muovono.",
-    "hashtags": [
-      "#waltdisney",
-      "#motivazione",
-      "#fare",
-      "#azione",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136100+00:00"
-  },
-  {
-    "quote": "Un uomo che non ha mai letto un buon libro non ha ancora scoperto la sua stanza più silenziosa.",
-    "author": "Haruki Murakami",
-    "category": "solitudine",
-    "caption": "C'è una solitudine che non pesa: quella scelta con un libro in mano.",
-    "hashtags": [
-      "#murakami",
-      "#solitudine",
-      "#libri",
-      "#lettura",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136102+00:00"
-  },
-  {
-    "quote": "La gentilezza è la più grande forma di intelligenza.",
-    "author": "Ralph Waldo Emerson",
-    "category": "gratitudine",
-    "caption": "Chi è gentile ha già capito molto del mondo.",
-    "hashtags": [
-      "#emerson",
-      "#gentilezza",
-      "#gratitudine",
-      "#intelligenza",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136105+00:00"
-  },
-  {
-    "quote": "Il tempo è il miglior autore: dà sempre un finale perfetto.",
-    "author": "Charles Chaplin",
-    "category": "tempo",
-    "caption": "A volte serve solo aspettare la pagina giusta.",
-    "hashtags": [
-      "#chaplin",
-      "#tempo",
-      "#pazienza",
-      "#finale",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136109+00:00"
-  },
-  {
-    "quote": "La libertà è la capacità di scegliere la propria schiavitù.",
-    "author": "Jean-Paul Sartre",
-    "category": "libertà",
-    "caption": "Anche non scegliere è una scelta: e pesa.",
-    "hashtags": [
-      "#sartre",
-      "#libertà",
-      "#scelta",
-      "#responsabilità",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136112+00:00"
-  },
-  {
-    "quote": "La vera scoperta non consiste nel cercare nuove terre, ma nell'avere occhi nuovi.",
-    "author": "Marcel Proust",
-    "category": "viaggio",
-    "caption": "Si può viaggiare lontano restando nella stessa stanza.",
-    "hashtags": [
-      "#proust",
-      "#viaggio",
-      "#sguardo",
-      "#scoperta",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136117+00:00"
-  },
-  {
-    "quote": "Se vuoi andare veloce, vai da solo. Se vuoi andare lontano, vai insieme.",
-    "author": "Proverbio africano",
-    "category": "leadership",
-    "caption": "La velocità è solitaria, la distanza è condivisa.",
-    "hashtags": [
-      "#leadership",
-      "#squadra",
-      "#proverbioafricano",
-      "#insieme",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136119+00:00"
-  },
-  {
-    "quote": "La speranza è il sogno di chi è sveglio.",
-    "author": "Aristotele",
-    "category": "speranza",
-    "caption": "Sognare a occhi aperti è la forma più concreta di coraggio.",
-    "hashtags": [
-      "#aristotele",
-      "#speranza",
-      "#sogni",
-      "#coraggio",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136123+00:00"
-  },
-  {
     "quote": "Nessuno può farti sentire inferiore senza il tuo consenso.",
     "author": "Eleanor Roosevelt",
     "category": "autostima",
@@ -7410,5 +7215,200 @@
       "#mente"
     ],
     "generated_at": "2027-01-01T04:39:43.242098+00:00"
+  },
+  {
+    "quote": "L'inferno sono gli altri.",
+    "author": "Jean-Paul Sartre",
+    "category": "relazioni",
+    "caption": "Le relazioni possono salvarti o chiuderti in una stanza. Sta a noi scegliere la porta.",
+    "hashtags": [
+      "#relazioni",
+      "#filosofia",
+      "#citazioni",
+      "#sartre",
+      "#vita",
+      "#pensieri"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266222+00:00"
+  },
+  {
+    "quote": "L'uomo non è che una canna, la più debole della natura; ma è una canna che pensa.",
+    "author": "Blaise Pascal",
+    "category": "consapevolezza",
+    "caption": "Fragili, sì. Ma capaci di pensare: è questa la nostra grandezza.",
+    "hashtags": [
+      "#consapevolezza",
+      "#filosofia",
+      "#pascal",
+      "#citazioni",
+      "#pensiero",
+      "#umanità"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266247+00:00"
+  },
+  {
+    "quote": "Agisci in modo da trattare l'umanità, in te e negli altri, sempre come fine, mai come semplice mezzo.",
+    "author": "Immanuel Kant",
+    "category": "scelte",
+    "caption": "Ogni scelta dice anche che tipo di persona siamo disposti a essere.",
+    "hashtags": [
+      "#scelte",
+      "#etica",
+      "#kant",
+      "#filosofia",
+      "#citazioni",
+      "#rispetto"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266256+00:00"
+  },
+  {
+    "quote": "Il cuore dell'uomo è un abisso.",
+    "author": "Fëdor Dostoevskij",
+    "category": "filosofia",
+    "caption": "Ci sono profondità che non si spiegano: si abitano.",
+    "hashtags": [
+      "#filosofia",
+      "#dostoevskij",
+      "#citazioni",
+      "#cuore",
+      "#letteratura",
+      "#anima"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266261+00:00"
+  },
+  {
+    "quote": "Il dolore è inevitabile, la sofferenza è una scelta.",
+    "author": "Haruki Murakami",
+    "category": "resilienza",
+    "caption": "Cambia la prospettiva, non il dolore: è lì che comincia la rinascita.",
+    "hashtags": [
+      "#resilienza",
+      "#murakami",
+      "#citazioni",
+      "#dolore",
+      "#rinascita",
+      "#vita"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266268+00:00"
+  },
+  {
+    "quote": "Se non ti piace il mondo in cui vivi, cambia il mondo in cui vivi.",
+    "author": "Haruki Murakami",
+    "category": "cambiamento",
+    "caption": "Non sempre puoi cambiare tutto. Ma puoi cambiare il punto da cui guardi.",
+    "hashtags": [
+      "#cambiamento",
+      "#murakami",
+      "#citazioni",
+      "#prospettiva",
+      "#vita",
+      "#crescita"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266273+00:00"
+  },
+  {
+    "quote": "Il mondo è pieno di sofferenza. È anche pieno di persone che la superano.",
+    "author": "Helen Keller",
+    "category": "resilienza",
+    "caption": "Non siamo soli nella fatica: siamo in buona compagnia.",
+    "hashtags": [
+      "#resilienza",
+      "#helenkeller",
+      "#citazioni",
+      "#forza",
+      "#speranza",
+      "#vita"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266280+00:00"
+  },
+  {
+    "quote": "Il segreto per andare avanti è cominciare.",
+    "author": "Mark Twain",
+    "category": "motivazione",
+    "caption": "Non aspettare il momento giusto: il momento giusto è adesso che inizi.",
+    "hashtags": [
+      "#motivazione",
+      "#marktwain",
+      "#citazioni",
+      "#iniziare",
+      "#azione",
+      "#vita"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266289+00:00"
+  },
+  {
+    "quote": "Non lasciare che la scuola interferisca con la tua educazione.",
+    "author": "Mark Twain",
+    "category": "crescita personale",
+    "caption": "Imparare non è solo un'aula: è tutto quello che scegli di guardare.",
+    "hashtags": [
+      "#crescita personale",
+      "#marktwain",
+      "#citazioni",
+      "#educazione",
+      "#curiosità",
+      "#vita"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266295+00:00"
+  },
+  {
+    "quote": "Sii te stesso, gli altri sono già occupati.",
+    "author": "Oscar Wilde",
+    "category": "autostima",
+    "caption": "Non c'è versione migliore di te che non sia semplicemente te.",
+    "hashtags": [
+      "#autostima",
+      "#oscarwilde",
+      "#citazioni",
+      "#essere se stessi",
+      "#vita",
+      "#fiducia"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266301+00:00"
+  },
+  {
+    "quote": "L'esperienza è il nome che diamo ai nostri errori.",
+    "author": "Oscar Wilde",
+    "category": "fallimento",
+    "caption": "Sbagliare è il modo più onesto di imparare.",
+    "hashtags": [
+      "#fallimento",
+      "#oscarwilde",
+      "#citazioni",
+      "#errori",
+      "#esperienza",
+      "#crescita"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266305+00:00"
+  },
+  {
+    "quote": "Il mondo è un bel posto e vale la pena di lottare per esso.",
+    "author": "Ernest Hemingway",
+    "category": "speranza",
+    "caption": "A volte basta ricordarselo: il mondo vale ancora la pena.",
+    "hashtags": [
+      "#speranza",
+      "#hemingway",
+      "#citazioni",
+      "#lotta",
+      "#vita",
+      "#fiducia"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266313+00:00"
+  },
+  {
+    "quote": "Per vedere chiaro bisogna prima aver visto confuso.",
+    "author": "Antoine de Saint-Exupéry",
+    "category": "consapevolezza",
+    "caption": "La chiarezza non arriva subito: arriva dopo aver attraversato il dubbio.",
+    "hashtags": [
+      "#consapevolezza",
+      "#saintexupéry",
+      "#citazioni",
+      "#dubbio",
+      "#chiarezza",
+      "#crescita"
+    ],
+    "generated_at": "2027-01-01T19:14:19.266321+00:00"
   }
 ]

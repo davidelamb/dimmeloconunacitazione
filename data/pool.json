@@ -1,103 +1,5 @@
 [
   {
-    "quote": "Non c'è nulla di permanente tranne l'impermanenza.",
-    "author": "Eraclito",
-    "category": "cambiamento",
-    "caption": "Il cambiamento non è un incidente: è la regola del mondo.",
-    "hashtags": [
-      "#cambiamento",
-      "#eraclito",
-      "#impermanenza",
-      "#citazioni",
-      "#filosofia"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026137+00:00"
-  },
-  {
-    "quote": "La solitudine è la patria dei forti.",
-    "author": "Friedrich Nietzsche",
-    "category": "solitudine",
-    "caption": "Stare soli non è un castigo: a volte è un ritorno a casa.",
-    "hashtags": [
-      "#solitudine",
-      "#nietzsche",
-      "#forza",
-      "#citazioni",
-      "#introspezione"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026141+00:00"
-  },
-  {
-    "quote": "La nostalgia è il dolore di un ritorno impossibile.",
-    "author": "Milan Kundera",
-    "category": "nostalgia",
-    "caption": "La nostalgia non è memoria: è il desiderio di un tempo che non torna.",
-    "hashtags": [
-      "#nostalgia",
-      "#kundera",
-      "#memoria",
-      "#citazioni",
-      "#passato"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026146+00:00"
-  },
-  {
-    "quote": "La maturità è la capacità di stare da soli con se stessi.",
-    "author": "Hermann Hesse",
-    "category": "maturità",
-    "caption": "Crescere significa anche saper abitare il proprio silenzio.",
-    "hashtags": [
-      "#maturità",
-      "#hesse",
-      "#solitudine",
-      "#citazioni",
-      "#crescita"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026152+00:00"
-  },
-  {
-    "quote": "La delusione è il prezzo della fiducia.",
-    "author": "Anonimo",
-    "category": "delusione",
-    "caption": "Fidarsi è sempre un atto di coraggio, e a volte costa.",
-    "hashtags": [
-      "#delusione",
-      "#fiducia",
-      "#coraggio",
-      "#citazioni",
-      "#relazioni"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026156+00:00"
-  },
-  {
-    "quote": "La pace non è un trattato, è uno stato dell'anima.",
-    "author": "Anonimo",
-    "category": "pace",
-    "caption": "Prima di firmare la pace con gli altri, bisogna firmarla con sé stessi.",
-    "hashtags": [
-      "#pace",
-      "#anima",
-      "#interiore",
-      "#citazioni",
-      "#serenità"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026162+00:00"
-  },
-  {
-    "quote": "Lo sport è la poesia del corpo.",
-    "author": "Anonimo",
-    "category": "sport",
-    "caption": "Correre, saltare, respirare: il corpo scrive la sua poesia.",
-    "hashtags": [
-      "#sport",
-      "#corpo",
-      "#poesia",
-      "#citazioni",
-      "#movimento"
-    ],
-    "generated_at": "2026-11-23T23:04:07.026171+00:00"
-  },
-  {
     "quote": "La misura dell'intelligenza è la capacità di cambiare.",
     "author": "Albert Einstein",
     "category": "cambiamento",
@@ -7403,5 +7305,110 @@
       "#dimmelloconunacitazione"
     ],
     "generated_at": "2026-12-31T19:14:41.898497+00:00"
+  },
+  {
+    "quote": "La bellezza è negli occhi di chi guarda.",
+    "author": "Oscar Wilde",
+    "category": "consapevolezza",
+    "caption": "Cambia lo sguardo e cambierà il mondo.",
+    "hashtags": [
+      "#bellezza",
+      "#prospettiva",
+      "#consapevolezza",
+      "#citazioni",
+      "#sguardo",
+      "#ispirazione"
+    ],
+    "generated_at": "2027-01-01T04:39:43.242044+00:00"
+  },
+  {
+    "quote": "Non c'è nulla di più forte dell'abitudine.",
+    "author": "Ovidio",
+    "category": "disciplina",
+    "caption": "Le piccole azioni quotidiane costruiscono chi siamo.",
+    "hashtags": [
+      "#disciplina",
+      "#abitudini",
+      "#costanza",
+      "#citazioni",
+      "#crescita",
+      "#quotidiano"
+    ],
+    "generated_at": "2027-01-01T04:39:43.242069+00:00"
+  },
+  {
+    "quote": "Chi ben semina, ben raccoglie.",
+    "author": "Cicerone",
+    "category": "scelte",
+    "caption": "Ogni scelta di oggi è il raccolto di domani.",
+    "hashtags": [
+      "#scelte",
+      "#semina",
+      "#raccolta",
+      "#citazioni",
+      "#vita",
+      "#conseguenze"
+    ],
+    "generated_at": "2027-01-01T04:39:43.242074+00:00"
+  },
+  {
+    "quote": "Il tempo guarisce tutte le ferite.",
+    "author": "Menandro",
+    "category": "resilienza",
+    "caption": "Ci vuole pazienza, ma il dolore trova la sua strada.",
+    "hashtags": [
+      "#resilienza",
+      "#tempo",
+      "#guarigione",
+      "#citazioni",
+      "#forza",
+      "#riprendersi"
+    ],
+    "generated_at": "2027-01-01T04:39:43.242079+00:00"
+  },
+  {
+    "quote": "L'arte è lunga, la vita è breve.",
+    "author": "Ippocrate",
+    "category": "vita",
+    "caption": "Non c'è tempo da perdere per ciò che conta.",
+    "hashtags": [
+      "#vita",
+      "#arte",
+      "#tempo",
+      "#citazioni",
+      "#brevità",
+      "#passione"
+    ],
+    "generated_at": "2027-01-01T04:39:43.242084+00:00"
+  },
+  {
+    "quote": "La speranza è il sogno dell'uomo sveglio.",
+    "author": "Aristotele",
+    "category": "speranza",
+    "caption": "Sognare ad occhi aperti è il primo passo per realizzare.",
+    "hashtags": [
+      "#speranza",
+      "#sogni",
+      "#citazioni",
+      "#fiducia",
+      "#futuro",
+      "#ispirazione"
+    ],
+    "generated_at": "2027-01-01T04:39:43.242090+00:00"
+  },
+  {
+    "quote": "L'autostima è la reputazione che abbiamo di noi stessi.",
+    "author": "Nathaniel Branden",
+    "category": "autostima",
+    "caption": "Coltiva la fiducia in te come faresti con un giardino.",
+    "hashtags": [
+      "#autostima",
+      "#fiducia",
+      "#citazioni",
+      "#valore",
+      "#benessere",
+      "#mente"
+    ],
+    "generated_at": "2027-01-01T04:39:43.242098+00:00"
   }
 ]

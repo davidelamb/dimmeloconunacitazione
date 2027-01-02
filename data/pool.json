@@ -1,47 +1,5 @@
 [
   {
-    "quote": "Il coraggio non è l'assenza della paura, ma la decisione che qualcosa è più importante della paura.",
-    "author": "Ambrose Redmoon",
-    "category": "coraggio",
-    "caption": "Non aspettare di non avere paura: decidi cosa conta di più.",
-    "hashtags": [
-      "#coraggio",
-      "#paura",
-      "#decisioni",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T21:43:23.547941+00:00"
-  },
-  {
-    "quote": "Un amico è qualcuno che sa tutto di te e ti vuole bene lo stesso.",
-    "author": "Elbert Hubbard",
-    "category": "amicizia",
-    "caption": "L'amicizia vera non giudica: resta.",
-    "hashtags": [
-      "#amicizia",
-      "#lealtà",
-      "#fiducia",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T21:43:23.547945+00:00"
-  },
-  {
-    "quote": "La famiglia non è un'importante cosa: è tutto.",
-    "author": "Michael J. Fox",
-    "category": "famiglia",
-    "caption": "A volte lo capiamo solo quando ci manca il rumore di casa.",
-    "hashtags": [
-      "#famiglia",
-      "#casa",
-      "#radici",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T21:43:23.547948+00:00"
-  },
-  {
     "quote": "La solitudine è lo spazio in cui si sente la propria voce.",
     "author": "Anonimo",
     "category": "solitudine",
@@ -7415,5 +7373,47 @@
       "#crescita"
     ],
     "generated_at": "2027-01-02T04:04:31.408083+00:00"
+  },
+  {
+    "quote": "Non si può fare nulla di grande senza passione.",
+    "author": "Denis Diderot",
+    "category": "motivazione",
+    "caption": "Piccole abitudini, grandi passioni: è così che si accende il cambiamento.",
+    "hashtags": [
+      "#passione",
+      "#motivazione",
+      "#crescita",
+      "#ispirazione",
+      "#citazioni"
+    ],
+    "generated_at": "2027-01-02T17:41:24.016870+00:00"
+  },
+  {
+    "quote": "La semplicità è la massima espressione di eleganza.",
+    "author": "Leonardo da Vinci",
+    "category": "minimalismo",
+    "caption": "Togliere, togliere, togliere: fino a quando resta solo l'essenziale.",
+    "hashtags": [
+      "#minimalismo",
+      "#semplicità",
+      "#eleganza",
+      "#stile",
+      "#citazioni"
+    ],
+    "generated_at": "2027-01-02T17:41:24.016896+00:00"
+  },
+  {
+    "quote": "La disciplina è il ponte tra gli obiettivi e la realizzazione.",
+    "author": "Jim Rohn",
+    "category": "disciplina",
+    "caption": "Nessun sogno attraversa il ponte da solo.",
+    "hashtags": [
+      "#disciplina",
+      "#obiettivi",
+      "#motivazione",
+      "#abitudini",
+      "#citazioni"
+    ],
+    "generated_at": "2027-01-02T17:41:24.016908+00:00"
   }
 ]

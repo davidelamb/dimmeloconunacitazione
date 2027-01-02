@@ -1,105 +1,5 @@
 [
   {
-    "quote": "Nessuno può farti sentire inferiore senza il tuo consenso.",
-    "author": "Eleanor Roosevelt",
-    "category": "autostima",
-    "caption": "Il permesso lo dai tu: ricordatelo.",
-    "hashtags": [
-      "#eleanorroosevelt",
-      "#autostima",
-      "#rispetto",
-      "#consenso",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136125+00:00"
-  },
-  {
-    "quote": "Non c'è niente di più forte di un'idea il cui tempo è arrivato.",
-    "author": "Victor Hugo",
-    "category": "ambizione",
-    "caption": "Le idee non corrono: aspettano il loro momento.",
-    "hashtags": [
-      "#victorhugo",
-      "#ambizione",
-      "#idee",
-      "#momento",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T07:37:36.136133+00:00"
-  },
-  {
-    "quote": "Sono grato a tutte le persone che mi hanno detto di no: mi hanno insegnato a camminare da solo.",
-    "author": "Anonimo",
-    "category": "autostima",
-    "caption": "I no ricevuti sono stati, col tempo, i migliori regali.",
-    "hashtags": [
-      "#autostima",
-      "#indipendenza",
-      "#crescita",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T21:43:23.547899+00:00"
-  },
-  {
-    "quote": "La creatività è contagiosa: passala.",
-    "author": "Albert Einstein",
-    "category": "crescita personale",
-    "caption": "Ogni idea condivisa diventa più grande di chi l'ha avuta.",
-    "hashtags": [
-      "#creatività",
-      "#idee",
-      "#condivisione",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T21:43:23.547923+00:00"
-  },
-  {
-    "quote": "Il successo è camminare da un fallimento all'altro senza perdere l'entusiasmo.",
-    "author": "Winston Churchill",
-    "category": "successo",
-    "caption": "Non conta quante volte cadi, conta con che faccia ti rialzi.",
-    "hashtags": [
-      "#successo",
-      "#entusiasmo",
-      "#fallimenti",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T21:43:23.547930+00:00"
-  },
-  {
-    "quote": "La vita è una tempesta: chi si lamenta affonda, chi rema arriva.",
-    "author": "Anonimo",
-    "category": "resilienza",
-    "caption": "A volte l'unica scelta saggia è prendere i remi.",
-    "hashtags": [
-      "#resilienza",
-      "#tempesta",
-      "#forza",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T21:43:23.547934+00:00"
-  },
-  {
-    "quote": "L'amore non è guardarsi l'un l'altro, ma guardare insieme nella stessa direzione.",
-    "author": "Antoine de Saint-Exupéry",
-    "category": "amore",
-    "caption": "Due sguardi sullo stesso orizzonte valgono più di mille promesse.",
-    "hashtags": [
-      "#amore",
-      "#orizzonte",
-      "#coppia",
-      "#citazioni",
-      "#dimmeloconunacitazione"
-    ],
-    "generated_at": "2026-11-24T21:43:23.547938+00:00"
-  },
-  {
     "quote": "Il coraggio non è l'assenza della paura, ma la decisione che qualcosa è più importante della paura.",
     "author": "Ambrose Redmoon",
     "category": "coraggio",
@@ -7410,5 +7310,110 @@
       "#crescita"
     ],
     "generated_at": "2027-01-01T19:14:19.266321+00:00"
+  },
+  {
+    "quote": "La libertà è il diritto di dire alle persone ciò che non vogliono sentire.",
+    "author": "George Orwell",
+    "category": "libertà",
+    "caption": "La libertà comincia quando smetti di chiedere il permesso di pensare.",
+    "hashtags": [
+      "#libertà",
+      "#orwell",
+      "#pensiero",
+      "#verità",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2027-01-02T04:04:31.408033+00:00"
+  },
+  {
+    "quote": "La pazienza è la compagna della saggezza.",
+    "author": "Sant'Agostino",
+    "category": "pazienza",
+    "caption": "A volte aspettare non è perdere tempo: è dare tempo alle cose di maturare.",
+    "hashtags": [
+      "#pazienza",
+      "#saggezza",
+      "#agostino",
+      "#attesa",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2027-01-02T04:04:31.408057+00:00"
+  },
+  {
+    "quote": "L'uomo è fatto per l'azione come il fuoco per bruciare.",
+    "author": "Thomas Carlyle",
+    "category": "motivazione",
+    "caption": "Restare fermi sembra sicuro, ma il fuoco che non brucia si spegne.",
+    "hashtags": [
+      "#motivazione",
+      "#azione",
+      "#carlyle",
+      "#fuoco",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2027-01-02T04:04:31.408061+00:00"
+  },
+  {
+    "quote": "Il dubbio è l'inizio della conoscenza.",
+    "author": "Aristotele",
+    "category": "filosofia",
+    "caption": "Non avere tutte le risposte non è un difetto: è il punto di partenza.",
+    "hashtags": [
+      "#filosofia",
+      "#dubbio",
+      "#conoscenza",
+      "#aristotele",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2027-01-02T04:04:31.408064+00:00"
+  },
+  {
+    "quote": "La gratitudine è la più bella delle virtù.",
+    "author": "Cicerone",
+    "category": "gratitudine",
+    "caption": "Ringraziare non è una formalità: è il modo più semplice per vedere meglio ciò che hai.",
+    "hashtags": [
+      "#gratitudine",
+      "#cicerone",
+      "#virtù",
+      "#ringraziare",
+      "#citazioni",
+      "#dimmeloconunacitazione"
+    ],
+    "generated_at": "2027-01-02T04:04:31.408067+00:00"
+  },
+  {
+    "quote": "La delusione è il prezzo della fiducia.",
+    "author": "George Bernard Shaw",
+    "category": "delusione",
+    "caption": "Essere delusi fa male, ma vuol dire anche che avevi avuto il coraggio di fidarti.",
+    "hashtags": [
+      "#delusione",
+      "#fiducia",
+      "#shaw",
+      "#citazioni",
+      "#dimmeloconunacitazione",
+      "#cuore"
+    ],
+    "generated_at": "2027-01-02T04:04:31.408078+00:00"
+  },
+  {
+    "quote": "La maturità è la capacità di sopportare l'ambiguità.",
+    "author": "Immanuel Kant",
+    "category": "maturità",
+    "caption": "Crescere non è avere tutte le risposte: è saper convivere con le domande.",
+    "hashtags": [
+      "#maturità",
+      "#kant",
+      "#ambiguità",
+      "#citazioni",
+      "#dimmeloconunacitazione",
+      "#crescita"
+    ],
+    "generated_at": "2027-01-02T04:04:31.408083+00:00"
   }
 ]
